@@ -1,0 +1,76 @@
+{
+  "scope": "Non-content remote main commits integrated after the single full render. No content renderer, render input, media, prompt, baseline output or deployment-package source changed.",
+  "remoteCommits": {
+    "aa-video-pipeline": "5fd7264",
+    "customer_housing_analysis": "cf1100d"
+  },
+  "changedSources": {
+    "aa-video-pipeline": {
+      "infra/channel-rollout-restart.json": {
+        "before": "340921c6993c4242c878f4c5eb6c20c38634530afd7f68b831b051cfb795d22a",
+        "after": "985d9bc43940e73a92bfaf3572528a52f2a4deb42b3f9db98617e42fcc81a0ac"
+      },
+      "infra/channel-state.json": {
+        "before": "7053f1fce0a76168870f505fb2ad42aa14607ce95e4b724e104b4d257c1f8c09",
+        "after": "a2b741c44961bd92c5f53a5e985d9b1c3e14e36a8ea03653926e04b3654b93ed"
+      },
+      "lambdas/ChannelWarmup/lambda_function.py": {
+        "before": "2104a6e2e8db3053c166b1596b6008b00a6065763fc9a6c1ec3998b3d8a9d2c4",
+        "after": "3477b71a353dbb50804864cae600d03f7b85da2fc8b37a1db1c21a9001816f53"
+      },
+      "lambdas/shared/channel_policy.py": {
+        "before": "f29a8d18e975a4136dea7730b569c18262be0ff9f2a99a1c0b1bb2ec9839543f",
+        "after": "427a363838d8defe9d486022459bb37702c068eb5e826ef752971ff0d558c490"
+      },
+      "lambdas/shared/warmup_calendar.py": {
+        "before": "8c1596d19cae4035d9353ac7cc059ea4d316ede4c078f7cc9e7182cf55142b8f",
+        "after": "43b406d006df1dda4d05214e477619f1be5d426e9b2f3cf49077dfcf318e34b8"
+      },
+      "scripts/add_county_channels.py": {
+        "before": "2eb0c61339c5b77740f009dee53b08eeb6b588e5b4f1f3cf65c7e5116d1ec7d5",
+        "after": "1b02cbf6bdd49f366e3a9b6b14ac431a851b40e69ee830d4ef73709828fc977e"
+      },
+      "scripts/mark_channel_created.py": {
+        "before": null,
+        "after": "f496293e3bc65de071186d32bc2f81f088822c4dbcef77bc6dd891ad28841f37"
+      },
+      "scripts/restart_channel_warmup.py": {
+        "before": "483c999a7fa240c0a0824270193d1d2abc3bb2111953a19e352eaa29ac9cc683",
+        "after": "d3bde9b01dfee8741e2e8f08f73de73be0bc2bce83a42c1b0a92f37c41d36502"
+      }
+    },
+    "customer_housing_analysis": {
+      "customer_homes/redfin/daily_mail.py": {
+        "before": "6ad812a4a7d008f98129d76bd7f2791fcc52d3f1d103f5ec1620827f38a7442b",
+        "after": "cbb2f4e6f35b23b4fd69a14010d4dd5a90b85a15a58193fa1eb22c03fedad24c"
+      },
+      "customer_homes/redfin/daily_status.py": {
+        "before": "ec8c06562b41d339384cb18d11676a61ee79c09b2f7a246c294a5484b490ef75",
+        "after": "b87abe04e99a7c407eff2e29b05808ef3d5a6efcdffdf9847553b5bb0d6673ea"
+      },
+      "customer_homes/redfin/email_view.py": {
+        "before": "374887f52e2f05c3a54f719d5e62c5721e978cec1a59b90779d608fd8983c73b",
+        "after": "dfa7b34890b9e23f1ad8a3ebb0916bdb640f512af85a0d0a4630214dac4364fe"
+      },
+      "customer_homes/redfin/live_status.py": {
+        "before": null,
+        "after": "77de16dffd2f9a6f2f25fc635528b081c46bbc8102b57674930a314f340da36c"
+      },
+      "customer_homes/redfin/monitor.py": {
+        "before": "3d595b5b0346327462ec754fa9564608d99c54fa70cd86ea6679a5b3c012f7ca",
+        "after": "4603d3833c8d17db67c08ee684a69f634e6537b45af03350b799e1c80f1da2cf"
+      },
+      "customer_homes/redfin/pipeline.py": {
+        "before": "1c5fc3f21d617133d01344ca718c3a9022367a0e9d1cac57b4d9cd4e9fbed2db",
+        "after": "164992fe653a4e561bcef26be393d587264aedd0cdc9188e118f58bbdd6252b2"
+      }
+    }
+  },
+  "targetedChecks": {
+    "channelWarmup": 46,
+    "channelWarmupSubtests": 3,
+    "statusReporting": 27
+  },
+  "retainedRenderContractSha256": "2917dbf853834785ae412acaaf9c6c99b9f7aadd44a330c62c90ee9afc0ef13b",
+  "approvedAssetsUnchanged": true
+}
