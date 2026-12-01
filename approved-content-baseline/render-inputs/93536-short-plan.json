@@ -1,30 +1,83 @@
 {
   "layout": "native-scenes-v1",
+  "narrationMode": "locked-template-v2",
   "segments": [
     {
       "id": "hook",
-      "text": "Lancaster and Quartz Hill, 93536. In the 3 months ending October, listings fell 9.9% from last year."
+      "role": "homes_sold",
+      "text": "Lancaster and Quartz Hill October Market Report: sales and prices are both down. Listen to find out why. 186 homes sold in the 3 months ending October, down 14% from last year.",
+      "spokenText": "Lancaster and Quartz Hill October Market Report: sales and prices are both down. Listen to find out why. 186 homes sold in the 3 months ending October, down 14% from last year.",
+      "visual": {
+        "kind": "stat",
+        "title": "Homes sold",
+        "bigStat": "186",
+        "change": "down 14% from last year",
+        "takeaway": "",
+        "body": ""
+      }
     },
     {
       "id": "context",
-      "text": "Budget around the $520K median, down 6%."
+      "role": "active_listings",
+      "text": "And just 492 homes are for sale, down 10%.",
+      "spokenText": "And just 492 homes are for sale, down 10%.",
+      "visual": {
+        "kind": "stat",
+        "title": "Homes are for sale",
+        "bigStat": "492",
+        "change": "down 10% from last year",
+        "takeaway": "",
+        "body": ""
+      }
     },
     {
       "id": "shift",
-      "text": "Compare 492 homes."
+      "role": "median_sales_price",
+      "text": "Which puts the median price at $520K, down 6%.",
+      "spokenText": "Which puts the median price at $520 thousand, down 6%.",
+      "visual": {
+        "kind": "stat",
+        "title": "Median price",
+        "bigStat": "$520K",
+        "change": "down 6% from last year",
+        "takeaway": "",
+        "body": ""
+      }
     },
     {
-      "id": "proof",
-      "text": "Plan around a median 54 days, down 5.3%."
+      "id": "takeaway",
+      "role": "insight",
+      "text": "Fewer homes are for sale and fewer are selling, while prices are falling. Buyers have more room to negotiate, and sellers should price to the market.",
+      "spokenText": "Fewer homes are for sale and fewer are selling, while prices are falling. Buyers have more room to negotiate, and sellers should price to the market.",
+      "visual": {
+        "kind": "insight",
+        "title": "What it means",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Fewer homes are for sale and fewer are selling, while prices are falling. Buyers have more room to negotiate, and sellers should price to the market."
+      }
     },
     {
       "id": "cta",
-      "text": "Call colby test test at (916) 212-8640."
+      "role": "cta",
+      "text": "Buying or selling in Lancaster and Quartz Hill? Sign up for your free monthly market report at AgentsAutomated.com/market/93536.",
+      "spokenText": "Buying or selling in Lancaster and Quartz Hill? Sign up for your free monthly market report at agents automated dot com slash market slash 93536.",
+      "visual": {
+        "kind": "cta",
+        "title": "Buying or selling in Lancaster and Quartz Hill?",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Sign up for your free monthly market report at AgentsAutomated.com/market/93536."
+      }
     }
   ],
   "stats": {
     "medianPrice": 519734.0,
     "medianPriceChange": -6.015551537070524,
+    "pricePerSqft": 257.38,
+    "pricePerSqftChange": -2.0922093730979916,
     "activeListings": 492.0,
     "activeListingsChange": -9.89010989010989,
     "daysOnMarket": 54.0,
@@ -33,12 +86,18 @@
     "soldHomesChange": -14.285714285714286
   },
   "hookMetric": {
-    "value": "9.9%",
-    "label": "Listings down",
+    "value": "14%",
+    "label": "Homes sold down",
     "context": "Compared with this time last year"
   },
   "area": "Lancaster & Quartz Hill (93536)",
-  "maxDurationSeconds": 30,
-  "targetDurationSeconds": 24,
-  "regenerationAttempt": 0
+  "hookRole": "homes_sold",
+  "insightKey": "down|down|down",
+  "ctaLinks": {
+    "reportUrl": "https://AgentsAutomated.com/market/93536?utm_source=youtube&utm_medium=shorts&utm_campaign=2026-10&utm_content=93536",
+    "reportDisplay": "AgentsAutomated.com/market/93536"
+  },
+  "footerCta": "colby test test (916) 212-8640",
+  "headerTitle": "October Market Report for:",
+  "headerArea": "Lancaster, Quartz Hill (93536)"
 }

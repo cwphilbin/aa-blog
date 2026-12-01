@@ -1,5 +1,13 @@
 Approved monthly-content baseline
 
+The explicit 2026-11-30 approval promotes the already-approved December-wording
+long-form renders to primary files 1/2 and the exact approved SHORTS-template-v6
+93536/33312 videos to files 3/4. Blog and email baseline bytes are unchanged.
+The retained long-form/blog/email fixtures remain 93536/90004;
+render-inputs/shorts-fixtures.json independently binds the two approved Shorts.
+The approval history, exact scene/caption/voice evidence, and strict comparisons
+remain recorded in manifest.json. Existing review directories are untouched.
+
 The eleven approved assets are retained byte-for-byte, except the explicitly approved fresh HTML files 5, 6 and 10. Their desktop/mobile screenshots match the review originals. Desktop review files remain untouched.
 
 manifest.json records SHA-256 hashes, exact 93536/90004 inputs, prompt/model versions, the user approval, and the comparison policy. video-evidence contains the approved native scene PNGs and actual render receipts. The four already-fresh comparison renders passed every 1fps SSIM sample at or above 0.99; audio, scene PNGs, captions/narration and Remotion props match exactly. Only generated bundle path comments and their derived app hash are ignored for file 9. All other HTML/metadata bytes must match.

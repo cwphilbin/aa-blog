@@ -1,0 +1,35 @@
+{
+  "text": "Lancaster and Quartz Hill October Market Report: sales and prices are both down. Listen to find out why. 186 homes sold in the 3 months ending October, down 14% from last year.",
+  "kind": "shorts",
+  "voice": "Ashley",
+  "config": {
+    "model": "inworld-tts-2-flash",
+    "gender_source": "agent.voicePreference",
+    "default_gender": "female",
+    "selected_voices": {
+      "female": "Ashley",
+      "male": "Alex"
+    },
+    "candidate_voices": {
+      "female": [
+        "Ashley"
+      ],
+      "male": [
+        "Alex"
+      ]
+    },
+    "styles": {
+      "shorts": "Normal conversational speed; native Inworld delivery, speakingRate 1.0.",
+      "long_form": "Normal conversational speed; native Inworld delivery, speakingRate 1.0."
+    },
+    "sample": {
+      "zip": "93536",
+      "month": "2026-10",
+      "duration_seconds": 10,
+      "transcript_file": "../../scripts/voice_sample_93536.txt"
+    },
+    "speaking_rate": 1.0
+  },
+  "durationSeconds": 13.08,
+  "sha256": "59c82c445e16656c43d63aa4484e6332ccef2004a2d73f7e9e407faf4c5c66e7"
+}

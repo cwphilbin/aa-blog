@@ -1,0 +1,107 @@
+[
+  {
+    "text": "Fort Lauderdale and Riverland October Market Report: sales are down, but prices are up. Listen to find out why. 123 homes sold in the 3 months ending October, down 21% from last year.",
+    "audioFile": "media/3d5028f2eb538b02483ea05302ea190967c9d9dddefdd0f993e8f2ff15961d84.wav",
+    "audioUrl": "media://3d5028f2eb538b02483ea05302ea190967c9d9dddefdd0f993e8f2ff15961d84.wav",
+    "durationSeconds": 13.76,
+    "ttsModel": "inworld-tts-2-flash",
+    "ttsVoice": "Ashley",
+    "ttsStyle": "shorts",
+    "playbackRate": 1,
+    "id": "hook",
+    "role": "homes_sold",
+    "spokenText": "Fort Lauderdale and Riverland October Market Report: sales are down, but prices are up. Listen to find out why. 123 homes sold in the 3 months ending October, down 21% from last year.",
+    "visual": {
+      "kind": "stat",
+      "title": "Homes sold",
+      "bigStat": "123",
+      "change": "down 21% from last year",
+      "takeaway": "",
+      "body": ""
+    }
+  },
+  {
+    "text": "And just 447 homes are for sale, down 17%.",
+    "audioFile": "media/b28ed0307a672b2860b27bc22db25f305cf13fe2f6043e4339a99ee615631bf5.wav",
+    "audioUrl": "media://b28ed0307a672b2860b27bc22db25f305cf13fe2f6043e4339a99ee615631bf5.wav",
+    "durationSeconds": 4.94,
+    "ttsModel": "inworld-tts-2-flash",
+    "ttsVoice": "Ashley",
+    "ttsStyle": "shorts",
+    "playbackRate": 1,
+    "id": "context",
+    "role": "active_listings",
+    "spokenText": "And just 447 homes are for sale, down 17%.",
+    "visual": {
+      "kind": "stat",
+      "title": "Homes are for sale",
+      "bigStat": "447",
+      "change": "down 17% from last year",
+      "takeaway": "",
+      "body": ""
+    }
+  },
+  {
+    "text": "Which puts the median price at $549K, up 8%.",
+    "audioFile": "media/10f4e09094c59bca82534aa005bd38de656a87a0a00ddfdc10ea2d1970d7c946.wav",
+    "audioUrl": "media://10f4e09094c59bca82534aa005bd38de656a87a0a00ddfdc10ea2d1970d7c946.wav",
+    "durationSeconds": 5.11,
+    "ttsModel": "inworld-tts-2-flash",
+    "ttsVoice": "Ashley",
+    "ttsStyle": "shorts",
+    "playbackRate": 1,
+    "id": "shift",
+    "role": "median_sales_price",
+    "spokenText": "Which puts the median price at $549 thousand, up 8%.",
+    "visual": {
+      "kind": "stat",
+      "title": "Median price",
+      "bigStat": "$549K",
+      "change": "up 8% from last year",
+      "takeaway": "",
+      "body": ""
+    }
+  },
+  {
+    "text": "Fewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast.",
+    "audioFile": "media/dd0cfebead0a1c7590b0fe7cbdd0eeca8f4df2de16a0e8e9c1de05db4a1b9fe8.wav",
+    "audioUrl": "media://dd0cfebead0a1c7590b0fe7cbdd0eeca8f4df2de16a0e8e9c1de05db4a1b9fe8.wav",
+    "durationSeconds": 8.41,
+    "ttsModel": "inworld-tts-2-flash",
+    "ttsVoice": "Ashley",
+    "ttsStyle": "shorts",
+    "playbackRate": 1,
+    "id": "takeaway",
+    "role": "insight",
+    "spokenText": "Fewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast.",
+    "visual": {
+      "kind": "insight",
+      "title": "What it means",
+      "bigStat": "",
+      "change": "",
+      "takeaway": "",
+      "body": "Fewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast."
+    }
+  },
+  {
+    "text": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+    "audioFile": "media/e9a0664c8a7650c0235f7fbab09fc637ae26fd837dd98abb3d7db43d6081e178.wav",
+    "audioUrl": "media://e9a0664c8a7650c0235f7fbab09fc637ae26fd837dd98abb3d7db43d6081e178.wav",
+    "durationSeconds": 8.04,
+    "ttsModel": "inworld-tts-2-flash",
+    "ttsVoice": "Ashley",
+    "ttsStyle": "shorts",
+    "playbackRate": 1,
+    "id": "cta",
+    "role": "cta",
+    "spokenText": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at agents automated dot com.",
+    "visual": {
+      "kind": "cta",
+      "title": "Agents: local buyers and sellers are looking for help right now.",
+      "bigStat": "",
+      "change": "",
+      "takeaway": "",
+      "body": "Sponsor this market report at AgentsAutomated.com."
+    }
+  }
+]

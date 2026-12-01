@@ -287,6 +287,31 @@
     "2-long-form-no-agent.mp4": "7f1294d981e67ae526aa262cc259346dfafe633a0878d669136f5cfb71a03a6b",
     "9-blog-embed.html": "1293a8ed0811ed709b35dd97d2253d0e6f9e4d11878a6e0811d02b1ffe92e6f3",
     "10-subdomain.html": "94c7425c60fc572b87e1ee806bdb3d0625fb541e020a5ee6805fdd9d2da7d69b",
-    "11-youtube-metadata.txt": "9e22536c2e7df8b10ea13049d501798de4a361ec0378a144f2bb26794c8289dc"
+    "11-youtube-metadata.txt": "bada12078cb53a771d37992a8214443a6c63c8aed77797346dd2f048b59108a6"
+  },
+  "shortsV6Approval": {
+    "explicitUserApproval": true,
+    "sourceReviewDirectory": "/Users/colbyphilbin/Desktop/AA-review/SHORTS-template-v6",
+    "reviewHashes": {
+      "93536-short.mp4": "d188ccac0c174b9520dac9116e21fba9a1c47ac80cc02ad26ef369a1bfe18ed5",
+      "33312-short.mp4": "862abd195856d9c1ba374f3112c24e04208f5a3863f0185c6a3f6d9bc5f5c8a0",
+      "narration.txt": "311ccf6b9b850883175be6e371dbf0a24591a9fa49a265b30c8dba2eb8ae9c78",
+      "frames/33312-04-takeaway.png": "b8edd6dc7eb5633ddc1fd7f22ea253ef696a126d23f60df57c17724f00339eaf",
+      "frames/33312-05-cta.png": "f31e0c49375e5f7df98adbafd321bcc4adb098e89dfec77a5eb26f10e24c9125",
+      "frames/93536-04-takeaway.png": "a909ba72dfe9b295896ba2ec71c80412003ccc5122e4608450850ed1d8cced17",
+      "frames/93536-05-cta.png": "8ec9008e5955909eb6f3b124f19212c0ad28c63660a60f5e4d240c7eff8425ae",
+      "frames/93536-01-hook.png": "8a638b4344ff89ad9425592124a8e38e3c236293ead19d5f81531d1094a9f33b",
+      "frames/33312-02-context.png": "13bbb4d9733153535a84df19e114c3a44b6f637977990ec77b1ba2ffc2253ba2",
+      "frames/33312-01-hook.png": "73498238235acb09f8a23caaedcbbe2571af87cb947ce2ebbaf0dcf2835c4270",
+      "frames/33312-03-shift.png": "e57c1ccf830c217f87d099a1f5a370e5b18ee17930027424c01c7c008201a53d",
+      "frames/93536-02-context.png": "39ac535fc744f84710f00a1e2e6a52096e50a1e14db255c1cea0e4c643783e1e",
+      "frames/93536-03-shift.png": "a2d55309b7f85caf690da1239ab854ee2dd39c49cc92859aaf639d78e8d84e15"
+    },
+    "shortFixtures": {
+      "93536": "93536",
+      "90004": "33312"
+    },
+    "longFormMetadataUnchanged": true,
+    "blogEmailUnchanged": true
   }
 }

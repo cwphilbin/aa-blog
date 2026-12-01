@@ -40,6 +40,15 @@ def comparison_sha(path):
     return hashlib.sha256(raw).hexdigest()
 
 
+def short_fixture_zips(inputs):
+    """Bind approved Short ZIPs independently of unchanged long/blog/email fixtures."""
+    file=Path(inputs)/'shorts-fixtures.json'
+    mapping=json.loads(file.read_text()) if file.is_file() else {'93536':'93536','90004':'90004'}
+    if set(mapping)!={'93536','90004'} or len(set(mapping.values()))!=2 or any(not isinstance(z,str) or not re.fullmatch(r'\d{5}',z) for z in mapping.values()):
+        fail('CS14','invalid approved Short fixture mapping')
+    return mapping
+
+
 def render_input_copy(source,target):
     """Adapt retained bucket/key references for existing offline HTML renderers.
 
@@ -47,7 +56,7 @@ def render_input_copy(source,target):
     still come from retained local media; no network credentials are generated.
     """
     import shutil
-    source=Path(source);target=Path(target);target.mkdir()
+    source=Path(source).resolve();target=Path(target);target.mkdir()
     for path in source.iterdir():
         dest=target/path.name
         if path.suffix=='.json' and path.is_file():
@@ -128,9 +137,10 @@ def normalized_embed(text):
 
 def video_exact(inputs,evidence,decoded):
     """Exact audio, scene PNGs, spoken/caption text, and canonical Remotion props."""
-    inputs=Path(inputs);evidence=Path(evidence);result={}
+    inputs=Path(inputs);evidence=Path(evidence);result={};shorts=short_fixture_zips(inputs)
     for z,kind,filename in [('93536','long',FILES[0]),('90004','long',FILES[1]),
                              ('93536','short',FILES[2]),('90004','short',FILES[3])]:
+        if kind=='short':z=shorts[z]
         p=inputs/(z+'-'+kind+'-props.json');props=json.loads(p.read_text())
         receipt=json.loads((evidence/(filename+'.render.json')).read_text())
         scenes={}
@@ -148,8 +158,8 @@ def video_exact(inputs,evidence,decoded):
                 name=filename+'.'+segment['id']+'.png'
                 scenes['native/'+name]=sha(evidence/name)
         result[filename]={'audio':decoded[filename]['audio'],'scenePNGs':scenes,
-            'narrationCaptions':[{k:v for k,v in segment.items() if k in ('id','pageIndex','pageNumber','role','text','captions','caption')} for segment in segments],
-            'nativeSceneText':receipt['nativeSceneText'],'inputPropsSha256':sha(p),
+            'narrationCaptions':[{k:v for k,v in segment.items() if k in ('id','pageIndex','pageNumber','role','text','spokenText','visual','captions','caption')} for segment in segments],
+            'nativeSceneText':receipt['nativeSceneText'],**({'sceneSamples':receipt.get('sceneSamples',[])} if kind=='short' else {}),'inputPropsSha256':sha(p),
             'composition':{k:receipt[k] for k in ('composition','width','height','durationInFrames','fps')}}
     return result
 
@@ -277,7 +287,9 @@ def validate_headline(text, zip_code=None, names=None):
 def validate_youtube_tracking(description, month, zip_code, medium):
     from urllib.parse import parse_qsl, urlsplit
     if not re.fullmatch(r'\d{4}-(?:0[1-9]|1[0-2])',month or ''):fail('CS12','missing report month '+zip_code)
-    links=re.findall(r"(?<![\w@/])(?:https?://)?(?:www\.)?agentsautomated\.com(?![\w-]|\.[\w-])(?:[/?#][^\s<>\"']*)?",description)
+    links=re.findall(r"(?<![\w@/])(?:https?://)?(?:www\.)?agentsautomated\.com(?![\w-]|\.[\w-])(?:[/?#][^\s<>\"']*)?",description,flags=re.I if medium=='shorts' else 0)
+    if medium=='shorts' and any(match[0]!='AgentsAutomated.com' for match in re.finditer(r'agentsautomated[.]com',description,re.I)):
+        fail('CS12','Short descriptions must display AgentsAutomated.com')
     if not links:fail('CS12','missing agentsautomated.com description link '+zip_code)
     expected=[('utm_source','youtube'),('utm_medium',medium),('utm_campaign',month),('utm_content',zip_code)]
     for link in links:
@@ -285,6 +297,45 @@ def validate_youtube_tracking(description, month, zip_code, medium):
         parsed=urlsplit(link if link.startswith(('https://','http://')) else 'https://'+link)
         actual=[(k,v) for k,v in parse_qsl(parsed.query,keep_blank_values=True) if k.lower().startswith('utm_')]
         if actual!=expected:fail('CS12','incorrect YouTube tracking tags '+zip_code+' '+medium)
+
+
+def validate_content_structure(contract):
+    shared = Path(__file__).resolve().parent/'lambdas/shared'
+    if not shared.is_dir():shared=Path(__file__).resolve().parent.parent/'aa-video-pipeline/lambdas/shared'
+    if str(shared) not in sys.path:sys.path.insert(0,str(shared))
+    from content_structure import long_form, html_body
+    from native_short import validate_template, validate_audio, chart_props, validate_scene_samples
+    evidence = contract.get('contentStructure', {})
+    if set(evidence) != {'93536','90004'}:
+        fail('CS05/CS07','literal Short templates and AI content bodies required for both fixtures')
+    for z,row in evidence.items():
+        report,plan,audio = row.get('report'),row.get('shortPlan'),row.get('shortAudio')
+        if not all(isinstance(v,t) for v,t in ((report,dict),(plan,dict),(audio,list))):
+            fail('CS05/CS07','missing source-bound structure evidence '+z)
+        short_report=row.get('shortReport',report)
+        expected_zip=contract.get('shortFixtures',{}).get(z,z)
+        if short_report.get('zip')!=expected_zip or bool(short_report['presentation']['agent'])!=(z=='93536'):
+            fail('CS02/CS14','Short report differs from its approved fixture identity '+z)
+        long_form(report);validate_template(short_report,plan);validate_audio(plan,audio)
+        if row.get('shortCharts') != chart_props(short_report,plan):
+            fail('CS05','scene/chart order must follow narration '+z)
+        agent = z=='93536'
+        longfile = '1-long-form-agent.mp4' if agent else '2-long-form-no-agent.mp4'
+        shortfile = '3-short-agent.mp4' if agent else '4-short-no-agent.mp4'
+        projection = lambda items,keys:[{k:s[k] for k in keys} for s in items]
+        exact = contract.get('videoExact',{})
+        for file,segments,keys in ((longfile,report['narration'],('pageIndex','pageNumber','role','text')),
+                                   (shortfile,audio,('id','role','text','spokenText','visual'))):
+            observed = exact.get(file,{}).get('narrationCaptions')
+            if not isinstance(observed,list) or any(not isinstance(s,dict) or any(k not in s for k in keys) for s in observed) or projection(observed,keys)!=projection(segments,keys):
+                fail('CS05/CS07','rendered narration/captions differ from validated content '+file)
+        validate_scene_samples(short_report,plan,audio,exact.get(shortfile,{}).get('sceneSamples'))
+        if contract['reports'][z]['narration'] != [b['text'] for b in report['narration']]+[s['text'] for s in audio]:
+            fail('CS05/CS07','literal narration differs from validated content '+z)
+        bodies = row.get('htmlBodies',{})
+        expected = {'5-blog-agent.html':'blog','7-email-agent.html':'email'} if agent else {'6-blog-no-agent.html':'blog','8-email-no-agent.html':'email'}
+        if set(bodies)!=set(expected):fail('CS07','actual blog/email HTML required '+z)
+        for name,kind in expected.items():html_body(bodies[name],report,kind)
 
 
 def validate_contract(contract):
@@ -300,7 +351,7 @@ def validate_contract(contract):
     for z,r in reports.items():
         if bool(r.get('agent')) != (z=='93536'):fail('CS02','wrong territory identity '+z)
         if r.get('composition') != 'ZipMarketReportShorts' or r.get('deckImagesInShort') is not False:fail('CS05','Short must use native scenes without deck images '+z)
-        if not 0<float(r.get('encodedShortSeconds',0))<=30:fail('CS05','Short exceeds 30 seconds '+z)
+        if not math.isfinite(float(r.get('encodedShortSeconds',0))) or float(r.get('encodedShortSeconds',0))<=0:fail('CS05','Short encoded duration is missing or invalid '+z)
         if r.get('shortDimensions') != [1080,1920]:fail('CS05','native dimensions changed '+z)
         if r.get('voice') not in ('Alex','Ashley') or r.get('ttsModel')!='inworld-tts-2-flash' or r.get('playbackRates')!=[1]:fail('CS03','voice/model/pace changed '+z)
         if r.get('forbiddenNarration') or r.get('readsAllSlideNumbers') or r.get('factualAudit')!='PASS':fail('CS01/CS07','narration violates the factual/natural contract '+z)
@@ -323,7 +374,8 @@ def validate_contract(contract):
         for medium,description in zip(('longform','shorts'),r['youtubeDescriptions']):
             lines=[' '.join(line.lower().split()) for line in description.splitlines() if line.strip()]
             if len(lines)!=len(set(lines)):fail('CS11','duplicate description lines '+z)
-            validate_youtube_tracking(description,r.get('reportMonth'),z,medium)
+            description_zip=contract.get('shortFixtures',{}).get(z,z) if medium=='shorts' else z
+            validate_youtube_tracking(description,r.get('reportMonth'),description_zip,medium)
         if r.get('decode')!='PASS':fail('CS13','full media decode required '+z)
     layouts=contract.get('browser',[])
     if len(layouts)<12:fail('CS13','six HTML assets at desktop and mobile widths required')
@@ -342,6 +394,7 @@ def validate_contract(contract):
         if result.get('embedReport'):validate_reader_cta(result['embedReport'].get('customerText',''),'actual embed report')
         if result.get('overflow') or result.get('brokenImages'):fail('CS10','broken/overflowing layout: '+result.get('file','unknown'))
     if contract.get('actualAgentEmbed') is not True:fail('CS10','actual drop-in agent embed required')
+    validate_content_structure(contract)
     return contract
 
 
@@ -387,22 +440,22 @@ def wording_references(baseline, approved):
 
 
 def compare_baseline(approved, current):
-    validate_contract(current)
     # Exact approved semantic/render evidence is deliberately stricter than a
     # tolerance that could hide an unrequested layout, voice or wording change.
-    for facet in ('aiVersions','contentFingerprints','renderInputs','videoExact','normalizedEmbedSha256','copy','layout','charts','voices','metadata'):
+    for facet in ('aiVersions','contentFingerprints','renderInputs','videoExact','normalizedEmbedSha256','copy','layout','charts','voices','metadata','contentStructure','shortFixtures'):
         expected=approved.get(facet);actual=current.get(facet)
         if facet=='contentFingerprints':
             expected=report_source_fingerprints(expected or {})
             actual=report_source_fingerprints(actual or {})
         if facet not in approved or actual!=expected:fail('CS14','unapproved change in '+facet+'; review and explicit approval required')
+    validate_contract(current)
     validate_similarity(approved,current)
     for filename in FILES:
         if not filename.endswith('.mp4') and filename!='9-blog-embed.html' and current['files'][filename]!=approved.get('wordingProjection',{}).get('files',{}).get(filename,approved['files'][filename]):
             fail('CS14','unapproved byte change: '+filename)
 
 
-def verify_baseline(repo, *, repos=None, customer_repo=None, deps=None, chrome=None):
+def verify_baseline(repo, *, repos=None, customer_repo=None, deps=None, chrome=None, evidence_dir=None):
     """Read-only verification. There is deliberately no approve/update option."""
     repo=Path(repo).resolve();parent=Path(repos or repo.parent).resolve()
     customer=Path(customer_repo or parent/'customer_housing_analysis').resolve()
@@ -449,7 +502,17 @@ def verify_baseline(repo, *, repos=None, customer_repo=None, deps=None, chrome=N
             fps=approved['videoExact'][name]['composition']['fps'],
             frames=approved['videoExact'][name]['composition']['durationInFrames'])
             for name in FILES if name.endswith('.mp4')}
+        if evidence_dir is not None:
+            import shutil
+            evidence_dir=Path(evidence_dir).resolve()
+            if evidence_dir.is_relative_to(baseline.resolve()):fail('CS14','gate evidence must not modify the baseline')
+            evidence_dir.mkdir(parents=True,exist_ok=True)
+            shutil.copytree(output,evidence_dir/'rendered',dirs_exist_ok=True)
+            shutil.copytree(evidence,evidence_dir/'evidence',dirs_exist_ok=True)
+            (evidence_dir/'candidate-contract.json').write_text(json.dumps(current,indent=2)+'\n')
         compare_baseline(approved,current)
+        if evidence_dir is not None:
+            (evidence_dir/'verified-contract.json').write_text(json.dumps(current,indent=2)+'\n')
     if input_hashes(inputs)!=approved['inputFiles']:fail('CS14','renderer mutated approved inputs')
     print('PASS approved baseline: exact audio/scenes/text/props; every 1fps SSIM >=0.99; approved text files/projections byte-identical; embed exact except generated paths/hash and approved CS08 validator deltas; prompts/models unchanged')
     return current

@@ -1,16 +1,1098 @@
 {
-  "identity": "b9ae25e04da3f3e54d6ab70c9ee643255f56e70f72243eadbba35944127cdd1f",
-  "sha256": "31859b837e68be8402fcd4cd244570cbc883e703999eea5f7fef7e1a2d172f98",
+  "identity": "74708dfd9a4638b80a85a4cb87c544ada005a8fc3587e7a2cf7a8f502e0f0e06",
+  "sha256": "862abd195856d9c1ba374f3112c24e04208f5a3863f0185c6a3f6d9bc5f5c8a0",
   "composition": "ZipMarketReportShorts",
   "width": 1080,
   "height": 1920,
-  "durationInFrames": 894,
+  "durationInFrames": 1211,
   "fps": 30,
   "nativeSceneText": [
-    "90004 / Los Angeles County\nOctober 2026\nListings up\n1.9%\nCompared with this time last year\n134\n23,383\n144\n23,816\n155\n24,249\n165\n24,682\n175\n25,115\nMay\nJun\nJul\nAug\nSep\nOct\nHancock Park & Larchmont (90004)\nLos Angeles\n*3 months ending October 2026\nLarchmont,\n90004.\nFrom\nClaim this territory →\nagentsautomated.com\n Hancock Park & Larchmont (90004) vs Los Angeles",
-    "90004 / Los Angeles County\nOctober 2026\nMedian price\n$1.28M\n-26.3%\nvs last year\nMedian sale price\n$820K\n$1.08M\n$1.33M\n$1.59M\n$1.85M\nMay\nJun\nJul\nAug\nSep\nOct\nHancock Park & Larchmont (90004)\nLos Angeles\n*3 months ending October 2026\nBudget\n$1.28M\nmedian,\nClaim this territory →\nagentsautomated.com\n Hancock Park & Larchmont (90004) vs Los Angeles",
-    "90004 / Los Angeles County\nOctober 2026\nActive listings\n165\n+1.9%\nvs last year\nActive listings\n134\n23,383\n144\n23,816\n155\n24,249\n165\n24,682\n175\n25,115\nMay\nJun\nJul\nAug\nSep\nOct\nHancock Park & Larchmont (90004)\nLos Angeles\n*3 months ending October 2026\nCompare\n165\nhomes.\nClaim this territory →\nagentsautomated.com\n Hancock Park & Larchmont (90004) vs Los Angeles",
-    "90004 / Los Angeles County\nOctober 2026\nMedian days on market\n60\n-11.8%\nvs last year\nMedian days on market\n39\n47\n55\n63\n71\nMay\nJun\nJul\nAug\nSep\nOct\nHancock Park & Larchmont (90004)\nLos Angeles\n*3 months ending October 2026\nPlan:\nmedian\n60\nClaim this territory →\nagentsautomated.com\n Hancock Park & Larchmont (90004) vs Los Angeles",
-    "90004 / Los Angeles County\nOctober 2026\nListings up\n1.9%\nCompared with this time last year\n134\n23,383\n144\n23,816\n155\n24,249\n165\n24,682\n175\n25,115\nMay\nJun\nJul\nAug\nSep\nOct\nHancock Park & Larchmont (90004)\nLos Angeles\n*3 months ending October 2026\nin\nLos\nAngeles\nClaim this territory →\nagentsautomated.com\n Hancock Park & Larchmont (90004) vs Los Angeles"
+    "October Market Report for:\nFort Lauderdale, Riverland (33312)\nHomes sold\n123\ndown 21% from last year\n117\n5,764\n133\n6,219\n150\n6,674\n166\n7,128\n182\n7,583\nMay\nJun\nJul\nAug\nSep\nOct\nFort Lauderdale & Riverland (33312)\nBroward\n*3 months ending October 2026\nAgents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.\nRiverland\nOctober\nMarket\n Fort Lauderdale & Riverland (33312) vs Broward",
+    "October Market Report for:\nFort Lauderdale, Riverland (33312)\nHomes are for sale\n447\ndown 17% from last year\n437\n17,020\n463\n17,692\n490\n18,364\n516\n19,036\n542\n19,707\nMay\nJun\nJul\nAug\nSep\nOct\nFort Lauderdale & Riverland (33312)\nBroward\n*3 months ending October 2026\nAgents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.\nhomes\nare\nfor\n Fort Lauderdale & Riverland (33312) vs Broward",
+    "October Market Report for:\nFort Lauderdale, Riverland (33312)\nMedian price\n$549K\nup 8% from last year\n$436K\n$467K\n$499K\n$531K\n$562K\nMay\nJun\nJul\nAug\nSep\nOct\nFort Lauderdale & Riverland (33312)\nBroward\n*3 months ending October 2026\nAgents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.\nmedian\nprice\nat\n Fort Lauderdale & Riverland (33312) vs Broward",
+    "October Market Report for:\nFort Lauderdale, Riverland (33312)\nWhat it means\nFewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast.\nAgents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.\nfewer\nare\nselling,",
+    "October Market Report for:\nFort Lauderdale, Riverland (33312)\nAgents: local buyers and sellers are looking for help right now.\nSponsor this market report at AgentsAutomated.com.\nand\nsellers\nare"
+  ],
+  "captionSamples": [
+    {
+      "id": "hook",
+      "text": "Riverland October Market",
+      "narration": "Fort Lauderdale and Riverland October Market Report: sales are down, but prices are up. Listen to find out why. 123 homes sold in the 3 months ending October, down 21% from last year."
+    },
+    {
+      "id": "context",
+      "text": "homes are for",
+      "narration": "And just 447 homes are for sale, down 17%."
+    },
+    {
+      "id": "shift",
+      "text": "median price at",
+      "narration": "Which puts the median price at $549K, up 8%."
+    },
+    {
+      "id": "takeaway",
+      "text": "fewer are selling,",
+      "narration": "Fewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast."
+    },
+    {
+      "id": "cta",
+      "text": "and sellers are",
+      "narration": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com."
+    }
+  ],
+  "sceneSamples": [
+    {
+      "id": "hook",
+      "phase": "opening",
+      "frame": 2,
+      "scene": {
+        "title": "Homes sold",
+        "bigStat": "123",
+        "change": "down 21% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(196, 61, 61)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "Fort Lauderdale and",
+        "fullCaption": "Fort Lauderdale and Riverland October Market Report: sales are down, but prices are up. Listen to find out why. 123 homes sold in the 3 months ending October, down 21% from last year.",
+        "area": "Fort Lauderdale, Riverland (33312)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "homes_sold",
+        "footerCta": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+        "legendOffsets": [
+          0.00762939453125,
+          0.00762939453125
+        ]
+      }
+    },
+    {
+      "id": "hook",
+      "phase": "middle",
+      "frame": 60,
+      "scene": {
+        "title": "Homes sold",
+        "bigStat": "123",
+        "change": "down 21% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(196, 61, 61)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "Riverland October Market",
+        "fullCaption": "Fort Lauderdale and Riverland October Market Report: sales are down, but prices are up. Listen to find out why. 123 homes sold in the 3 months ending October, down 21% from last year.",
+        "area": "Fort Lauderdale, Riverland (33312)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "homes_sold",
+        "footerCta": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+        "legendOffsets": [
+          0.00787353515625,
+          0.00787353515625
+        ]
+      }
+    },
+    {
+      "id": "hook",
+      "phase": "closing",
+      "frame": 412,
+      "scene": {
+        "title": "Homes sold",
+        "bigStat": "123",
+        "change": "down 21% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(196, 61, 61)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "from last year.",
+        "fullCaption": "Fort Lauderdale and Riverland October Market Report: sales are down, but prices are up. Listen to find out why. 123 homes sold in the 3 months ending October, down 21% from last year.",
+        "area": "Fort Lauderdale, Riverland (33312)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "homes_sold",
+        "footerCta": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+        "legendOffsets": [
+          0.0081787109375,
+          0.0081787109375
+        ]
+      }
+    },
+    {
+      "id": "context",
+      "phase": "opening",
+      "frame": 415,
+      "scene": {
+        "title": "Homes are for sale",
+        "bigStat": "447",
+        "change": "down 17% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(196, 61, 61)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "And just 447",
+        "fullCaption": "And just 447 homes are for sale, down 17%.",
+        "area": "Fort Lauderdale, Riverland (33312)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "active_listings",
+        "footerCta": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+        "legendOffsets": [
+          0.0076904296875,
+          0.0076904296875
+        ]
+      }
+    },
+    {
+      "id": "context",
+      "phase": "middle",
+      "frame": 473,
+      "scene": {
+        "title": "Homes are for sale",
+        "bigStat": "447",
+        "change": "down 17% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(196, 61, 61)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "homes are for",
+        "fullCaption": "And just 447 homes are for sale, down 17%.",
+        "area": "Fort Lauderdale, Riverland (33312)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "active_listings",
+        "footerCta": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+        "legendOffsets": [
+          0.008056640625,
+          0.008056640625
+        ]
+      }
+    },
+    {
+      "id": "context",
+      "phase": "closing",
+      "frame": 561,
+      "scene": {
+        "title": "Homes are for sale",
+        "bigStat": "447",
+        "change": "down 17% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(196, 61, 61)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "sale, down 17%.",
+        "fullCaption": "And just 447 homes are for sale, down 17%.",
+        "area": "Fort Lauderdale, Riverland (33312)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "active_listings",
+        "footerCta": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+        "legendOffsets": [
+          0.0081787109375,
+          0.0081787109375
+        ]
+      }
+    },
+    {
+      "id": "shift",
+      "phase": "opening",
+      "frame": 564,
+      "scene": {
+        "title": "Median price",
+        "bigStat": "$549K",
+        "change": "up 8% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(46, 125, 50)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "Which puts the",
+        "fullCaption": "Which puts the median price at $549K, up 8%.",
+        "area": "Fort Lauderdale, Riverland (33312)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "median_sales_price",
+        "footerCta": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+        "legendOffsets": [
+          0.00762939453125,
+          0.00762939453125
+        ]
+      }
+    },
+    {
+      "id": "shift",
+      "phase": "middle",
+      "frame": 622,
+      "scene": {
+        "title": "Median price",
+        "bigStat": "$549K",
+        "change": "up 8% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(46, 125, 50)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "median price at",
+        "fullCaption": "Which puts the median price at $549K, up 8%.",
+        "area": "Fort Lauderdale, Riverland (33312)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "median_sales_price",
+        "footerCta": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+        "legendOffsets": [
+          0.0079345703125,
+          0.0079345703125
+        ]
+      }
+    },
+    {
+      "id": "shift",
+      "phase": "closing",
+      "frame": 715,
+      "scene": {
+        "title": "Median price",
+        "bigStat": "$549K",
+        "change": "up 8% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(46, 125, 50)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "$549K, up 8%.",
+        "fullCaption": "Which puts the median price at $549K, up 8%.",
+        "area": "Fort Lauderdale, Riverland (33312)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "median_sales_price",
+        "footerCta": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+        "legendOffsets": [
+          0.0081787109375,
+          0.0081787109375
+        ]
+      }
+    },
+    {
+      "id": "takeaway",
+      "phase": "opening",
+      "frame": 718,
+      "scene": {
+        "title": "What it means",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Fewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast.",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": null,
+          "change": null,
+          "body": {
+            "fontSize": "42px",
+            "fontWeight": "400",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "Fewer homes are",
+        "fullCaption": "Fewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast.",
+        "area": "Fort Lauderdale, Riverland (33312)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": {
+          "position": "absolute",
+          "top": "210px",
+          "bottom": "440px",
+          "left": "80px",
+          "right": "80px",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "gap": "36px",
+          "textAlign": "start",
+          "titleAlign": "start",
+          "bodyAlign": "start",
+          "titleLineHeight": "73.16px",
+          "bodyLineHeight": "54.6px",
+          "bodyMarginTop": "0px"
+        },
+        "chartRole": "",
+        "footerCta": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+        "legendOffsets": []
+      }
+    },
+    {
+      "id": "takeaway",
+      "phase": "middle",
+      "frame": 776,
+      "scene": {
+        "title": "What it means",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Fewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast.",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": null,
+          "change": null,
+          "body": {
+            "fontSize": "42px",
+            "fontWeight": "400",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "fewer are selling,",
+        "fullCaption": "Fewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast.",
+        "area": "Fort Lauderdale, Riverland (33312)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": {
+          "position": "absolute",
+          "top": "210px",
+          "bottom": "440px",
+          "left": "80px",
+          "right": "80px",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "gap": "36px",
+          "textAlign": "start",
+          "titleAlign": "start",
+          "bodyAlign": "start",
+          "titleLineHeight": "73.16px",
+          "bodyLineHeight": "54.6px",
+          "bodyMarginTop": "0px"
+        },
+        "chartRole": "",
+        "footerCta": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+        "legendOffsets": []
+      }
+    },
+    {
+      "id": "takeaway",
+      "phase": "closing",
+      "frame": 968,
+      "scene": {
+        "title": "What it means",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Fewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast.",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": null,
+          "change": null,
+          "body": {
+            "fontSize": "42px",
+            "fontWeight": "400",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "ready to move fast.",
+        "fullCaption": "Fewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast.",
+        "area": "Fort Lauderdale, Riverland (33312)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": {
+          "position": "absolute",
+          "top": "210px",
+          "bottom": "440px",
+          "left": "80px",
+          "right": "80px",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "gap": "36px",
+          "textAlign": "start",
+          "titleAlign": "start",
+          "bodyAlign": "start",
+          "titleLineHeight": "73.16px",
+          "bodyLineHeight": "54.6px",
+          "bodyMarginTop": "0px"
+        },
+        "chartRole": "",
+        "footerCta": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+        "legendOffsets": []
+      }
+    },
+    {
+      "id": "cta",
+      "phase": "opening",
+      "frame": 971,
+      "scene": {
+        "title": "Agents: local buyers and sellers are looking for help right now.",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Sponsor this market report at AgentsAutomated.com.",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": null,
+          "change": null,
+          "body": {
+            "fontSize": "42px",
+            "fontWeight": "400",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "Agents: local buyers",
+        "fullCaption": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+        "area": "Fort Lauderdale, Riverland (33312)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": true,
+        "cardLayout": {
+          "position": "absolute",
+          "top": "210px",
+          "bottom": "440px",
+          "left": "80px",
+          "right": "80px",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "gap": "36px",
+          "textAlign": "start",
+          "titleAlign": "start",
+          "bodyAlign": "start",
+          "titleLineHeight": "73.16px",
+          "bodyLineHeight": "54.6px",
+          "bodyMarginTop": "0px"
+        },
+        "chartRole": "",
+        "footerCta": "",
+        "legendOffsets": []
+      }
+    },
+    {
+      "id": "cta",
+      "phase": "middle",
+      "frame": 1029,
+      "scene": {
+        "title": "Agents: local buyers and sellers are looking for help right now.",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Sponsor this market report at AgentsAutomated.com.",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": null,
+          "change": null,
+          "body": {
+            "fontSize": "42px",
+            "fontWeight": "400",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "and sellers are",
+        "fullCaption": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+        "area": "Fort Lauderdale, Riverland (33312)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": true,
+        "cardLayout": {
+          "position": "absolute",
+          "top": "210px",
+          "bottom": "440px",
+          "left": "80px",
+          "right": "80px",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "gap": "36px",
+          "textAlign": "start",
+          "titleAlign": "start",
+          "bodyAlign": "start",
+          "titleLineHeight": "73.16px",
+          "bodyLineHeight": "54.6px",
+          "bodyMarginTop": "0px"
+        },
+        "chartRole": "",
+        "footerCta": "",
+        "legendOffsets": []
+      }
+    },
+    {
+      "id": "cta",
+      "phase": "closing",
+      "frame": 1210,
+      "scene": {
+        "title": "Agents: local buyers and sellers are looking for help right now.",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Sponsor this market report at AgentsAutomated.com.",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": null,
+          "change": null,
+          "body": {
+            "fontSize": "42px",
+            "fontWeight": "400",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "at AgentsAutomated.com.",
+        "fullCaption": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+        "area": "Fort Lauderdale, Riverland (33312)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": true,
+        "cardLayout": {
+          "position": "absolute",
+          "top": "210px",
+          "bottom": "440px",
+          "left": "80px",
+          "right": "80px",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "gap": "36px",
+          "textAlign": "start",
+          "titleAlign": "start",
+          "bodyAlign": "start",
+          "titleLineHeight": "73.16px",
+          "bodyLineHeight": "54.6px",
+          "bodyMarginTop": "0px"
+        },
+        "chartRole": "",
+        "footerCta": "",
+        "legendOffsets": []
+      }
+    }
   ]
 }

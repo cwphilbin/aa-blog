@@ -1,0 +1,17 @@
+{
+  "explicitUserBuildNoiseApproval": true,
+  "scope": "Earlier user approval permits native PNG fingerprint alignment for verified build noise without changing approved media.",
+  "reason": "Chrome portrait resampling only; visually reviewed with no visible content change. Every pixel outside x=56..155/y=1753..1852 is identical.",
+  "priorPngSha256": "3fd4a67db6d558b35601e4f0fdfd2ff9a2c2c093f7b32ffff9bdc2ad718e4732",
+  "candidatePngSha256": "348e5468442d20178c1da1af7326fcf63f5e1cca073c835284e91513853f90bd",
+  "sourcePortraitSha256": "3cd6dd3a006049c132b2c90f2c38ab0e1170d0dff812eaa5c2a4aba20536e38c",
+  "decodedPixelComparison": {
+    "approvedRGBA": "85ed7878e2c131ed160342f45fd997e2304a78ca901e5dea7e4b9131e66fcb06",
+    "candidateRGBA": "8c5af3ed495af5b6a333a8e81c43cf3f8b481c3dcaed50a3c97aa5402d32522e",
+    "changedChannels": 5929,
+    "changedPixels": 3403,
+    "maxChannelDifference": 13
+  },
+  "approvedVideoSha256": "d188ccac0c174b9520dac9116e21fba9a1c47ac80cc02ad26ef369a1bfe18ed5",
+  "approvedVideoUnchanged": true
+}

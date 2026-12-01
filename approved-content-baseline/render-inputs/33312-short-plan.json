@@ -1,0 +1,105 @@
+{
+  "layout": "native-scenes-v1",
+  "narrationMode": "locked-template-v2",
+  "segments": [
+    {
+      "id": "hook",
+      "role": "homes_sold",
+      "text": "Fort Lauderdale and Riverland October Market Report: sales are down, but prices are up. Listen to find out why. 123 homes sold in the 3 months ending October, down 21% from last year.",
+      "spokenText": "Fort Lauderdale and Riverland October Market Report: sales are down, but prices are up. Listen to find out why. 123 homes sold in the 3 months ending October, down 21% from last year.",
+      "visual": {
+        "kind": "stat",
+        "title": "Homes sold",
+        "bigStat": "123",
+        "change": "down 21% from last year",
+        "takeaway": "",
+        "body": ""
+      }
+    },
+    {
+      "id": "context",
+      "role": "active_listings",
+      "text": "And just 447 homes are for sale, down 17%.",
+      "spokenText": "And just 447 homes are for sale, down 17%.",
+      "visual": {
+        "kind": "stat",
+        "title": "Homes are for sale",
+        "bigStat": "447",
+        "change": "down 17% from last year",
+        "takeaway": "",
+        "body": ""
+      }
+    },
+    {
+      "id": "shift",
+      "role": "median_sales_price",
+      "text": "Which puts the median price at $549K, up 8%.",
+      "spokenText": "Which puts the median price at $549 thousand, up 8%.",
+      "visual": {
+        "kind": "stat",
+        "title": "Median price",
+        "bigStat": "$549K",
+        "change": "up 8% from last year",
+        "takeaway": "",
+        "body": ""
+      }
+    },
+    {
+      "id": "takeaway",
+      "role": "insight",
+      "text": "Fewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast.",
+      "spokenText": "Fewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast.",
+      "visual": {
+        "kind": "insight",
+        "title": "What it means",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Fewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast."
+      }
+    },
+    {
+      "id": "cta",
+      "role": "cta",
+      "text": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+      "spokenText": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at agents automated dot com.",
+      "visual": {
+        "kind": "cta",
+        "title": "Agents: local buyers and sellers are looking for help right now.",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Sponsor this market report at AgentsAutomated.com."
+      }
+    }
+  ],
+  "stats": {
+    "medianPrice": 549218.0,
+    "medianPriceChange": 8.220295566502463,
+    "pricePerSqft": 370.96,
+    "pricePerSqftChange": 7.5433408708760945,
+    "activeListings": 447.0,
+    "activeListingsChange": -16.75977653631285,
+    "daysOnMarket": 77.0,
+    "daysOnMarketChange": -16.304347826086957,
+    "soldHomes": 123.0,
+    "soldHomesChange": -20.64516129032258
+  },
+  "hookMetric": {
+    "value": "21%",
+    "label": "Homes sold down",
+    "context": "Compared with this time last year"
+  },
+  "area": "Fort Lauderdale & Riverland (33312)",
+  "hookRole": "homes_sold",
+  "insightKey": "up|down|down",
+  "ctaLinks": {
+    "reportUrl": "https://AgentsAutomated.com/market/33312?utm_source=youtube&utm_medium=shorts&utm_campaign=2026-10&utm_content=33312",
+    "reportDisplay": "AgentsAutomated.com/market/33312",
+    "sponsorUrl": "https://AgentsAutomated.com?utm_source=youtube&utm_medium=shorts&utm_campaign=2026-10&utm_content=33312",
+    "sponsorDisplay": "AgentsAutomated.com"
+  },
+  "footerCta": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+  "headerTitle": "October Market Report for:",
+  "headerArea": "Fort Lauderdale, Riverland (33312)"
+}

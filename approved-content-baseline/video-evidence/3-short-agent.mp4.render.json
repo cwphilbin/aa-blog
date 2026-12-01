@@ -1,16 +1,1098 @@
 {
-  "identity": "507b3568e84c2039c73474a19714a5fff09a393291d9e1b091ea2d4d496d1931",
-  "sha256": "a35c3527169d0175d6325179285f8c52435616d6f62cfd558b80128c3f7e6625",
+  "identity": "3171dec8fa865cec5abf056ef698d075408e0618fdb46a9b3d47381df0a57e11",
+  "sha256": "d188ccac0c174b9520dac9116e21fba9a1c47ac80cc02ad26ef369a1bfe18ed5",
   "composition": "ZipMarketReportShorts",
   "width": 1080,
   "height": 1920,
-  "durationInFrames": 799,
+  "durationInFrames": 1276,
   "fps": 30,
   "nativeSceneText": [
-    "93536 / Los Angeles County\nOctober 2026\nListings down\n9.9%\nCompared with this time last year\n484\n23,383\n505\n23,816\n527\n24,249\n548\n24,682\n569\n25,115\nMay\nJun\nJul\nAug\nSep\nOct\nLancaster & Quartz Hill (93536)\nLos Angeles\n*3 months ending October 2026\nLancaster\nand\nQuartz\ncolby test test\nTest Realtor Group\n(916) 212-8640\n Lancaster & Quartz Hill (93536) vs Los Angeles",
-    "93536 / Los Angeles County\nOctober 2026\nMedian price\n$520K\n-6.0%\nvs last year\nMedian sale price\n$469K\n$600K\n$730K\n$860K\n$990K\nMay\nJun\nJul\nAug\nSep\nOct\nLancaster & Quartz Hill (93536)\nLos Angeles\n*3 months ending October 2026\nBudget\naround\nthe\ncolby test test\nTest Realtor Group\n(916) 212-8640\n Lancaster & Quartz Hill (93536) vs Los Angeles",
-    "93536 / Los Angeles County\nOctober 2026\nActive listings\n492\n-9.9%\nvs last year\nActive listings\n484\n23,383\n505\n23,816\n527\n24,249\n548\n24,682\n569\n25,115\nMay\nJun\nJul\nAug\nSep\nOct\nLancaster & Quartz Hill (93536)\nLos Angeles\n*3 months ending October 2026\nCompare\n492\nhomes.\ncolby test test\nTest Realtor Group\n(916) 212-8640\n Lancaster & Quartz Hill (93536) vs Los Angeles",
-    "93536 / Los Angeles County\nOctober 2026\nMedian days on market\n54\n-5.3%\nvs last year\nMedian days on market\n33\n39\n45\n50\n56\nMay\nJun\nJul\nAug\nSep\nOct\nLancaster & Quartz Hill (93536)\nLos Angeles\n*3 months ending October 2026\nmedian\n54\ndays,\ncolby test test\nTest Realtor Group\n(916) 212-8640\n Lancaster & Quartz Hill (93536) vs Los Angeles",
-    "93536 / Los Angeles County\nOctober 2026\nListings down\n9.9%\nCompared with this time last year\n484\n23,383\n505\n23,816\n527\n24,249\n548\n24,682\n569\n25,115\nMay\nJun\nJul\nAug\nSep\nOct\nLancaster & Quartz Hill (93536)\nLos Angeles\n*3 months ending October 2026\nCall\ncolby\ntest\ncolby test test\nTest Realtor Group\n(916) 212-8640\n Lancaster & Quartz Hill (93536) vs Los Angeles"
+    "October Market Report for:\nLancaster, Quartz Hill (93536)\nHomes sold\n186\ndown 14% from last year\n180\n11,958\n196\n12,444\n211\n12,930\n227\n13,415\n242\n13,901\nMay\nJun\nJul\nAug\nSep\nOct\nLancaster & Quartz Hill (93536)\nLos Angeles\n*3 months ending October 2026\ncolby test test\nTest Realtor Group\n(916) 212-8640\nHill\nOctober\nMarket\n Lancaster & Quartz Hill (93536) vs Los Angeles",
+    "October Market Report for:\nLancaster, Quartz Hill (93536)\nHomes are for sale\n492\ndown 10% from last year\n484\n23,383\n505\n23,816\n527\n24,249\n548\n24,682\n569\n25,115\nMay\nJun\nJul\nAug\nSep\nOct\nLancaster & Quartz Hill (93536)\nLos Angeles\n*3 months ending October 2026\ncolby test test\nTest Realtor Group\n(916) 212-8640\nhomes\nare\nfor\n Lancaster & Quartz Hill (93536) vs Los Angeles",
+    "October Market Report for:\nLancaster, Quartz Hill (93536)\nMedian price\n$520K\ndown 6% from last year\n$469K\n$600K\n$730K\n$860K\n$990K\nMay\nJun\nJul\nAug\nSep\nOct\nLancaster & Quartz Hill (93536)\nLos Angeles\n*3 months ending October 2026\ncolby test test\nTest Realtor Group\n(916) 212-8640\nmedian\nprice\nat\n Lancaster & Quartz Hill (93536) vs Los Angeles",
+    "October Market Report for:\nLancaster, Quartz Hill (93536)\nWhat it means\nFewer homes are for sale and fewer are selling, while prices are falling. Buyers have more room to negotiate, and sellers should price to the market.\ncolby test test\nTest Realtor Group\n(916) 212-8640\nfewer\nare\nselling,",
+    "October Market Report for:\nLancaster, Quartz Hill (93536)\nBuying or selling in Lancaster and Quartz Hill?\nSign up for your free monthly market report at AgentsAutomated.com/market/93536.\nin\nLancaster\nand"
+  ],
+  "captionSamples": [
+    {
+      "id": "hook",
+      "text": "Hill October Market",
+      "narration": "Lancaster and Quartz Hill October Market Report: sales and prices are both down. Listen to find out why. 186 homes sold in the 3 months ending October, down 14% from last year."
+    },
+    {
+      "id": "context",
+      "text": "homes are for",
+      "narration": "And just 492 homes are for sale, down 10%."
+    },
+    {
+      "id": "shift",
+      "text": "median price at",
+      "narration": "Which puts the median price at $520K, down 6%."
+    },
+    {
+      "id": "takeaway",
+      "text": "fewer are selling,",
+      "narration": "Fewer homes are for sale and fewer are selling, while prices are falling. Buyers have more room to negotiate, and sellers should price to the market."
+    },
+    {
+      "id": "cta",
+      "text": "in Lancaster and",
+      "narration": "Buying or selling in Lancaster and Quartz Hill? Sign up for your free monthly market report at AgentsAutomated.com/market/93536."
+    }
+  ],
+  "sceneSamples": [
+    {
+      "id": "hook",
+      "phase": "opening",
+      "frame": 2,
+      "scene": {
+        "title": "Homes sold",
+        "bigStat": "186",
+        "change": "down 14% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(196, 61, 61)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "Lancaster and Quartz",
+        "fullCaption": "Lancaster and Quartz Hill October Market Report: sales and prices are both down. Listen to find out why. 186 homes sold in the 3 months ending October, down 14% from last year.",
+        "area": "Lancaster, Quartz Hill (93536)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "homes_sold",
+        "footerCta": "colby test test (916) 212-8640",
+        "legendOffsets": [
+          0.00762939453125,
+          0.00762939453125
+        ]
+      }
+    },
+    {
+      "id": "hook",
+      "phase": "middle",
+      "frame": 60,
+      "scene": {
+        "title": "Homes sold",
+        "bigStat": "186",
+        "change": "down 14% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(196, 61, 61)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "Hill October Market",
+        "fullCaption": "Lancaster and Quartz Hill October Market Report: sales and prices are both down. Listen to find out why. 186 homes sold in the 3 months ending October, down 14% from last year.",
+        "area": "Lancaster, Quartz Hill (93536)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "homes_sold",
+        "footerCta": "colby test test (916) 212-8640",
+        "legendOffsets": [
+          0.00787353515625,
+          0.00787353515625
+        ]
+      }
+    },
+    {
+      "id": "hook",
+      "phase": "closing",
+      "frame": 392,
+      "scene": {
+        "title": "Homes sold",
+        "bigStat": "186",
+        "change": "down 14% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(196, 61, 61)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "last year.",
+        "fullCaption": "Lancaster and Quartz Hill October Market Report: sales and prices are both down. Listen to find out why. 186 homes sold in the 3 months ending October, down 14% from last year.",
+        "area": "Lancaster, Quartz Hill (93536)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "homes_sold",
+        "footerCta": "colby test test (916) 212-8640",
+        "legendOffsets": [
+          0.0081787109375,
+          0.0081787109375
+        ]
+      }
+    },
+    {
+      "id": "context",
+      "phase": "opening",
+      "frame": 395,
+      "scene": {
+        "title": "Homes are for sale",
+        "bigStat": "492",
+        "change": "down 10% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(196, 61, 61)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "And just 492",
+        "fullCaption": "And just 492 homes are for sale, down 10%.",
+        "area": "Lancaster, Quartz Hill (93536)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "active_listings",
+        "footerCta": "colby test test (916) 212-8640",
+        "legendOffsets": [
+          0.00762939453125,
+          0.00762939453125
+        ]
+      }
+    },
+    {
+      "id": "context",
+      "phase": "middle",
+      "frame": 453,
+      "scene": {
+        "title": "Homes are for sale",
+        "bigStat": "492",
+        "change": "down 10% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(196, 61, 61)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "homes are for",
+        "fullCaption": "And just 492 homes are for sale, down 10%.",
+        "area": "Lancaster, Quartz Hill (93536)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "active_listings",
+        "footerCta": "colby test test (916) 212-8640",
+        "legendOffsets": [
+          0.00799560546875,
+          0.00799560546875
+        ]
+      }
+    },
+    {
+      "id": "context",
+      "phase": "closing",
+      "frame": 532,
+      "scene": {
+        "title": "Homes are for sale",
+        "bigStat": "492",
+        "change": "down 10% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(196, 61, 61)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "sale, down 10%.",
+        "fullCaption": "And just 492 homes are for sale, down 10%.",
+        "area": "Lancaster, Quartz Hill (93536)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "active_listings",
+        "footerCta": "colby test test (916) 212-8640",
+        "legendOffsets": [
+          0.0081787109375,
+          0.0081787109375
+        ]
+      }
+    },
+    {
+      "id": "shift",
+      "phase": "opening",
+      "frame": 535,
+      "scene": {
+        "title": "Median price",
+        "bigStat": "$520K",
+        "change": "down 6% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(196, 61, 61)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "Which puts the",
+        "fullCaption": "Which puts the median price at $520K, down 6%.",
+        "area": "Lancaster, Quartz Hill (93536)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "median_sales_price",
+        "footerCta": "colby test test (916) 212-8640",
+        "legendOffsets": [
+          0.007568359375,
+          0.007568359375
+        ]
+      }
+    },
+    {
+      "id": "shift",
+      "phase": "middle",
+      "frame": 593,
+      "scene": {
+        "title": "Median price",
+        "bigStat": "$520K",
+        "change": "down 6% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(196, 61, 61)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "median price at",
+        "fullCaption": "Which puts the median price at $520K, down 6%.",
+        "area": "Lancaster, Quartz Hill (93536)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "median_sales_price",
+        "footerCta": "colby test test (916) 212-8640",
+        "legendOffsets": [
+          0.0079345703125,
+          0.0079345703125
+        ]
+      }
+    },
+    {
+      "id": "shift",
+      "phase": "closing",
+      "frame": 685,
+      "scene": {
+        "title": "Median price",
+        "bigStat": "$520K",
+        "change": "down 6% from last year",
+        "takeaway": "",
+        "body": "",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": {
+            "fontSize": "112px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "change": {
+            "fontSize": "32px",
+            "fontWeight": "750",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(196, 61, 61)"
+          },
+          "body": null,
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "$520K, down 6%.",
+        "fullCaption": "Which puts the median price at $520K, down 6%.",
+        "area": "Lancaster, Quartz Hill (93536)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "*3 months ending October 2026",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": null,
+        "chartRole": "median_sales_price",
+        "footerCta": "colby test test (916) 212-8640",
+        "legendOffsets": [
+          0.0081787109375,
+          0.0081787109375
+        ]
+      }
+    },
+    {
+      "id": "takeaway",
+      "phase": "opening",
+      "frame": 688,
+      "scene": {
+        "title": "What it means",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Fewer homes are for sale and fewer are selling, while prices are falling. Buyers have more room to negotiate, and sellers should price to the market.",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": null,
+          "change": null,
+          "body": {
+            "fontSize": "42px",
+            "fontWeight": "400",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "Fewer homes are",
+        "fullCaption": "Fewer homes are for sale and fewer are selling, while prices are falling. Buyers have more room to negotiate, and sellers should price to the market.",
+        "area": "Lancaster, Quartz Hill (93536)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": {
+          "position": "absolute",
+          "top": "210px",
+          "bottom": "440px",
+          "left": "80px",
+          "right": "80px",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "gap": "36px",
+          "textAlign": "start",
+          "titleAlign": "start",
+          "bodyAlign": "start",
+          "titleLineHeight": "73.16px",
+          "bodyLineHeight": "54.6px",
+          "bodyMarginTop": "0px"
+        },
+        "chartRole": "",
+        "footerCta": "colby test test (916) 212-8640",
+        "legendOffsets": []
+      }
+    },
+    {
+      "id": "takeaway",
+      "phase": "middle",
+      "frame": 746,
+      "scene": {
+        "title": "What it means",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Fewer homes are for sale and fewer are selling, while prices are falling. Buyers have more room to negotiate, and sellers should price to the market.",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": null,
+          "change": null,
+          "body": {
+            "fontSize": "42px",
+            "fontWeight": "400",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "fewer are selling,",
+        "fullCaption": "Fewer homes are for sale and fewer are selling, while prices are falling. Buyers have more room to negotiate, and sellers should price to the market.",
+        "area": "Lancaster, Quartz Hill (93536)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": {
+          "position": "absolute",
+          "top": "210px",
+          "bottom": "440px",
+          "left": "80px",
+          "right": "80px",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "gap": "36px",
+          "textAlign": "start",
+          "titleAlign": "start",
+          "bodyAlign": "start",
+          "titleLineHeight": "73.16px",
+          "bodyLineHeight": "54.6px",
+          "bodyMarginTop": "0px"
+        },
+        "chartRole": "",
+        "footerCta": "colby test test (916) 212-8640",
+        "legendOffsets": []
+      }
+    },
+    {
+      "id": "takeaway",
+      "phase": "closing",
+      "frame": 959,
+      "scene": {
+        "title": "What it means",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Fewer homes are for sale and fewer are selling, while prices are falling. Buyers have more room to negotiate, and sellers should price to the market.",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": null,
+          "change": null,
+          "body": {
+            "fontSize": "42px",
+            "fontWeight": "400",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "the market.",
+        "fullCaption": "Fewer homes are for sale and fewer are selling, while prices are falling. Buyers have more room to negotiate, and sellers should price to the market.",
+        "area": "Lancaster, Quartz Hill (93536)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": false,
+        "cardLayout": {
+          "position": "absolute",
+          "top": "210px",
+          "bottom": "440px",
+          "left": "80px",
+          "right": "80px",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "gap": "36px",
+          "textAlign": "start",
+          "titleAlign": "start",
+          "bodyAlign": "start",
+          "titleLineHeight": "73.16px",
+          "bodyLineHeight": "54.6px",
+          "bodyMarginTop": "0px"
+        },
+        "chartRole": "",
+        "footerCta": "colby test test (916) 212-8640",
+        "legendOffsets": []
+      }
+    },
+    {
+      "id": "cta",
+      "phase": "opening",
+      "frame": 962,
+      "scene": {
+        "title": "Buying or selling in Lancaster and Quartz Hill?",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Sign up for your free monthly market report at AgentsAutomated.com/market/93536.",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": null,
+          "change": null,
+          "body": {
+            "fontSize": "42px",
+            "fontWeight": "400",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "Buying or selling",
+        "fullCaption": "Buying or selling in Lancaster and Quartz Hill? Sign up for your free monthly market report at AgentsAutomated.com/market/93536.",
+        "area": "Lancaster, Quartz Hill (93536)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": true,
+        "cardLayout": {
+          "position": "absolute",
+          "top": "210px",
+          "bottom": "440px",
+          "left": "80px",
+          "right": "80px",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "gap": "36px",
+          "textAlign": "start",
+          "titleAlign": "start",
+          "bodyAlign": "start",
+          "titleLineHeight": "73.16px",
+          "bodyLineHeight": "54.6px",
+          "bodyMarginTop": "0px"
+        },
+        "chartRole": "",
+        "footerCta": "",
+        "legendOffsets": []
+      }
+    },
+    {
+      "id": "cta",
+      "phase": "middle",
+      "frame": 1020,
+      "scene": {
+        "title": "Buying or selling in Lancaster and Quartz Hill?",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Sign up for your free monthly market report at AgentsAutomated.com/market/93536.",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": null,
+          "change": null,
+          "body": {
+            "fontSize": "42px",
+            "fontWeight": "400",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "in Lancaster and",
+        "fullCaption": "Buying or selling in Lancaster and Quartz Hill? Sign up for your free monthly market report at AgentsAutomated.com/market/93536.",
+        "area": "Lancaster, Quartz Hill (93536)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": true,
+        "cardLayout": {
+          "position": "absolute",
+          "top": "210px",
+          "bottom": "440px",
+          "left": "80px",
+          "right": "80px",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "gap": "36px",
+          "textAlign": "start",
+          "titleAlign": "start",
+          "bodyAlign": "start",
+          "titleLineHeight": "73.16px",
+          "bodyLineHeight": "54.6px",
+          "bodyMarginTop": "0px"
+        },
+        "chartRole": "",
+        "footerCta": "",
+        "legendOffsets": []
+      }
+    },
+    {
+      "id": "cta",
+      "phase": "closing",
+      "frame": 1275,
+      "scene": {
+        "title": "Buying or selling in Lancaster and Quartz Hill?",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Sign up for your free monthly market report at AgentsAutomated.com/market/93536.",
+        "secondary": "",
+        "typeStyles": {
+          "headerTitle": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "area": {
+            "fontSize": "40.5px",
+            "fontWeight": "700",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(74, 74, 74)"
+          },
+          "title": {
+            "fontSize": "62px",
+            "fontWeight": "800",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(26, 26, 26)"
+          },
+          "bigStat": null,
+          "change": null,
+          "body": {
+            "fontSize": "42px",
+            "fontWeight": "400",
+            "fontFamily": "DeckRoboto",
+            "color": "rgb(0, 31, 63)"
+          },
+          "secondary": null
+        },
+        "contentOverflow": false,
+        "caption": "report at AgentsAutomated.com/market/93536.",
+        "fullCaption": "Buying or selling in Lancaster and Quartz Hill? Sign up for your free monthly market report at AgentsAutomated.com/market/93536.",
+        "area": "Lancaster, Quartz Hill (93536)",
+        "headerTitle": "October Market Report for:",
+        "footnote": "",
+        "headerStyle": {
+          "fontSize": "40.5px",
+          "fontWeight": "700",
+          "color": "rgb(74, 74, 74)",
+          "fontFamily": "DeckRoboto"
+        },
+        "endCard": true,
+        "cardLayout": {
+          "position": "absolute",
+          "top": "210px",
+          "bottom": "440px",
+          "left": "80px",
+          "right": "80px",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "gap": "36px",
+          "textAlign": "start",
+          "titleAlign": "start",
+          "bodyAlign": "start",
+          "titleLineHeight": "73.16px",
+          "bodyLineHeight": "54.6px",
+          "bodyMarginTop": "0px"
+        },
+        "chartRole": "",
+        "footerCta": "",
+        "legendOffsets": []
+      }
+    }
   ]
 }

@@ -1,0 +1,221 @@
+{
+  "shortsNarrationMode": "locked-template-v2",
+  "zipCode": "33312",
+  "cityName": "",
+  "countyName": "Broward",
+  "month": "2026-10",
+  "area": "Fort Lauderdale & Riverland (33312)",
+  "shortsFooterCta": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+  "headerTitle": "October Market Report for:",
+  "headerArea": "Fort Lauderdale, Riverland (33312)",
+  "territoryStatus": "open",
+  "nativeCharts": [
+    {
+      "role": "homes_sold",
+      "months": [
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct"
+      ],
+      "zipValues": [
+        168,
+        172,
+        176,
+        161,
+        127,
+        123
+      ],
+      "countyValues": [
+        7175,
+        7407,
+        7326,
+        7033,
+        6440,
+        5940
+      ],
+      "zipLabel": "Fort Lauderdale & Riverland (33312)",
+      "countyLabel": "Broward"
+    },
+    {
+      "role": "active_listings",
+      "months": [
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct"
+      ],
+      "zipValues": [
+        532.0,
+        508.0,
+        504.0,
+        481.0,
+        461.0,
+        447.0
+      ],
+      "countyValues": [
+        19447.333333333332,
+        18909.0,
+        18301.333333333332,
+        17774.333333333332,
+        17322.666666666668,
+        17280.0
+      ],
+      "zipLabel": "Fort Lauderdale & Riverland (33312)",
+      "countyLabel": "Broward"
+    },
+    {
+      "role": "median_sales_price",
+      "months": [
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct"
+      ],
+      "zipValues": [
+        520000.0,
+        527500.0,
+        542500.0,
+        530000.0,
+        550000.0,
+        549218.0
+      ],
+      "countyValues": [
+        458366.6666666667,
+        466047.6666666667,
+        471047.6666666667,
+        467714.3333333333,
+        460000.0,
+        447847.3333333333
+      ],
+      "zipLabel": "Fort Lauderdale & Riverland (33312)",
+      "countyLabel": "Broward"
+    }
+  ],
+  "stats": {
+    "medianPrice": 549218.0,
+    "medianPriceChange": 8.220295566502463,
+    "pricePerSqft": 370.96,
+    "pricePerSqftChange": 7.5433408708760945,
+    "activeListings": 447.0,
+    "activeListingsChange": -16.75977653631285,
+    "daysOnMarket": 77.0,
+    "daysOnMarketChange": -16.304347826086957,
+    "soldHomes": 123.0,
+    "soldHomesChange": -20.64516129032258
+  },
+  "shortsHookMetric": {
+    "value": "21%",
+    "label": "Homes sold down",
+    "context": "Compared with this time last year"
+  },
+  "shortsSegments": [
+    {
+      "text": "Fort Lauderdale and Riverland October Market Report: sales are down, but prices are up. Listen to find out why. 123 homes sold in the 3 months ending October, down 21% from last year.",
+      "audioUrl": "media://3d5028f2eb538b02483ea05302ea190967c9d9dddefdd0f993e8f2ff15961d84.wav",
+      "durationSeconds": 13.76,
+      "ttsModel": "inworld-tts-2-flash",
+      "ttsVoice": "Ashley",
+      "ttsStyle": "shorts",
+      "playbackRate": 1,
+      "id": "hook",
+      "role": "homes_sold",
+      "spokenText": "Fort Lauderdale and Riverland October Market Report: sales are down, but prices are up. Listen to find out why. 123 homes sold in the 3 months ending October, down 21% from last year.",
+      "visual": {
+        "kind": "stat",
+        "title": "Homes sold",
+        "bigStat": "123",
+        "change": "down 21% from last year",
+        "takeaway": "",
+        "body": ""
+      }
+    },
+    {
+      "text": "And just 447 homes are for sale, down 17%.",
+      "audioUrl": "media://b28ed0307a672b2860b27bc22db25f305cf13fe2f6043e4339a99ee615631bf5.wav",
+      "durationSeconds": 4.94,
+      "ttsModel": "inworld-tts-2-flash",
+      "ttsVoice": "Ashley",
+      "ttsStyle": "shorts",
+      "playbackRate": 1,
+      "id": "context",
+      "role": "active_listings",
+      "spokenText": "And just 447 homes are for sale, down 17%.",
+      "visual": {
+        "kind": "stat",
+        "title": "Homes are for sale",
+        "bigStat": "447",
+        "change": "down 17% from last year",
+        "takeaway": "",
+        "body": ""
+      }
+    },
+    {
+      "text": "Which puts the median price at $549K, up 8%.",
+      "audioUrl": "media://10f4e09094c59bca82534aa005bd38de656a87a0a00ddfdc10ea2d1970d7c946.wav",
+      "durationSeconds": 5.11,
+      "ttsModel": "inworld-tts-2-flash",
+      "ttsVoice": "Ashley",
+      "ttsStyle": "shorts",
+      "playbackRate": 1,
+      "id": "shift",
+      "role": "median_sales_price",
+      "spokenText": "Which puts the median price at $549 thousand, up 8%.",
+      "visual": {
+        "kind": "stat",
+        "title": "Median price",
+        "bigStat": "$549K",
+        "change": "up 8% from last year",
+        "takeaway": "",
+        "body": ""
+      }
+    },
+    {
+      "text": "Fewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast.",
+      "audioUrl": "media://dd0cfebead0a1c7590b0fe7cbdd0eeca8f4df2de16a0e8e9c1de05db4a1b9fe8.wav",
+      "durationSeconds": 8.41,
+      "ttsModel": "inworld-tts-2-flash",
+      "ttsVoice": "Ashley",
+      "ttsStyle": "shorts",
+      "playbackRate": 1,
+      "id": "takeaway",
+      "role": "insight",
+      "spokenText": "Fewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast.",
+      "visual": {
+        "kind": "insight",
+        "title": "What it means",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Fewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast."
+      }
+    },
+    {
+      "text": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
+      "audioUrl": "media://e9a0664c8a7650c0235f7fbab09fc637ae26fd837dd98abb3d7db43d6081e178.wav",
+      "durationSeconds": 8.04,
+      "ttsModel": "inworld-tts-2-flash",
+      "ttsVoice": "Ashley",
+      "ttsStyle": "shorts",
+      "playbackRate": 1,
+      "id": "cta",
+      "role": "cta",
+      "spokenText": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at agents automated dot com.",
+      "visual": {
+        "kind": "cta",
+        "title": "Agents: local buyers and sellers are looking for help right now.",
+        "bigStat": "",
+        "change": "",
+        "takeaway": "",
+        "body": "Sponsor this market report at AgentsAutomated.com."
+      }
+    }
+  ],
+  "agent": null
+}
