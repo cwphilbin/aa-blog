@@ -11,3 +11,9 @@ Standing user exception: for admin-only or tracking-only changes, run targeted c
 - Fix your own check and tooling failures and keep going. Stop for unapproved content changes, deletions, sends, or decisions that require the user.
 - Commit and push before every deploy. Deploy only with explicit user authorization.
 - Change only what the prompt asks.
+
+## Production release and verification
+
+- Production uses a local content gate followed by a manual Netlify publish. Run `npm run build` locally with all four sibling repositories present, clean and pushed; its existing `prebuild` runs `content_gate.py`. Netlify Git builds cannot run this gate without the sibling checkouts and are disabled. A push alone is not a production release.
+- Publish only the exact build that passed the unchanged gate. A gate failure blocks publication; never skip it, weaken it, or update the approved baseline to force a pass. Preserve the existing Netlify function and edge-function metadata when publishing, as in the approved Nov 25 release.
+- A deploy is not done until the live site shows the requested change. Always check the actual live URL and the host's deploy status, including the published deploy ID and the candidate artifact/source match. Report **FAIL** if either the live site or the host's deploy status does not match. A successful push, build, upload, or ready-but-unpublished deploy is not completion.

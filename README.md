@@ -204,6 +204,25 @@ the coming-soon state. `embed-test.html` is a dev-only harness and is
 
 ## Deployment (path-based on the apex)
 
+Production releases use the **local gate and manual publish** path. Netlify Git
+builds are disabled because its isolated checkout cannot see the four sibling
+repositories required by CS13. Pushing `main` saves source; it does not publish.
+
+1. Start with all four sibling repositories present, clean and pushed. Run
+   `npm run build` locally. Its existing `prebuild` runs the unchanged full
+   `content_gate.py`; any failure blocks publication. Do not skip the gate or
+   change the approved baseline to make it pass.
+2. Publish only that verified build using the approved Nov 25 Netlify release
+   method. Preserve cached function digests, function metadata (including
+   `build_data` and `priority`), edge-function bundles, and existing configuration.
+   The transport and metadata-preservation implementation is recorded in
+   `../aa-video-pipeline/scripts/deploy_december_wording.py`; do not run that
+   broader pipeline deployment just to publish aa-blog.
+3. Verify the published deploy ID and state in Netlify, then check the actual
+   change at `https://reports.agentsautomated.com`. A ready draft or an old locked
+   deploy is not a completed release. Report FAIL if either hosting status or the
+   live change does not match the verified build.
+
 `agentsautomated.com` already serves the main app, so this static site is
 published separately and mounted at `/market/*` by the apex's edge. Options,
 best first:
