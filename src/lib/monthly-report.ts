@@ -1,6 +1,7 @@
 import { publicationExcluded } from '../../public/embed/publication-holds.js';
 import { moneyText } from '../../public/embed/money.js';
 import { storedNeighborhoodNames } from '../../public/embed/neighborhoods.js';
+import { reportImage } from '../../public/embed/report-kit/report-image.js';
 export interface MonthlyReport {
   contentStandardVersion?: string; source: 'GenerateZipScript'; sourceKey: string; packageVersion: string;
   month: string; label: string; headline: string; tldr: string; so_what?: string; preview: boolean;
@@ -42,5 +43,6 @@ export function parseMonthlyReport(raw: unknown, zip: string, sourceKey: string,
   }catch{return;}
 }
 export function reportPost(report: MonthlyReport, videoUrl='') {
-  return {id:`${report.month}-market-update`,slug:`${months[Number(report.month.slice(5))-1].toLowerCase()}-${report.month.slice(0,4)}-market-update`,title:report.headline,date:report.month+'-01',month:report.month,summary:report.tldr,videoUrl,slideImages:report.sections.flatMap(s=>s.imageUrl?[s.imageUrl]:[]).slice(0,1),bodyHtml:'',metrics:{medianPrice:null,yoyChange:null,inventory:null,daysOnMarket:null,newListings:null,pricePerSqft:null},monthlyReport:report};
+  const image=reportImage(report);
+  return {id:`${report.month}-market-update`,slug:`${months[Number(report.month.slice(5))-1].toLowerCase()}-${report.month.slice(0,4)}-market-update`,title:report.headline,date:report.month+'-01',month:report.month,summary:report.tldr,videoUrl,slideImages:image?[image]:[],bodyHtml:'',metrics:{medianPrice:null,yoyChange:null,inventory:null,daysOnMarket:null,newListings:null,pricePerSqft:null},monthlyReport:report};
 }

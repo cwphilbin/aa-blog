@@ -4,7 +4,7 @@ const noStore={'Cache-Control':'private, no-store','Netlify-CDN-Cache-Control':'
 function response(body,status=200,type='text/html; charset=utf-8'){return new Response(body,{status,headers:{...noStore,'Content-Type':type}});}
 const json=(data,status=200)=>response(JSON.stringify(data),status,'application/json');
 const notFound=()=>response('<!doctype html><title>Report site unavailable</title><h1>Report site unavailable</h1>',404);
-const assets=new Set(['/embed/tenant.js','/embed/money.js','/embed/report-kit/controller.js','/embed/report-kit/render.js','/embed/report-kit/design.css']);
+const assets=new Set(['/embed/tenant.js','/embed/money.js','/embed/report-kit/controller.js','/embed/report-kit/render.js','/embed/report-kit/report-image.js','/embed/report-kit/design.css']);
 export async function handleAgentHost(request,context,{env,read,requestContent=fetch}={}){
  const url=new URL(request.url),host=normalizeHostname(url.hostname);
  if(canonicalHostname(host))return context.next();

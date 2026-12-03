@@ -1,4 +1,5 @@
 import offeredZips from '../../public/embed/offered-zips.json';
+import { postImage } from '../../public/embed/report-kit/report-image.js';
 const activeZips = new Set(offeredZips.map(row => row.zip));
 import { ListObjectsV2Command, S3Client } from '@aws-sdk/client-s3';
 import type { Agent, MarketFile, Post } from '../types';
@@ -135,9 +136,9 @@ export function hasText(value?: string | null): value is string {
   return typeof value === 'string' && value.trim() !== '';
 }
 
-/** First slide image, used as the cover / OG image (feed has no coverImage). */
+/** Headline-stat chart, used for cards, the public feed and post metadata. */
 export function coverImage(post: Post): string | undefined {
-  return post.monthlyReport?.sections.find(s => s.imageUrl)?.imageUrl ?? post.slideImages.find(hasText);
+  return postImage(post);
 }
 
 /**
