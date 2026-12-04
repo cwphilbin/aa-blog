@@ -8,9 +8,9 @@
     "6-blog-no-agent.html": "34215959c52cffb2a92773813feb97cf98321fdac4bde0e10dc38562ca031aff",
     "7-email-agent.html": "5200306b0aabd12eed39c248cca050d1e04b7a5d4881b89ff5c3edc2cbb795c7",
     "8-email-no-agent.html": "b6a80f47cce355c7731af533a121abfe484d0d0887dab7e00d836a3d4f09bbd5",
-    "9-blog-embed.html": "416c6802d7f19674a66f5f910d57ab7a409bce5bca6c85fb146d42868d935623",
-    "10-subdomain.html": "5bfeb50733c29d0c972849376867c39e5b9b89b0d054b5a17fd88098850f5f69",
-    "11-youtube-metadata.txt": "adbc7cc520e42dd6ddbe06941342bec78a0a1da4dacea31a48c99377f1071c41"
+    "9-blog-embed.html": "64eb260782a35e8623789464d3b41598c36cf14ec65cca8c3f191d19d3a45d1b",
+    "10-subdomain.html": "94c7425c60fc572b87e1ee806bdb3d0625fb541e020a5ee6805fdd9d2da7d69b",
+    "11-youtube-metadata.txt": "bada12078cb53a771d37992a8214443a6c63c8aed77797346dd2f048b59108a6"
   },
   "reports": {
     "93536": {
@@ -671,7 +671,7 @@
       "infra/blotato-secret-read-policy.json": "5c67f43fcffb88f2e7d92fb9af6e9a2defadb7108493fcd4a11aa785bf857795",
       "infra/channel-publishing-policy.json": "a0db8b8b0a23870c7ff463a303e6d7293705d9e93eadde07cd267848e3f59850",
       "infra/channel-rollout-restart.json": "985d9bc43940e73a92bfaf3572528a52f2a4deb42b3f9db98617e42fcc81a0ac",
-      "infra/channel-state.json": "a2b741c44961bd92c5f53a5e985d9b1c3e14e36a8ea03653926e04b3654b93ed",
+      "infra/channel-state.json": "8caa7e12519fb10ea6b4cbdaadad4b50a2a6ded08e3dc2dd19cb93f10632b73e",
       "infra/generate-shorts-voiceover-invoke-policy.json": "e7ebeb7c46b91bc43b9dc25405bf81c8076445866c8d67db4ec44841bde4b756",
       "infra/generate-video-metadata-secret-read-policy.json": "def8443408b538a2b34a78b45e20d274b14d58692f02679847052803a52c6182",
       "infra/interest-rates-secret-read-policy.json": "6485a1bc5144f35c296989f26f4d9ad85833e750a90414e587c1cec733688974",
@@ -685,7 +685,7 @@
       "infra/stepfunctions-video-lambda-invoke-policy.json": "b8c697b95034507ea2fbddab32d9db89e38e88ee286a9475a61e32b5ecf96be1",
       "infra/zip-story-public-charts-policy.json": "d7f68c80cd02af6c5bd61890d385190af216175a1adb7d79d61b19e2f8b2b0e6",
       "lambdas/AggregateZipMetrics/lambda_function.py": "e9656af12e1fb0a119303a154ef736e159fe096c05f514378b187cfde3a74943",
-      "lambdas/ChannelWarmup/lambda_function.py": "3477b71a353dbb50804864cae600d03f7b85da2fc8b37a1db1c21a9001816f53",
+      "lambdas/ChannelWarmup/lambda_function.py": "d1151a8a0efbff1a73aef44caee320ea920d2e4b6c01e1b6c05edb69e94f843f",
       "lambdas/CheckLongFormPdf/lambda_function.py": "0a5c805409371163f613a210e167ef83135d0fb222f34a40aea92df92c9b34b6",
       "lambdas/CheckProgress/index.js": "e0acbff79dd4baa1769894fbef5b4c394613967960d0a752a091f1f6bbfde110",
       "lambdas/CheckProgress/monthly-status.cjs": "aa450c3a1b450594995962bf971cff85f007e11486475760968fda1577104eef",
@@ -694,7 +694,7 @@
       "lambdas/CheckProgress/status-sdk/package-lock.json": "980c059fc80a93a6eb377415d8a5a726ca3c55e59ab035b0820bec211ea8421d",
       "lambdas/CheckProgress/status-sdk/package.json": "5865e487998337709321a8a3f6c9956d5d8143d683bba08117b4df3a8870954b",
       "lambdas/ConvertPDFToImages/lambda_function.py": "9a7edaa33b7ab6c6200c1bd3f1c1d6dc43d536110bd951deaa949e7ec3699616",
-      "lambdas/EnsurePdfReport/lambda_function.py": "5202c785046a25a4d45690b220783fc11ca78455fa216ca7d6032ac6a08412c2",
+      "lambdas/EnsurePdfReport/lambda_function.py": "b6dd97cbef8615e93413bb02f99df19ec93bbd2d09433958b0ac0eb5517779a4",
       "lambdas/GenerateBlogPost/lambda_function.py": "5e93db1eaeead0d8dae500f03ed0437216debe92251a6f0d57f3fd34d165e60d",
       "lambdas/GenerateShortsScript/lambda_function.py": "380d4b89bd1d0fad517910e3c0becaadfbbc935bf72461737465914420d7f05d",
       "lambdas/GenerateShortsVoiceover/lambda_function.py": "e1000b8bbb8c27993334c356977ff3210b50be8cd59abd54469d04fa12f9da9b",
@@ -711,7 +711,7 @@
       "lambdas/MonthlyPipelineStatus/evidence.py": "c70a43e162d6b8689a8e54cd0ed6906d3207e4a1a77b0fb32d7845dd2ebba51a",
       "lambdas/MonthlyPipelineStatus/lambda_function.py": "59b21b8859eea81dfc84e346f13f250aef540e08065624f2359c567807f69eed",
       "lambdas/MonthlyPublishRelease/lambda_function.py": "10f6553cbb01abcf5b0df47320bcb483d9e7866b005f84779c0d775d5deed5db",
-      "lambdas/MonthlyPublishingPlanner/lambda_function.py": "5d7fe5117e8236e99087b7382a1fa1063d049cc3b12d5986075bdc5fd229c07d",
+      "lambdas/MonthlyPublishingPlanner/lambda_function.py": "d6b41f4ca3a64094a797ce4440421d66c7a2c170ed1f088eac87a6ffe5c2fe93",
       "lambdas/PublishToBlotato/lambda_function.py": "ac95c51fc337c23eb9812651c6f481bd3248984a01cedf2c1ec96a208d2d200a",
       "lambdas/RedfinTestContent/lambda_function.py": "61086fc2a017ee83e01293cab8b6ecfc36a9c21bf0be07dc77358e4f86147934",
       "lambdas/RedfinTestContent/test-agent-93536.json": "97a1c8a000fe74c6259b37ebe5f92f35279142644409536c0a7936554367ed9c",
@@ -735,8 +735,8 @@
       "lambdas/remotion-render-4-0-444-mem2048mb-disk2048mb-900sec/index.js": "4f43e74021c6312dc57613bee3a218db6c53c24021b277432974f25c1c275f2c",
       "lambdas/shared/agent_cta.py": "5d66b0036a3df8e80d8862c389266408a7f8844058a68738f486e2c1c43ee4c5",
       "lambdas/shared/batch_report.py": "44e2eac25d087fd9955f9acdbdde9bba8966d4a9691a146b6c6431e9582e637a",
-      "lambdas/shared/capacity_plan.py": "681926c4f2537ca9546e705d9b7fd1ecdb2d2f1faea9971fd5695dec3abf4dd3",
-      "lambdas/shared/channel_policy.py": "427a363838d8defe9d486022459bb37702c068eb5e826ef752971ff0d558c490",
+      "lambdas/shared/capacity_plan.py": "aee7fa9995d67d4a9bb07bbfffd803ce06f31f3e5344889d0d05673b86a8906e",
+      "lambdas/shared/channel_policy.py": "fffe3cb56dc6f2e55486d87dfcf3e01dbb9afa5ebb118e68e6725e1b0e0862ea",
       "lambdas/shared/claude_client.py": "bed31e71bc43d1f194f09de36c093826621dab502be4557fbe00b6220497e70e",
       "lambdas/shared/coherent_narration.py": "7aade2d537b61aa166e46ea1d4b61bbd0db06e6eddf6dd00258fac07648e5ecf",
       "lambdas/shared/content_retries.py": "6e965e741f23f178440f098fdac4147369b7fa7f97b76a247ed7decdb3e26dfb",
@@ -750,7 +750,7 @@
       "lambdas/shared/narration_facts.py": "f9e00477878022a0dc72d469a1e01541a0b3d52a2042fd803bbbe7c4620e8d02",
       "lambdas/shared/native_pdf_short.py": "67b66ec88a32d110f48436b5b1ede09cf2b13f48d77819ae1b8701cb16f90a74",
       "lambdas/shared/native_short.py": "d3c334ffcb939bef8236de5ad3267fd889e91f491afce9f0a8cf6b9b19e34ab8",
-      "lambdas/shared/natural_narration.py": "2b95ade8156be3b12245ffcae618e75f3354e42ae1f2f4e6314734b047b397ba",
+      "lambdas/shared/natural_narration.py": "6f667437c9b724be59fd1b22082e527d30294c9ef46ed9cc06f7cda13f70e873",
       "lambdas/shared/neighborhood_names.py": "1291775bc8348925fc90a0aabb22586b7624066e77970a2eb032f8dcc1c37d26",
       "lambdas/shared/pdf_charts.py": "1c947cc4ac2bff5143f66c594a374913927a45d655ed8f849100ebcbcfecf621",
       "lambdas/shared/pdf_guard.py": "881c5fb8188d1bb2acb836a37aef56945c371f3248651c1cf44c602d1a7d96fa",
@@ -775,7 +775,7 @@
       "lambdas/shared/report_headings.py": "1e17d6a31c9c51e22aa82b57b8618ba28875f1dd37c2624d13ed0c056c004528",
       "lambdas/shared/report_headline.py": "99d7da866e8e2b5501c271343d74f697585f1034896ed54707ac04b0a27281b2",
       "lambdas/shared/report_summary.py": "783d46419ca4fd6e6613c34b40bfb4e1cce2cd119bf5b9045dbd76f6cc08bf3d",
-      "lambdas/shared/rolling_uploads.py": "f2d929d5ae0808d8915a4bf20215926cbd9f7957f0fdf87b9ab4209a44341e0e",
+      "lambdas/shared/rolling_uploads.py": "5765d9574fb1788e69cfb8a4a1139f9c1d9b6a42cbb92f990e467c1e1017f4a4",
       "lambdas/shared/shorts_director.py": "874bbf975e930a029fa005a6b8104fd225c3e8e1457d353f59a1d184a18888bb",
       "lambdas/shared/story_contract.py": "71d851dcd8e5d18bf3392ca349c780dc9be3c6e40f4ec16d52e7e213cd08ba35",
       "lambdas/shared/story_reader.py": "7cd26207d322c197ea37b76ad18f417f296a736c2bfe73acadcfdaaaf77188a1",
@@ -783,7 +783,7 @@
       "lambdas/shared/tts_config.py": "289961288759469d7d60b7e87aae11b4e674d9302cfb335867b27c71842b37e9",
       "lambdas/shared/validation_diagnostics.py": "a071b3590235ce2dd82d920714b861cb9361c1a42144340aac22ae073457e566",
       "lambdas/shared/video_eligibility.py": "736b02deb0ebcf2a16db98da69c7f80fbd82cac155457fef9a4d6e295d6a9266",
-      "lambdas/shared/warmup_calendar.py": "43b406d006df1dda4d05214e477619f1be5d426e9b2f3cf49077dfcf318e34b8",
+      "lambdas/shared/warmup_calendar.py": "99b3b389f467b44f292652f816282f0f75a7b5b18edab3eeb49bc6540e88ee66",
       "lambdas/shared/youtube_tracking.py": "7d7d3b71b3f70d657e775f1838cde0dbedbd770470367a95b567322a8e768229",
       "remotion-project/eslint.config.mjs": "7f2ca640409fd597965bedf929073b9a74f143643e1711150c4cac3b6ec5c80d",
       "remotion-project/lambda/CheckProgress/index.js": "748355332819e6ab078129c3707658d645bb398baa3784b9f8fd92a3030224ff",
@@ -885,7 +885,7 @@
       "scripts/deploy_inworld_short_site.cjs": "8fc25a874a956bcfeecba93daf9eeaa6894940bb92d7cee3684076f04a8e3311",
       "scripts/deploy_inworld_tts.py": "480de307e9fe37078dc433009fd5ee8f765824bdb093308e10bd5aeb3596f51f",
       "scripts/deploy_locked_short_site.cjs": "8432d2a323a6d833038fecdb29a8657413be21149e6074f408ed81924af12e7f",
-      "scripts/deploy_locked_shorts.py": "62b55cca0be784fe2a79b796f6f134b9325ac527428c485aea8e2d5d66f08adb",
+      "scripts/deploy_locked_shorts.py": "2ebf40cfa6c0bb24d2699482ab6d2ec5b454158ed68aec07400e8161518ce410",
       "scripts/deploy_monthly_publishing.py": "18365923390cc93af7faa6694bf8255f703026d6d23208d0b0aa6d4185e90216",
       "scripts/deploy_monthly_release.py": "dd961f3ef46b1822ec47206cd0584009f07ca237d00ae83a1e8dc6d925603672",
       "scripts/deploy_parallel_monthly.py": "c80369d86dc78bc1eb7b78d6debd5f60c152737be9bdef7a6d990101764f2e2b",
@@ -903,7 +903,7 @@
       "scripts/deploy_shorts_invoke_permission.py": "58f29aaeb927c2fdf9158e60301d0c4de80715fb5119ecb3c8d2a0015debb7fd",
       "scripts/deploy_tts38.py": "16a176db2861495333207a5aa6ad8ffebf78f7d964c47a414c737bf9407f0337",
       "scripts/deploy_video_throughput.py": "9f1af5e8ae859c4b94069c7b2f7c503f62be3a21b644556caa0705a02a3a257f",
-      "scripts/deploy_workday_warmup.py": "75fabcf9cc6b18169e4b0d72064d7990f00ccca0fa8ee23bf8be36e8f920900a",
+      "scripts/deploy_workday_warmup.py": "29e3b02fd3b8bd30af77e2fdd87d5d4fb5666edda959fd621d8093943d42c3c6",
       "scripts/deploy_youtube_tracking.py": "40eee6037d9da7a85c969bbd22a872b1622c2dd0469f7bd0089e10144b4f3791",
       "scripts/deploy_zip_stories.py": "b8f6b3f78b0fa879ccd3c6ba4ff31b6539ff6ee9c0f86eccc05ad067332f5db0",
       "scripts/generate_content_review.py": "3e6679e6bb1e9db6717c625a9cc6f993c3829ce709beb81a1db20a991a5a1604",
@@ -926,7 +926,7 @@
       "scripts/render_review_pdf_pages.py": "39226ec716e30cec3b4503423ed41caa5f06ac0965df378aa909896330894c4c",
       "scripts/render_voice_review.cjs": "3f7f1a06bfe854d1f09971d55b5c9b255a230a1369dbdb39b1bd889331476d82",
       "scripts/render_voice_review_audio.py": "f32b804adf7eabd9ab451f87f649804d76d95b45f00d2c0c8416ae2db94de723",
-      "scripts/restart_channel_warmup.py": "d3bde9b01dfee8741e2e8f08f73de73be0bc2bce83a42c1b0a92f37c41d36502",
+      "scripts/restart_channel_warmup.py": "6a707015e63c6f50b614091edfd1864696aff319d7eb00660b9c8dc4257a56a2",
       "scripts/run_blog_batch.py": "e64e08940289a9bfd8a6fa0a6331764d6fd7c902919f2b6833da343534062b29",
       "scripts/run_county_batch.py": "baf1652e633e38c6528b7a0428ed2abd410d1ec1576f5d436694a34ede3a6b87",
       "scripts/sample_tts_voices.py": "8bab2913fbe816f7093e5e15d4015b1dfeaec467a05017785a47ce07f72d8ddd",
@@ -937,7 +937,7 @@
       "step-functions/MonthlyPublishMachine.asl.json": "1302340667a8542c8fd84aea0e95a49a28d78d7de17484a88e52c1a95fb68985",
       "step-functions/RedfinTestContentMachine.asl.json": "73f09a2dad29fdcc9f005da06504e7677f3689f6a8f702ed5a575ada03ea9b43",
       "step-functions/VideoGenerationMachine.asl.json": "3ad42db7f36c800d870d89d7fc84784ef4a7fefd6f9e54e0b838e50e4df27d45",
-      "step-functions/VideoPublicationMachine.asl.json": "25acbf3e0ddd7e5ac4dd3934a9be38ca8005d7664e2300d4e6f4c6d3bbdb0a01",
+      "step-functions/VideoPublicationMachine.asl.json": "353d569d861f9f449b72c65cb46337fc31aed0dd6bdbf496593bcf8640778f08",
       "step-functions/legacy/VideoGenerationMachine.story-disabled.asl.json": "29c54bcc404214b8c1f484818ea9da054202f41b6b8e8c531640302dca2c17a3"
     },
     "customer_housing_analysis": {
@@ -1107,7 +1107,7 @@
       "customer_homes/redfin/email_view.py": "dfa7b34890b9e23f1ad8a3ebb0916bdb640f512af85a0d0a4630214dac4364fe",
       "customer_homes/redfin/infrastructure.json": "25889e8c36e6426ba9d99749e66b6d1318aceb5d82def9a3d9d986be0a852a71",
       "customer_homes/redfin/lambda_handler.py": "862682ebf0c54ce3d9c096d2907d9244b6b3476ad8cf98e00c847f6d0d6ceb85",
-      "customer_homes/redfin/live_status.py": "77de16dffd2f9a6f2f25fc635528b081c46bbc8102b57674930a314f340da36c",
+      "customer_homes/redfin/live_status.py": "1aa8f5ce34210ce69db9eb15ba379a93a1d1eb19f18bde9f3652d9153599f524",
       "customer_homes/redfin/metrics.py": "9ae25eb91b733f424da81427d173b9981a85c479591ac1f9b5581fcfc43e77c8",
       "customer_homes/redfin/monitor.py": "4603d3833c8d17db67c08ee684a69f634e6537b45af03350b799e1c80f1da2cf",
       "customer_homes/redfin/monthly-machine.json": "4a173c614e18934f8982a370bcfff6dda21bada0b7a897b0f04daad318a61d3f",
@@ -3197,7 +3197,7 @@
       "CONTENT_STANDARD.md": "c62b96addd66c2298b3ee90e63eb69172f40b023b02566f9ba2e8b4cc1fc59da",
       "_build/load_territories.js": "7d98c7b2972b8ac740ef15847aa863bee6a2792a2c17e79449bec4b7db753267",
       "_build/top_100.csv": "9a437dad2fef1417b597bc6a3d752c0f976d4940876c4389e03f22d3281b7aa3",
-      "content_gate.py": "78d8e48312a4fa0c4ef26c93c93f9e6270a4625bec861afd38640a9c683a2f4b",
+      "content_gate.py": "dd6854bfdc3267885904ea3237d96c8a9dfbbf70abb4a52a1f7129c6076a2a2a",
       "data/AA_zip_neighborhoods.csv": "a9b6459d5026198b87902276be026ae93a5cd9a211c9aea1c739a57a02466515",
       "data/county_zips.csv": "6af4f7d364013562b40232d209fdb795cfde074e05f2da62261aa325d98eacfe",
       "data/county_zips.source.json": "155c9338a7d6d020b883f52e1d0666c32db76785eda6503064eec707286e435c",
@@ -3205,6 +3205,7 @@
       "infra/registered-deck-read-policy.json": "b2b89d34042c6bb56c7b9f46e95c0daeeefb00ee07f1d321753147ba3081ea7b",
       "integrations/aa-blog/market-view-tracking.js": "7987aac2530ded57097d48b0a5e1e6a950ecb258b0682e4863ca7f0e1d4378f3",
       "integrations/admin-operations/channel-readiness-policy.json": "6a82558dd43d42c0d1f0280e9acb4cf34a34a1e48293b8d146c97e46e29fe335",
+      "integrations/admin-operations/daily-status-email-schedule.json": "8ea39b2f97c9cdc567fcbbbb3a5a315373083ee49a1b7c96ab70058ab50d85dd",
       "integrations/admin-operations/status-evidence-policy.json": "cc8cc31ab4d656be0ade8d10802f5d5fe856e9f0064a20d417898d0aa2e1f942",
       "integrations/admin-operations/status-reader-policy.json": "a2f2e1789bbbb7d981e35f6dcbf0bb02e1cbcc575c2d42da2b09abac9a4d6cb4",
       "integrations/lobstr-lambda/index.py": "786f4c580370a13cbb6adb7f2dba18231ee13439f41ddef9128b96194be25683",
@@ -3230,7 +3231,7 @@
       "scripts/build-county-zip-migration.py": "010f0a63ac0cfd9f96845e88d92ea202e97240ddb7a89cc6f155e360ebf19c20",
       "scripts/build-top31-migration.py": "7177192377b8633a24fe1cdf532d0900f6ffc04c6cad52b2aa6671379d5fa8a5",
       "scripts/build-zip-neighborhoods.py": "2b8895982a0fea791ef09521a4e1d8777ca35ceca287018e76cbb8641e662cf5",
-      "scripts/content_gate.py": "78d8e48312a4fa0c4ef26c93c93f9e6270a4625bec861afd38640a9c683a2f4b",
+      "scripts/content_gate.py": "dd6854bfdc3267885904ea3237d96c8a9dfbbf70abb4a52a1f7129c6076a2a2a",
       "scripts/expand-county-zips.py": "735faae00d715788348c7c5d0fd216cf2e66c32d81b3e64a78c4c7e37b3176a7",
       "scripts/filter-county-zips.py": "0ce80826852a105a71afe27a5e9838a1e4c32a6087df39c60f1fab082470b3ed",
       "scripts/import-county-zips.py": "2ac8e3ccd9154475ef033e0ecd688225eb28ab35c41da34b6efb663b4464b971",
@@ -3241,50 +3242,52 @@
       "src/components/AdminBlog.tsx": "248caacf81c591cf04a009d71e8a1db48c250b50049813bced9692368115d734",
       "src/components/AdminBusinessCharts.tsx": "62cfd11e916d38e7a06f3db2df6a4543e5c0ccce6bd86c9a9978c4d964c28cc1",
       "src/components/AdminContent.tsx": "707ba82ec2f40a4a48249ce7518c1b6fa0daea69c6ef4d1258c559a741f5768f",
-      "src/components/AdminCounties.tsx": "6c4fb27bfc91730e0b7409c50458777ff6013b8a4aa80b90d318af5ae3e7416c",
+      "src/components/AdminCounties.tsx": "e147a6e31745766854369e34257cf6ca91aedfb65899ab879c26a45a89b6823b",
       "src/components/AdminCountyWaitlist.tsx": "995181c707effc4e8d59f374ae7578c3ac5a8727f3ecf33681955e44f2596cf8",
       "src/components/AdminMonthlyPipeline.tsx": "ba5611550eb5010715e760b4deb573b8ab3c8e3a7a49601b8b05c84f387a329a",
       "src/components/AdminOutbound.tsx": "9054d773cb4cce1f1c3fbf6be346ed9aa497cbccad48dc7e49375df63e91f1f6",
       "src/components/AdminOverview.tsx": "6af2f752eb08fc458d9ce95314e7337a75c19e63bd4f88f15fe5ea0db4622111",
-      "src/components/AdminPanel.tsx": "c2b34104e838f41fa28b07bd84166b637e2f6188ef0f23918c6a260625d34037",
+      "src/components/AdminPanel.tsx": "3e5b84794152217349bbbc5e282945c29781f1fbc857eaf11998055a28f75a55",
       "src/components/AdminRedfinPipeline.tsx": "989bea03275300d70b29ea404c562adcdf876170097ab215870cea9be929138c",
       "src/components/AdminYouTubeFormats.tsx": "9d8ccbcecb80e26163153c126916bd7817c25480cec9309bc7f3349491bf1992",
       "src/components/AgentCtaFields.tsx": "489a9a7cbfe3e02c9f51402b1aa089ea74b3d9374b1689e3c4def98c13829632",
-      "src/components/AgentReportDisplayFields.tsx": "b558b5bbaf19fa74ddd1a63fc6314292eba940d98e3be378ceb5302efa201c44",
-      "src/components/AgentSettings.tsx": "77aec0903b285742345607f35573ddc8868e855cafb3aa3b5c28d60ae3a6e144",
+      "src/components/AgentReportDisplayFields.tsx": "d17a9548f1dcf6e837aef81e3e87a885c7bc6a1a21e24324d872ec132764e6e0",
+      "src/components/AgentSettings.tsx": "7609689f80708fc08816170b9ad5cb2423c0b28bd13a05b147f3127912601714",
       "src/components/AgentSetup.tsx": "cbe90281d4a5e1f292b7c8fb094c4bf4230872a7a7985cdc8c574d2fc3e7307e",
       "src/components/AgentsPage.tsx": "dca913701fde205103adfb2a97718f05f13e0d1cd97d9ddec435715332e5ca07",
-      "src/components/AppHeader.tsx": "998cbe11e98b8397512c39700b98877da9b88ba1cb2786865790a58d3e543db6",
+      "src/components/AppHeader.tsx": "4fb1e0be185d2470087a8d8b788f53ec85f3132d409e61822b3a79bea9bb8825",
       "src/components/CodeInput.tsx": "b6c6289c0701d2ad7cd91fc83132436176add01053e033b4a93ce952561e0942",
       "src/components/ConsumerPage.tsx": "71cb093f94dcb559af3a47c8a308c1ee9ab071fd2036411683412b3be824083c",
       "src/components/CountyModal.tsx": "9f0418e97d6e7348174b2581d735fec632db4e61c0820b27916e9b1af390ec1d",
       "src/components/CountyWaitlist.tsx": "450cf3a72bbd06b42b1b0221f59dbdd5638be37f4f75cc4cc00d08c51f6a0645",
-      "src/components/Dashboard.tsx": "01392554780fc4b3f91585a61cffae397962f6a3d412d89fd3051dc7b6f59912",
-      "src/components/HomeBlog.tsx": "6656e60b314f4ca1893368819dd5666d77c8ff36ecad3568ee8eca456f5b628e",
+      "src/components/Dashboard.tsx": "eb2bafd03ceb893ef9c2e69018be6527a80eb28b4ff0994e96972bced15871c2",
+      "src/components/HomeBlog.tsx": "162e53114c2267578410e7f364e3d6887f22c09ecc3a2344e8f657e308c24ad7",
       "src/components/HomePage.tsx": "f4ecd07274cfaf822f3b20b2cd77ea29502b38fba35d458fb77e621ac6872eef",
       "src/components/LegalPage.tsx": "985a38c91a669e4e3a5494e9b1e72c15521228528f0c9d525e8bb6ef5c0d34d4",
-      "src/components/Login.tsx": "feae32c8870d5583b9c58eb75e13d2c6c7ae4123009ada1f63fa603d9868b4de",
+      "src/components/Login.tsx": "ac4fdbc9ee8d60b2f594b9fa46728256f14a6c9e5b6f1873f1e4d79034f10d0c",
       "src/components/Navigation.tsx": "35916781efb1a41dbf3a0542609a9183755f806977f21534f3661c3d50356d3e",
       "src/components/PaymentStep.tsx": "aa9b20410f934018d688fa4cdc00ded754d533e9cbbe9ab1e6c349d25f6c985f",
-      "src/components/SeeItLive.tsx": "eaec6b6e6771bbff787a8e6a7dc2d255dbcb12007a1c4f02ced3149f8fbc826d",
-      "src/components/SignupCtaFields.tsx": "1fd25754766d474335cf3b4f0378f3a620eedeed2f92824da71be3dd62896507",
-      "src/components/SignupFlow.tsx": "2d7b90b1c6582f0b0fdaf40010d270cf9dd0b9abd37394c7901ad1fc828e2421",
+      "src/components/SeeItLive.tsx": "af8e745abea8dfdc75b4e007a77e4734e9538516965050718caf6fa9940b5307",
+      "src/components/SignupCtaFields.tsx": "8807ebba3f259da29ad108a57c76219125ec34617770d34c3106dd324fc196d1",
+      "src/components/SignupFlow.tsx": "5c949be14a6c7d24043e9de6d4eff85e2175619dee3e4d1d736346d18f1cc4dc",
       "src/components/TerritoryModal.tsx": "c23890ad177af8db93963a2497bdb1ee8443c076ab082bf91e51169a4db231e9",
       "src/components/TerritoryPage.tsx": "a0f433c010b899b28ee8e1d88a4c34ed32b3d63c3ae297fe29b26a8bc2318c05",
       "src/components/Waitlist.tsx": "8720f6b5f103d0e2e5c5c140b2e2d297decd870346196c686495e57f44c9bc63",
+      "src/components/agent-settings-form.ts": "ad9c874d86eb3a2116764f03a2616f406dd0504d517e2007cd0d2b9b2273e0ab",
       "src/index.css": "c7d05ed4d80c1b3f495cfbce2c7b502f2fe20ff727972f06e6fc5b66fa2ec71f",
-      "src/lib/admin-business.ts": "003d0f9c8ffaa0001b81762d7020de53ca65242fb623ca3a30f84567ffadea87",
+      "src/lib/admin-business.ts": "2e07c46cf5edb10d84adabe82e88669b17e6862de0a7dc16ce96a568c2ef356f",
+      "src/lib/admin-channel-links.ts": "c04e24c61e03d54495097930ab787cb3c1f80308849a96ccf41e84cc87a5dd7a",
       "src/lib/admin.ts": "fd03b413c7f1eeab6e7b78dd4b3893f7c7a034a882aee6ee89281e5f22f1b929",
-      "src/lib/agent-dashboard.ts": "201006f27b13442cbacdb46af2ce1979b23790399813550816ebea9c1a1eb2c3",
+      "src/lib/agent-dashboard.ts": "2b29aa62b10204c2b42f493d2a7a94cd997dca645bf4efa78946dd2116207d48",
       "src/lib/agents.ts": "da7f8964a6d1b9cc09bf978c8a6d611ac50311dedb2b5696b2294a5772ac9dab",
       "src/lib/auth.ts": "be769d97eaf9b04fe2d5acd885c7f622ab50e8ca08ea7ca31c7402a66aea2c34",
-      "src/lib/blog.ts": "458efffa04cea3be9bc74d834cbe52754968186cd5a5220bf442bd54b61ae75f",
+      "src/lib/blog.ts": "15ea30a1cd909e7eb15454bfe3272241f96b96947e2f095fdabc480ad4aa0945",
       "src/lib/content.ts": "0719a02032d4555b456a8166f5a2512c41badb6fd77f7bdf79b8315f8d3bb803",
       "src/lib/counties.ts": "09fdf4cdb83398955594f566c06d2a29413fee0beafa9a2636dcdee140b4c944",
       "src/lib/monthly-pipeline.ts": "8854d810f676a8bed8e79a4bc539fb4c1d1845263cac54b95e80bf704bbd0b88",
       "src/lib/outbound-model.ts": "20d9100d009bc5a79bcf3f2c6c1f6db652876f2a4a7f30a889144080dd8fd812",
       "src/lib/outbound.ts": "9929d6e93d7c0f1e3783ca22becd5118d8c2d48441ff7f922029328e92c9321c",
-      "src/lib/signup-cta.ts": "c446963fd241e0b77456df68d8c093fde9d8a67d5315c4794c785b7682cedcc2",
+      "src/lib/signup-cta.ts": "0d7545da5afe0d444c7f0ff4b5d3798b27078c8cfdb7e8c08bad5c8cbc21a21e",
       "src/lib/stripe.ts": "be46e8a348d7d5ae12e1a132011452d63e755961eaa8d781eb3dc1fcd1fb61fb",
       "src/lib/supabase.ts": "797c88070bc6522c580aa083ee33e9a57182b269e5d6f640c9ee725ea494e437",
       "src/lib/territories.ts": "20c25cb0ba14c20adbc5aec03b29adb987c55d7ae214b6b29e5645dfa2a5baf6",
@@ -3293,7 +3296,8 @@
       "src/main.tsx": "0bf1ad986c289ca39814b16edb2e8bf16708aca2acb040b6f816f919054853c5",
       "src/vite-env.d.ts": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
       "supabase/functions/_shared/aa-outbound-provider.ts": "ab06124f5d71b21299e6288da41b5a5b59a7300f1e4edcf72e6ad042cd0f5948",
-      "supabase/functions/_shared/admin-operations.ts": "6217da140ee86140a886c20e825822bc4a9a24f6684e1283ed37801623d6dd67",
+      "supabase/functions/_shared/admin-channel-action.ts": "7b203ea70e96012d66c7b401883344305fe284c7dde5a8cd1e1dded677f265b7",
+      "supabase/functions/_shared/admin-operations.ts": "f1903478997f6c5b833cc085b6688ee9f453b6543ed849fe37b4a0e17ecba104",
       "supabase/functions/_shared/agent-cta.ts": "5e065ada3e534a5188c16f838f29a8d4aa9325772abc9753b72273b239763a98",
       "supabase/functions/_shared/agent-monthly-report.ts": "d15c061c5e93a35dbedbfac54b3d690d9910e3dfc10d4a5743a26b6c9566ca74",
       "supabase/functions/_shared/agent-report-audience.ts": "a51515917ff6b39520eb3764985d30fc58d9f1c90e5338fd1841ad90029b08dd",
@@ -3306,12 +3310,14 @@
       "supabase/functions/_shared/agent-report-runtime.ts": "a710b46c194a06d8675811a2b642b4b0b69f5951eddafb30bacbe4316f913cfc",
       "supabase/functions/_shared/agent-status-report.ts": "fc1c9837413d72c5a74202c48fb2c7d2e112e3fccd8de4d89de712f83ba6c0cb",
       "supabase/functions/_shared/agent-view-snapshots.ts": "038626a5f96c9d51eec507dfd0b511e2c674d73e23636b2e85607175c5ec611c",
+      "supabase/functions/_shared/contact-support.ts": "ffab896c80a9fc9d0b173841579e89b2f0bc09884ff12de9339257abd477dc21",
       "supabase/functions/_shared/county-billing.ts": "93f766eb5fa4f11e452fa10067e87411af76777f81907b57454d91f12235c588",
       "supabase/functions/_shared/county.ts": "44026adc05427db398d0e2d9b849d2cef3604c824799a07cece66c6939d0b9a8",
       "supabase/functions/_shared/happenings.ts": "f5707892e66263a1cf5037baa64ab4fefa5e8a51b565e291595e28eec5da4466",
       "supabase/functions/_shared/pipeline-telemetry.ts": "dcda10c9d7cd4c2774211341bd409990faa691dce4dbf434aab84679547cebdd",
       "supabase/functions/_shared/prompts/examples.v1.ts": "0643947f82691b139fa97d847da1854b6d2aab543547ecf601e0923e9709f11d",
       "supabase/functions/_shared/prompts/happenings.v1.ts": "34424d7d935c72b8ce910aa9ad5676d4a25301ee7aac31c3d654a5faafac1cfd",
+      "supabase/functions/_shared/published-report.ts": "1ab4b7feb6aaa7e43ac7911fcee01bed77302e51ff7b881b1de59314aecc9dd0",
       "supabase/functions/_shared/registered-deck.ts": "778d6f86d35005e5c57b93a837080f8b8616d958561482546b8cac75c22e228f",
       "supabase/functions/_shared/signup-attribution.ts": "d2b8142db4b97bfe732b15cb9adefe7ce203c13fb5e34a4f0aba87feb52f3eb9",
       "supabase/functions/_shared/youtube-public-metadata.ts": "c858c87f514308d398abdd453263b399327dc1aae16cf9b98b9a3ce8ccc72e14",
@@ -3321,10 +3327,11 @@
       "supabase/functions/_shared/zip-neighborhoods.json": "d6310bc00c1006b51862690049743453116b0e60ed1b640c5feed8927eef2f33",
       "supabase/functions/_shared/zip-neighborhoods.ts": "1dd1d8e2f6dc67e168be101d2a0139cc5ecc4e0da36bf80a43bbdc1a994cddef",
       "supabase/functions/aa-outbound-sync/index.ts": "191526d92cfa2bebdab9a4c6d91d682f98d0f77a80e961498791b792a3247d17",
-      "supabase/functions/admin-cancel-subscription/index.ts": "8dc7c3b329a26adf8bcdbc65368001dda50479fdf220d76535e75f070af203ca",
-      "supabase/functions/admin-channel-ready/index.ts": "e9e7be71b83248659398a59724e5cde4a3f143ecf5fc45c381e5e98e798cbbf9",
+      "supabase/functions/admin-cancel-subscription/index.ts": "3871e1f90cda5f6b2e163640f76f52a6dfc2beba72b87d3a1dcb2f367d096170",
+      "supabase/functions/admin-channel-ready/index.ts": "125ba73af43ed936805a2746e9917b5bd5c38fa4eb0794947fff903b9887fc88",
       "supabase/functions/admin-operations-sync/index.ts": "da1ab1cf584ef0e966e3c01c8c920195b6d0cb7d4f2944aac8d334a994b0ad8e",
       "supabase/functions/agent-monthly-report/index.ts": "8d443ccbaa939f11fe5335ee7d976b1910b4e1aeb47586d543e4bd7f69ec2526",
+      "supabase/functions/contact-support/index.ts": "1a91f5be15106cb09bf4db5071a8ab0bf81955e046fc0d2de9e271b409f92682",
       "supabase/functions/county-analytics-sync/index.ts": "a94d7b46e010e97b0511aeed5ac8ce7dd96f1ea39d357ccabba4d526cab10ba7",
       "supabase/functions/county-happenings/index.ts": "d964d7fc1a022d4ce29eaa8ab4d5f3d9acb256418980c4e08c96736a80e4820e",
       "supabase/functions/create-portal-session/index.ts": "d30245c07be2a4941bcca5bbf809275ec768d709991b01959630b6549f55ba34",
@@ -3332,10 +3339,10 @@
       "supabase/functions/export-customer-csv/index.ts": "74da5cb2faa6cc18e7ea93dfd1002531de0f8ca1ca3fbb1d6e66a1597f88f600",
       "supabase/functions/export-marketing-csv/index.ts": "c52bc52af567071715884bc10a768043b01f8ae04f662cea2663430faf3c5b25",
       "supabase/functions/resend-zip-webhook/index.ts": "a218354fd078069b21ae72f094f967d72049c6ce98f2a9115a2763dbc451421e",
-      "supabase/functions/send-broadcast/index.ts": "b8e369656ee926540f2eeef99002bc8abfd19cd1bbdf546899e1cce8de11151e",
-      "supabase/functions/send-welcome-email/index.ts": "edc66857b5313f2911f4636a0c9aeea8236df4f503b1f6c6c040ab71114db507",
+      "supabase/functions/send-broadcast/index.ts": "c62b173a2be2b252879ff2b4a701c2e753d22b7750d9d33b0dc1a36e859107fa",
+      "supabase/functions/send-welcome-email/index.ts": "627f7c2f8e5e0d7c1836bcbdaa4997232f5eb14a76ad2b1a168adbda3fb91809",
       "supabase/functions/stripe-webhook/index.ts": "1cf78b12f7d3d83e6cf57c827495fb34959b5edbfc4220038cdcc43b581e6d4c",
-      "supabase/functions/subscribe-zip/index.ts": "15a14ae2899d9401d92e946cb86df7211c8fb880cc17d9ba00491dc9360ef8a2",
+      "supabase/functions/subscribe-zip/index.ts": "e4f409af170cc19bc20daf684ba7258ac5c660cf75cd23f6b31fbee10917fe63",
       "supabase/functions/subscribe/index.ts": "dfe02e1b89a2cf8c3aacae4fc02be2c9abfa3a463b5b9e7d3d7640b91933d2a5",
       "supabase/functions/territory-page/index.ts": "662f11b7eb33ff05dd0b716fd0f4d37696a8253c956da3a887781a921d89ff7e",
       "supabase/functions/track-market-view/index.ts": "94b767efaac77126d18ac52500a0170784ce312869ca22238f79dd5be3e350e6",
@@ -3355,7 +3362,7 @@
       "content_gate.py": "78d8e48312a4fa0c4ef26c93c93f9e6270a4625bec861afd38640a9c683a2f4b",
       "infra/netlify-narration-read-policy.json": "9aff43ae48308ee4e45f9b3cec2e368e955e7493fb7fb87d5b2efffb1102490e",
       "infra/netlify-story-read-policy.json": "4d7ed18284b2b063ed51fd385eee11cbf48fada12c1a68e820ab22392f884754",
-      "netlify/edge-functions/agent-host.js": "af43a01b66743512062af1baa87c899b8942c8d290708388215da73b4c9e6d3a",
+      "netlify/edge-functions/agent-host.js": "12b496556a7d600e25c6ac82a75e5d28d4ad69a7edf79c6b6cb1c34a5c03fe32",
       "netlify/functions/seat-agents.mjs": "903ca4ffe01311eb68b7e7176d7df436c0e1c15702eeb83aa9cd21b1653769da",
       "package-lock.json": "449d21773c6c299d4d030afd5b702540ec6ed460f238870ebdf780873747a56b",
       "package.json": "b003b40b8c8131445003a89e21ddf3759a0c34927e46a2828417775a2bda499b",
@@ -3366,10 +3373,11 @@
       "public/embed/neighborhoods.js": "041abd50a39aabcf56ae9b41f2d965c76e60886afc247ec626d8f2181c240f58",
       "public/embed/offered-zips.json": "7f15bfd290660c6dde19bb7f609666fc2aebeda38edf71da7833dc2c416abf2b",
       "public/embed/publication-holds.js": "a300350818ed424583f644cc32fbf6dbd49c47557154d951d43285591383741c",
-      "public/embed/report-kit/controller.js": "8894120747e402ae8fd819cfe55561512133c8ac576652d554c39aa3d2cb3eee",
+      "public/embed/report-kit/controller.js": "d54fb92dcf1c59987ba20225ce699478a625a190ce5479b9fbdfba842266abaa",
       "public/embed/report-kit/design.css": "8fa7965a022b5403422c0ceaf60cadedfd70a602d8e844018e924e701bfe65a0",
       "public/embed/report-kit/offline-entry.js": "1b618e72cfc008a1a9214d1278f57873e7b77acf0122ac29407fac7bd2244f04",
-      "public/embed/report-kit/render.js": "46d4f70c3cefb08a6c12efcb69a7af5c3cefa9b86f3362818d89d12673b57517",
+      "public/embed/report-kit/render.js": "0acf6a1faeb3c12c13322aa26d9686ede94edb55e30bcbcb4c05e53f530fed97",
+      "public/embed/report-kit/report-image.js": "9bddc7adb09f8bb68716cf721b8507f6799700464f88e89e5096fab83e1a264d",
       "public/embed/report-kit/site-header.js": "cfbd800ee0766661a2a6baf71ac6b031a2174f74dc3108cebdd4115afd85cfcb",
       "public/embed/style.css": "647f6f68c1f9f9fcdaefeaa154d8b4a464fb7bec5ca3836c5ac82cbf1089dbd5",
       "public/embed/tenant.js": "fa6f1be51594d5a8367cf2afbc732fe151fcbcf856909e6ae012bf4eb14c5e36",
@@ -3380,9 +3388,9 @@
       "src/lib/concurrency.ts": "3800af7a2459e9325ffeacbcc6f1455b51aa4a57151a4a9028c0308b76f38d87",
       "src/lib/market-feed.ts": "1b6f4fdcc8c2161bb449ab5dc9f679a523a471a752f82f318422adbd9d324a4b",
       "src/lib/metrics.ts": "9d61263ecc4ba3f5416e8ee96bff7867062bf8a9c559e61c67857b5c7bf78e4f",
-      "src/lib/monthly-report.ts": "8538bb8752971210b87f41e7c2f57ec03d0a4d073de758331ce41128eab0bff3",
+      "src/lib/monthly-report.ts": "c90b086825e60d34121ee057f00784f8d64423d3a52df3dd48782aadf6f08915",
       "src/lib/monthly-reports.ts": "82ef7fd5f6d91730e6e612ebfc529642b5d4b78eb4e99fa9bf88b3b533a3faaa",
-      "src/lib/posts.ts": "24851b2cdcedd37ffe83d43f0b2166c175739559a7c2e711b39ddf31ee209146",
+      "src/lib/posts.ts": "2ed227cf31c1e64116d7440734c5b775c12f1b402ed0e74abe7c8dbd55dac93c",
       "src/lib/seat-agents.ts": "90f45cf135a723c074344356aaa81661fc1911a607916d117cf23192f6445a70",
       "src/lib/seat-directory.ts": "77718e10552222a7ed1a9482d711cc28b825d7df3fbebb7f9e38c50f64b35eda",
       "src/lib/stories.ts": "79c3b96ffc09283fb602e94782c3e43c7e139f56c5ccec9396097caf3bb1e02d",
@@ -6798,185 +6806,213 @@
       }
     }
   },
-  "normalizedEmbedSha256": "6a828394280cdc93bb45e54ee4658bc6ce3f59ef7fd9ad8128d8de0558731dc5",
+  "normalizedEmbedSha256": "9af817e735665c2206a114f10173cbc91deb35147925f811ac1aa4f194411a41",
   "approvalStatus": "user-approved",
-  "baselineId": "approved-december-wording-shorts-v6-20261130",
+  "baselineId": "aa-blog-report-images-zip-signup-2026-12-03",
   "approval": {
     "explicitUserApproval": true,
-    "recordedAt": "2026-11-30",
-    "scope": "APPROVE BASELINE: shorts and long-form December wording. Exact SHORTS-template-v6 videos; already-approved December long-form wording only. Blog/email baseline bytes unchanged.",
-    "sourceReviewDirectory": "/Users/colbyphilbin/Desktop/AA-review/SHORTS-template-v6",
+    "recordedAt": "2026-12-04T02:50:04.642491+00:00",
+    "scope": "aa-blog report images and ZIP signup, including the explicitly approved preselection action-row removal",
+    "sourceReviewDirectory": "/Users/colbyphilbin/Desktop/AA-review/FINAL-redfin",
     "sourceReviewHashes": {
-      "93536-short.mp4": "d188ccac0c174b9520dac9116e21fba9a1c47ac80cc02ad26ef369a1bfe18ed5",
-      "33312-short.mp4": "862abd195856d9c1ba374f3112c24e04208f5a3863f0185c6a3f6d9bc5f5c8a0",
-      "narration.txt": "311ccf6b9b850883175be6e371dbf0a24591a9fa49a265b30c8dba2eb8ae9c78",
-      "frames/33312-04-takeaway.png": "b8edd6dc7eb5633ddc1fd7f22ea253ef696a126d23f60df57c17724f00339eaf",
-      "frames/33312-05-cta.png": "f31e0c49375e5f7df98adbafd321bcc4adb098e89dfec77a5eb26f10e24c9125",
-      "frames/93536-04-takeaway.png": "a909ba72dfe9b295896ba2ec71c80412003ccc5122e4608450850ed1d8cced17",
-      "frames/93536-05-cta.png": "8ec9008e5955909eb6f3b124f19212c0ad28c63660a60f5e4d240c7eff8425ae",
-      "frames/93536-01-hook.png": "8a638b4344ff89ad9425592124a8e38e3c236293ead19d5f81531d1094a9f33b",
-      "frames/33312-02-context.png": "13bbb4d9733153535a84df19e114c3a44b6f637977990ec77b1ba2ffc2253ba2",
-      "frames/33312-01-hook.png": "73498238235acb09f8a23caaedcbbe2571af87cb947ce2ebbaf0dcf2835c4270",
-      "frames/33312-03-shift.png": "e57c1ccf830c217f87d099a1f5a370e5b18ee17930027424c01c7c008201a53d",
-      "frames/93536-02-context.png": "39ac535fc744f84710f00a1e2e6a52096e50a1e14db255c1cea0e4c643783e1e",
-      "frames/93536-03-shift.png": "a2d55309b7f85caf690da1239ab854ee2dd39c49cc92859aaf639d78e8d84e15"
+      "1-long-form-agent.mp4": "108217ff63af38ae34e0ebf14dfd6ea3f003f608a800977e61b081f3c50388bf",
+      "2-long-form-no-agent.mp4": "7f1294d981e67ae526aa262cc259346dfafe633a0878d669136f5cfb71a03a6b",
+      "3-short-agent.mp4": "d188ccac0c174b9520dac9116e21fba9a1c47ac80cc02ad26ef369a1bfe18ed5",
+      "4-short-no-agent.mp4": "862abd195856d9c1ba374f3112c24e04208f5a3863f0185c6a3f6d9bc5f5c8a0",
+      "5-blog-agent.html": "c841910d92b4578c451948e6596ec70f5ab79b1ca2ed06c31e5a6412f32bb37f",
+      "6-blog-no-agent.html": "34215959c52cffb2a92773813feb97cf98321fdac4bde0e10dc38562ca031aff",
+      "7-email-agent.html": "5200306b0aabd12eed39c248cca050d1e04b7a5d4881b89ff5c3edc2cbb795c7",
+      "8-email-no-agent.html": "b6a80f47cce355c7731af533a121abfe484d0d0887dab7e00d836a3d4f09bbd5",
+      "9-blog-embed.html": "64eb260782a35e8623789464d3b41598c36cf14ec65cca8c3f191d19d3a45d1b",
+      "10-subdomain.html": "94c7425c60fc572b87e1ee806bdb3d0625fb541e020a5ee6805fdd9d2da7d69b",
+      "11-youtube-metadata.txt": "bada12078cb53a771d37992a8214443a6c63c8aed77797346dd2f048b59108a6"
     },
     "priorApproval": {
       "explicitUserApproval": true,
-      "recordedAt": "2026-11-25",
-      "scope": "Approved full stored names (80-character fallback), actual 3-month period language and dated source-period footer; October facts/dates retained. October fixture renders authorized in temporary storage only.",
-      "sourceReviewDirectory": "/Users/colbyphilbin/Desktop/AA-review/DEC-changes",
+      "recordedAt": "2026-11-30",
+      "scope": "APPROVE BASELINE: shorts and long-form December wording. Exact SHORTS-template-v6 videos; already-approved December long-form wording only. Blog/email baseline bytes unchanged.",
+      "sourceReviewDirectory": "/Users/colbyphilbin/Desktop/AA-review/SHORTS-template-v6",
       "sourceReviewHashes": {
-        "6-blog-no-agent.html": "34215959c52cffb2a92773813feb97cf98321fdac4bde0e10dc38562ca031aff",
-        "5-blog-agent.html": "c841910d92b4578c451948e6596ec70f5ab79b1ca2ed06c31e5a6412f32bb37f",
-        "7-email-agent.html": "5200306b0aabd12eed39c248cca050d1e04b7a5d4881b89ff5c3edc2cbb795c7",
-        "3-short-agent.mp4": "3af97eea5bfeb99fbabfcefc421d6d5494e1279d218266755e343342cf548d19",
-        "4-short-no-agent.mp4": "a8515fffa19d70513fbae4049a86ae4b0e11914b0039cce166b0fe44ca6ef3e7",
-        "8-email-no-agent.html": "b6a80f47cce355c7731af533a121abfe484d0d0887dab7e00d836a3d4f09bbd5"
+        "93536-short.mp4": "d188ccac0c174b9520dac9116e21fba9a1c47ac80cc02ad26ef369a1bfe18ed5",
+        "33312-short.mp4": "862abd195856d9c1ba374f3112c24e04208f5a3863f0185c6a3f6d9bc5f5c8a0",
+        "narration.txt": "311ccf6b9b850883175be6e371dbf0a24591a9fa49a265b30c8dba2eb8ae9c78",
+        "frames/33312-04-takeaway.png": "b8edd6dc7eb5633ddc1fd7f22ea253ef696a126d23f60df57c17724f00339eaf",
+        "frames/33312-05-cta.png": "f31e0c49375e5f7df98adbafd321bcc4adb098e89dfec77a5eb26f10e24c9125",
+        "frames/93536-04-takeaway.png": "a909ba72dfe9b295896ba2ec71c80412003ccc5122e4608450850ed1d8cced17",
+        "frames/93536-05-cta.png": "8ec9008e5955909eb6f3b124f19212c0ad28c63660a60f5e4d240c7eff8425ae",
+        "frames/93536-01-hook.png": "8a638b4344ff89ad9425592124a8e38e3c236293ead19d5f81531d1094a9f33b",
+        "frames/33312-02-context.png": "13bbb4d9733153535a84df19e114c3a44b6f637977990ec77b1ba2ffc2253ba2",
+        "frames/33312-01-hook.png": "73498238235acb09f8a23caaedcbbe2571af87cb947ce2ebbaf0dcf2835c4270",
+        "frames/33312-03-shift.png": "e57c1ccf830c217f87d099a1f5a370e5b18ee17930027424c01c7c008201a53d",
+        "frames/93536-02-context.png": "39ac535fc744f84710f00a1e2e6a52096e50a1e14db255c1cea0e4c643783e1e",
+        "frames/93536-03-shift.png": "a2d55309b7f85caf690da1239ab854ee2dd39c49cc92859aaf639d78e8d84e15"
       },
       "priorApproval": {
         "explicitUserApproval": true,
-        "recordedAt": "2026-11-19T12:49:19.979079+00:00",
-        "scope": "User approved FINAL-redfin as baseline; fresh files 5, 6, 10 after identical desktop/mobile screenshots; approved 1fps SSIM >=0.99 and exact audio/scenes/text/props; approved file 9 path-comment/derived-hash exception. No export changes or further rendering.",
-        "sourceReviewHashes": [
-          {
-            "file": "1-long-form-agent.mp4",
-            "bytes": 7764660,
-            "sha256": "f36fcd24abe7346b09a414d6187b4e0eba496a5284334eec2ce2a44b25bca9a6"
-          },
-          {
-            "file": "10-subdomain.html",
-            "bytes": 1838362,
-            "sha256": "7e3182f835ff715da3c9c958d7c4326fc4b66d8f2dcc2b83cf8c5a4c6aaa83f5"
-          },
-          {
-            "file": "11-youtube-metadata.txt",
-            "bytes": 5139,
-            "sha256": "db25295988539736bbb76b5059917030c38b32d0e83d879cc55b70796203c24e"
-          },
-          {
-            "file": "2-long-form-no-agent.mp4",
-            "bytes": 7861450,
-            "sha256": "5ebc062ad352b8b214aa9cba231ae7e72f00faa021e4f922dd6600a23e7a9d91"
-          },
-          {
-            "file": "3-short-agent.mp4",
-            "bytes": 4845159,
-            "sha256": "8ecab4c9e3b1b32048c908bc04f5e7c65ce5d204bdef464631b2a42ee75fe797"
-          },
-          {
-            "file": "4-short-no-agent.mp4",
-            "bytes": 5267226,
-            "sha256": "0ef4413008033544d535ee4b868ff5395ac15f32f41100539e9ad85a1c74c49e"
-          },
-          {
-            "file": "5-blog-agent.html",
-            "bytes": 1836558,
-            "sha256": "35378d29ce905dbab59b90f385f415687bc587c5c2e7d353099f1a8c0c53f3c7"
-          },
-          {
-            "file": "6-blog-no-agent.html",
-            "bytes": 1828677,
-            "sha256": "5c227c7e491fa1a32acb61c4554fc621b0bdcfa758cb0de3d90cab0bcb7aa67a"
-          },
-          {
-            "file": "7-email-agent.html",
-            "bytes": 859720,
-            "sha256": "2b73d0b7d976d24ff5453de306af072b4fa71d4a5c7c5e9fe7be0e05969c3b82"
-          },
-          {
-            "file": "8-email-no-agent.html",
-            "bytes": 848032,
-            "sha256": "efefd9e886de09df58e65ac7f59e05368995ff639b7253a3f1aa669f655a7d03"
-          },
-          {
-            "file": "9-blog-embed.html",
-            "bytes": 67551339,
-            "sha256": "4602c7943b2e30fb966fbecf4ecdf5c56260d3405de37a2326f9643f2f80a934"
-          }
-        ],
-        "youtubeMetadataTracking": {
-          "explicitUserApproval": true,
-          "scope": "2026-11-24 request (b): only agentsautomated.com YouTube description links gain utm_source=youtube, asset-specific utm_medium=longform/shorts, report YYYY-MM campaign, and five-digit ZIP content. New uploads only. All other approved content remains unchanged.",
-          "previousMetadataSha256": "db25295988539736bbb76b5059917030c38b32d0e83d879cc55b70796203c24e",
-          "metadataSha256": "904f2789a6f5db11049cdce5bdb3626d776e829bf29216763ce5778a48d69328"
+        "recordedAt": "2026-11-25",
+        "scope": "Approved full stored names (80-character fallback), actual 3-month period language and dated source-period footer; October facts/dates retained. October fixture renders authorized in temporary storage only.",
+        "sourceReviewDirectory": "/Users/colbyphilbin/Desktop/AA-review/DEC-changes",
+        "sourceReviewHashes": {
+          "6-blog-no-agent.html": "34215959c52cffb2a92773813feb97cf98321fdac4bde0e10dc38562ca031aff",
+          "5-blog-agent.html": "c841910d92b4578c451948e6596ec70f5ab79b1ca2ed06c31e5a6412f32bb37f",
+          "7-email-agent.html": "5200306b0aabd12eed39c248cca050d1e04b7a5d4881b89ff5c3edc2cbb795c7",
+          "3-short-agent.mp4": "3af97eea5bfeb99fbabfcefc421d6d5494e1279d218266755e343342cf548d19",
+          "4-short-no-agent.mp4": "a8515fffa19d70513fbae4049a86ae4b0e11914b0039cce166b0fe44ca6ef3e7",
+          "8-email-no-agent.html": "b6a80f47cce355c7731af533a121abfe484d0d0887dab7e00d836a3d4f09bbd5"
         },
-        "fingerprintAlignment": {
+        "priorApproval": {
           "explicitUserApproval": true,
-          "scope": "2026-11-24 follow-up: align existing attribution checks and refresh only verified build-noise fingerprints, without changing approved media or allowing December changes into deployment.",
-          "releaseBase": "8540fc7b40922be03ac4fe48d7304a73eec59919",
-          "attributionChange": "66fda7c",
-          "nativeSceneFingerprints": [
+          "recordedAt": "2026-11-19T12:49:19.979079+00:00",
+          "scope": "User approved FINAL-redfin as baseline; fresh files 5, 6, 10 after identical desktop/mobile screenshots; approved 1fps SSIM >=0.99 and exact audio/scenes/text/props; approved file 9 path-comment/derived-hash exception. No export changes or further rendering.",
+          "sourceReviewHashes": [
             {
-              "name": "3-short-agent.mp4.proof.png",
-              "expected": "8b0826fe8b175acdcfa7651d770c461c4b0c1375158854ad633e58909eed82a5",
-              "sha": "211cc0544992c21e6a6ae452b0e5a7f1565a8e6a22e6f2cc8d0dafc04ec9dbd0",
-              "differentPixels": 50,
-              "maximumChannelDelta": 17,
-              "pixelBounds": [
-                62,
-                1394,
-                111,
-                1394
-              ]
+              "file": "1-long-form-agent.mp4",
+              "bytes": 7764660,
+              "sha256": "f36fcd24abe7346b09a414d6187b4e0eba496a5284334eec2ce2a44b25bca9a6"
             },
             {
-              "name": "4-short-no-agent.mp4.hook.png",
-              "expected": "e0be4ac917d1d1a0cc7d7bc21ec38f63bcae9124e9e917d170a61a695ed5e324",
-              "sha": "69ac5448d8bad0dde39a8d8b79901b38b75f11e73ed9235b4d9427996238a841",
-              "differentPixels": 593,
-              "maximumChannelDelta": 1,
-              "pixelBounds": [
-                262,
-                616,
-                854,
-                616
-              ]
+              "file": "10-subdomain.html",
+              "bytes": 1838362,
+              "sha256": "7e3182f835ff715da3c9c958d7c4326fc4b66d8f2dcc2b83cf8c5a4c6aaa83f5"
             },
             {
-              "name": "4-short-no-agent.mp4.proof.png",
-              "expected": "ef4056628eb0bddc7685af29ff228c2782a66f6da29837c7c2e4128962668f0f",
-              "sha": "bd2af651780a3d0bb0066570eaffbbc8c786df565f2c0ec82a97c85adf9ec254",
-              "differentPixels": 225,
-              "maximumChannelDelta": 8,
-              "pixelBounds": [
-                61,
-                613,
-                861,
-                1394
-              ]
+              "file": "11-youtube-metadata.txt",
+              "bytes": 5139,
+              "sha256": "db25295988539736bbb76b5059917030c38b32d0e83d879cc55b70796203c24e"
             },
             {
-              "name": "4-short-no-agent.mp4.cta.png",
-              "expected": "368755859fcab6269bf3c5a835d5e1ed83325d372a363c7a26b572d0571a2fa6",
-              "sha": "2f0474ba745e73fec16fa8a2e751a2fa6404466cef0c3b906b988a14435886d5",
-              "differentPixels": 95,
-              "maximumChannelDelta": 2,
-              "pixelBounds": [
-                232,
-                780,
-                425,
-                780
-              ]
+              "file": "2-long-form-no-agent.mp4",
+              "bytes": 7861450,
+              "sha256": "5ebc062ad352b8b214aa9cba231ae7e72f00faa021e4f922dd6600a23e7a9d91"
+            },
+            {
+              "file": "3-short-agent.mp4",
+              "bytes": 4845159,
+              "sha256": "8ecab4c9e3b1b32048c908bc04f5e7c65ce5d204bdef464631b2a42ee75fe797"
+            },
+            {
+              "file": "4-short-no-agent.mp4",
+              "bytes": 5267226,
+              "sha256": "0ef4413008033544d535ee4b868ff5395ac15f32f41100539e9ad85a1c74c49e"
+            },
+            {
+              "file": "5-blog-agent.html",
+              "bytes": 1836558,
+              "sha256": "35378d29ce905dbab59b90f385f415687bc587c5c2e7d353099f1a8c0c53f3c7"
+            },
+            {
+              "file": "6-blog-no-agent.html",
+              "bytes": 1828677,
+              "sha256": "5c227c7e491fa1a32acb61c4554fc621b0bdcfa758cb0de3d90cab0bcb7aa67a"
+            },
+            {
+              "file": "7-email-agent.html",
+              "bytes": 859720,
+              "sha256": "2b73d0b7d976d24ff5453de306af072b4fa71d4a5c7c5e9fe7be0e05969c3b82"
+            },
+            {
+              "file": "8-email-no-agent.html",
+              "bytes": 848032,
+              "sha256": "efefd9e886de09df58e65ac7f59e05368995ff639b7253a3f1aa669f655a7d03"
+            },
+            {
+              "file": "9-blog-embed.html",
+              "bytes": 67551339,
+              "sha256": "4602c7943b2e30fb966fbecf4ecdf5c56260d3405de37a2326f9643f2f80a934"
             }
           ],
-          "verification": "All four approved/candidate scenes visually inspected; differences confined to chart/legend antialiasing. Exact audio, text, props, composition, source images and all approved media bytes retained. No comparison threshold relaxed."
+          "youtubeMetadataTracking": {
+            "explicitUserApproval": true,
+            "scope": "2026-11-24 request (b): only agentsautomated.com YouTube description links gain utm_source=youtube, asset-specific utm_medium=longform/shorts, report YYYY-MM campaign, and five-digit ZIP content. New uploads only. All other approved content remains unchanged.",
+            "previousMetadataSha256": "db25295988539736bbb76b5059917030c38b32d0e83d879cc55b70796203c24e",
+            "metadataSha256": "904f2789a6f5db11049cdce5bdb3626d776e829bf29216763ce5778a48d69328"
+          },
+          "fingerprintAlignment": {
+            "explicitUserApproval": true,
+            "scope": "2026-11-24 follow-up: align existing attribution checks and refresh only verified build-noise fingerprints, without changing approved media or allowing December changes into deployment.",
+            "releaseBase": "8540fc7b40922be03ac4fe48d7304a73eec59919",
+            "attributionChange": "66fda7c",
+            "nativeSceneFingerprints": [
+              {
+                "name": "3-short-agent.mp4.proof.png",
+                "expected": "8b0826fe8b175acdcfa7651d770c461c4b0c1375158854ad633e58909eed82a5",
+                "sha": "211cc0544992c21e6a6ae452b0e5a7f1565a8e6a22e6f2cc8d0dafc04ec9dbd0",
+                "differentPixels": 50,
+                "maximumChannelDelta": 17,
+                "pixelBounds": [
+                  62,
+                  1394,
+                  111,
+                  1394
+                ]
+              },
+              {
+                "name": "4-short-no-agent.mp4.hook.png",
+                "expected": "e0be4ac917d1d1a0cc7d7bc21ec38f63bcae9124e9e917d170a61a695ed5e324",
+                "sha": "69ac5448d8bad0dde39a8d8b79901b38b75f11e73ed9235b4d9427996238a841",
+                "differentPixels": 593,
+                "maximumChannelDelta": 1,
+                "pixelBounds": [
+                  262,
+                  616,
+                  854,
+                  616
+                ]
+              },
+              {
+                "name": "4-short-no-agent.mp4.proof.png",
+                "expected": "ef4056628eb0bddc7685af29ff228c2782a66f6da29837c7c2e4128962668f0f",
+                "sha": "bd2af651780a3d0bb0066570eaffbbc8c786df565f2c0ec82a97c85adf9ec254",
+                "differentPixels": 225,
+                "maximumChannelDelta": 8,
+                "pixelBounds": [
+                  61,
+                  613,
+                  861,
+                  1394
+                ]
+              },
+              {
+                "name": "4-short-no-agent.mp4.cta.png",
+                "expected": "368755859fcab6269bf3c5a835d5e1ed83325d372a363c7a26b572d0571a2fa6",
+                "sha": "2f0474ba745e73fec16fa8a2e751a2fa6404466cef0c3b906b988a14435886d5",
+                "differentPixels": 95,
+                "maximumChannelDelta": 2,
+                "pixelBounds": [
+                  232,
+                  780,
+                  425,
+                  780
+                ]
+              }
+            ],
+            "verification": "All four approved/candidate scenes visually inspected; differences confined to chart/legend antialiasing. Exact audio, text, props, composition, source images and all approved media bytes retained. No comparison threshold relaxed."
+          }
+        },
+        "priorManifestSha256": "2b14ff3c5179827c00646032f87cf335ce002e72913b67b46ac230f084a4ac29",
+        "deploymentHelperRepair": {
+          "scope": "Preserve the exact live customer environment instead of stale template defaults. No monthly rendering, facts, prompts, voices, assets or inputs change.",
+          "sourceFile": "scripts/deploy_december_wording.py",
+          "beforeSha256": "dc6734dfad0b50767076a9a05465244f180f57e71b3a313dc414130979b7e6b8",
+          "afterSha256": "ef5b4382113c5f9cb2470a4f0ce7b636bc483592bbeb47bffee4f3e47b6e0c8b",
+          "renderingFacetsUnchanged": true
+        },
+        "netlifyFunctionMetadataRepair": {
+          "scope": "Preserve cached function bootstrap metadata and priority; validate unchanged code, mode, runtime, memory and region before publication. No monthly rendering or approved asset/input changes.",
+          "sourceFile": "scripts/deploy_december_wording.py",
+          "beforeSha256": "ef5b4382113c5f9cb2470a4f0ce7b636bc483592bbeb47bffee4f3e47b6e0c8b",
+          "afterSha256": "e64cf25b230eeff954fd7d4693ff3452affd5b6a82794941b12dc2b7bfe690d7",
+          "renderingFacetsUnchanged": true
         }
       },
-      "priorManifestSha256": "2b14ff3c5179827c00646032f87cf335ce002e72913b67b46ac230f084a4ac29",
-      "deploymentHelperRepair": {
-        "scope": "Preserve the exact live customer environment instead of stale template defaults. No monthly rendering, facts, prompts, voices, assets or inputs change.",
-        "sourceFile": "scripts/deploy_december_wording.py",
-        "beforeSha256": "dc6734dfad0b50767076a9a05465244f180f57e71b3a313dc414130979b7e6b8",
-        "afterSha256": "ef5b4382113c5f9cb2470a4f0ce7b636bc483592bbeb47bffee4f3e47b6e0c8b",
-        "renderingFacetsUnchanged": true
+      "nativeSceneFingerprintAlignment": {
+        "auditFile": "prior-fingerprint-evidence/shorts-v6-portrait/audit.json",
+        "auditSha256": "677ccf6011ebdc7c896e5ab37a55deb6609dc747e9930928fb63d4c0704ca56e",
+        "approvedMediaUnchanged": true
       },
-      "netlifyFunctionMetadataRepair": {
-        "scope": "Preserve cached function bootstrap metadata and priority; validate unchanged code, mode, runtime, memory and region before publication. No monthly rendering or approved asset/input changes.",
-        "sourceFile": "scripts/deploy_december_wording.py",
-        "beforeSha256": "ef5b4382113c5f9cb2470a4f0ce7b636bc483592bbeb47bffee4f3e47b6e0c8b",
-        "afterSha256": "e64cf25b230eeff954fd7d4693ff3452affd5b6a82794941b12dc2b7bfe690d7",
-        "renderingFacetsUnchanged": true
+      "operationalSourceAlignment": {
+        "auditFile": "prior-fingerprint-evidence/shorts-v6-operations.json",
+        "auditSha256": "83549d13106e1415bf2ad7324cdfe96b9558e95d4c17e9f4a4fa81a753d25ec1"
       }
     },
     "nativeSceneFingerprintAlignment": {
@@ -6987,6 +7023,13 @@
     "operationalSourceAlignment": {
       "auditFile": "prior-fingerprint-evidence/shorts-v6-operations.json",
       "auditSha256": "83549d13106e1415bf2ad7324cdfe96b9558e95d4c17e9f4a4fa81a753d25ec1"
+    },
+    "aaBlogReportImagesAndZipSignup": {
+      "auditFile": "prior-fingerprint-evidence/aa-blog-images-signup-20261203.json",
+      "auditSha256": "1ee09c7cc15688ca593675ef849d7fcca310da087e43bb51b029010644c549bc",
+      "previousBaselineManifestSha256": "5a4ccda209dfa31adc738ec4aea5c3174b4ccda39575c07e67d65574d1e1b556",
+      "gateRulesUnchanged": true,
+      "otherCustomerVisibleChanges": false
     }
   },
   "comparisonPolicy": {
