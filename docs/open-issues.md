@@ -1,0 +1,7 @@
+# Open issues
+
+- [ ] **CS13/CS14 — agent Short render corruption (aa-video-pipeline).** The local predeploy render of `3-short-agent.mp4` repeats/clips headings and replaces chart content at frames 0 and 300 (0 and 10 seconds). The minimum 1 fps SSIM is 0.790818; the required minimum remains 0.99. Exact source, narration, captions, props, native scene samples, and all other contract facets match the approved baseline. The cause remains unconfirmed. No Short or video asset is included in the aa-blog release.
+
+  Evidence: `/private/tmp/aa-blog-cs14-20261203/full-gate-approved/candidate-contract.json` and `/private/tmp/aa-blog-cs14-20261203/evidence/encoded-short-comparison/` (approved/candidate frames 0 and 300). Reproduce with the unchanged full content gate in the four sibling checkouts; inspect those encoded frames and require every 1 fps SSIM sample to reach 0.99 before closing this issue.
+
+  **Release-specific decision:** Colby explicitly authorized publishing only the aa-blog report-image and ZIP-signup changes without treating this separate Short render failure as a blocker: “Publish only this aa-blog change now. The Short render difference is not caused by aa-blog (aa-blog doesn't render or change Shorts), so don't let it block this release; record it as a separate open issue.” This decision does not mark the full gate PASS, approve the corrupted Short, change the approved video baseline, or change the gate for future releases.
