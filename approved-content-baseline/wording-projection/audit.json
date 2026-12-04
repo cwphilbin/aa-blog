@@ -287,7 +287,7 @@
     "2-long-form-no-agent.mp4": "7f1294d981e67ae526aa262cc259346dfafe633a0878d669136f5cfb71a03a6b",
     "9-blog-embed.html": "1293a8ed0811ed709b35dd97d2253d0e6f9e4d11878a6e0811d02b1ffe92e6f3",
     "10-subdomain.html": "94c7425c60fc572b87e1ee806bdb3d0625fb541e020a5ee6805fdd9d2da7d69b",
-    "11-youtube-metadata.txt": "bada12078cb53a771d37992a8214443a6c63c8aed77797346dd2f048b59108a6"
+    "11-youtube-metadata.txt": "07b52e831cc4bd6daa606d0bcbda790608e4e9ba14d194ffa8bb1d255630ee63"
   },
   "shortsV6Approval": {
     "explicitUserApproval": true,
@@ -313,5 +313,11 @@
     },
     "longFormMetadataUnchanged": true,
     "blogEmailUnchanged": true
+  },
+  "shortHookABApproval": {
+    "explicitUserApproval": true,
+    "experimentId": "short-hook-ab-v1",
+    "sourcePreviewDirectory": "/Users/colbyphilbin/Desktop/AA-review/SHORTS-hook-AB",
+    "nonShortOutputsUnchanged": true
   }
 }

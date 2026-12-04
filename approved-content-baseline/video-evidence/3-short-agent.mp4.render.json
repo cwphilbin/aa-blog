@@ -1,13 +1,13 @@
 {
-  "identity": "3171dec8fa865cec5abf056ef698d075408e0618fdb46a9b3d47381df0a57e11",
-  "sha256": "d188ccac0c174b9520dac9116e21fba9a1c47ac80cc02ad26ef369a1bfe18ed5",
+  "identity": "9a6fe174f47cd7848956d104da762c255b7cbdcd03cab8e393fd9386e0c17452",
+  "sha256": "a72c14bfa6177c405dd920abcf1b6b04fbf59f380848c87f002c4d5eae403e31",
   "composition": "ZipMarketReportShorts",
   "width": 1080,
   "height": 1920,
-  "durationInFrames": 1276,
+  "durationInFrames": 1181,
   "fps": 30,
   "nativeSceneText": [
-    "October Market Report for:\nLancaster, Quartz Hill (93536)\nHomes sold\n186\ndown 14% from last year\n180\n11,958\n196\n12,444\n211\n12,930\n227\n13,415\n242\n13,901\nMay\nJun\nJul\nAug\nSep\nOct\nLancaster & Quartz Hill (93536)\nLos Angeles\n*3 months ending October 2026\ncolby test test\nTest Realtor Group\n(916) 212-8640\nHill\nOctober\nMarket\n Lancaster & Quartz Hill (93536) vs Los Angeles",
+    "October Market Report for:\nLancaster, Quartz Hill (93536)\nHomes sold\n186\ndown 14% from last year\n180\n11,958\n196\n12,444\n211\n12,930\n227\n13,415\n242\n13,901\nMay\nJun\nJul\nAug\nSep\nOct\nLancaster & Quartz Hill (93536)\nLos Angeles\n*3 months ending October 2026\ncolby test test\nTest Realtor Group\n(916) 212-8640\nLancaster\nHome\nPrices\n Lancaster & Quartz Hill (93536) vs Los Angeles",
     "October Market Report for:\nLancaster, Quartz Hill (93536)\nHomes are for sale\n492\ndown 10% from last year\n484\n23,383\n505\n23,816\n527\n24,249\n548\n24,682\n569\n25,115\nMay\nJun\nJul\nAug\nSep\nOct\nLancaster & Quartz Hill (93536)\nLos Angeles\n*3 months ending October 2026\ncolby test test\nTest Realtor Group\n(916) 212-8640\nhomes\nare\nfor\n Lancaster & Quartz Hill (93536) vs Los Angeles",
     "October Market Report for:\nLancaster, Quartz Hill (93536)\nMedian price\n$520K\ndown 6% from last year\n$469K\n$600K\n$730K\n$860K\n$990K\nMay\nJun\nJul\nAug\nSep\nOct\nLancaster & Quartz Hill (93536)\nLos Angeles\n*3 months ending October 2026\ncolby test test\nTest Realtor Group\n(916) 212-8640\nmedian\nprice\nat\n Lancaster & Quartz Hill (93536) vs Los Angeles",
     "October Market Report for:\nLancaster, Quartz Hill (93536)\nWhat it means\nFewer homes are for sale and fewer are selling, while prices are falling. Buyers have more room to negotiate, and sellers should price to the market.\ncolby test test\nTest Realtor Group\n(916) 212-8640\nfewer\nare\nselling,",
@@ -16,8 +16,8 @@
   "captionSamples": [
     {
       "id": "hook",
-      "text": "Hill October Market",
-      "narration": "Lancaster and Quartz Hill October Market Report: sales and prices are both down. Listen to find out why. 186 homes sold in the 3 months ending October, down 14% from last year."
+      "text": "Lancaster Home Prices",
+      "narration": "Lancaster Home Prices Just Fell 6%. Here's Why. 186 homes sold in the 3 months ending October, down 14% from last year."
     },
     {
       "id": "context",
@@ -46,6 +46,15 @@
       "phase": "opening",
       "frame": 2,
       "scene": {
+        "frame": 2,
+        "openingHook": "Lancaster Home Prices Just Fell 6%. Here's Why.",
+        "hookStyle": {
+          "fontSize": "112px",
+          "fontWeight": "800",
+          "fontFamily": "DeckRoboto",
+          "color": "rgb(0, 31, 63)"
+        },
+        "hookOverflow": false,
         "title": "Homes sold",
         "bigStat": "186",
         "change": "down 14% from last year",
@@ -87,8 +96,8 @@
           "secondary": null
         },
         "contentOverflow": false,
-        "caption": "Lancaster and Quartz",
-        "fullCaption": "Lancaster and Quartz Hill October Market Report: sales and prices are both down. Listen to find out why. 186 homes sold in the 3 months ending October, down 14% from last year.",
+        "caption": "Lancaster Home Prices",
+        "fullCaption": "Lancaster Home Prices Just Fell 6%. Here's Why. 186 homes sold in the 3 months ending October, down 14% from last year.",
         "area": "Lancaster, Quartz Hill (93536)",
         "headerTitle": "October Market Report for:",
         "footnote": "*3 months ending October 2026",
@@ -103,8 +112,8 @@
         "chartRole": "homes_sold",
         "footerCta": "colby test test (916) 212-8640",
         "legendOffsets": [
-          0.00762939453125,
-          0.00762939453125
+          0.007568359375,
+          0.007568359375
         ]
       }
     },
@@ -113,6 +122,10 @@
       "phase": "middle",
       "frame": 60,
       "scene": {
+        "frame": 60,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Homes sold",
         "bigStat": "186",
         "change": "down 14% from last year",
@@ -154,8 +167,8 @@
           "secondary": null
         },
         "contentOverflow": false,
-        "caption": "Hill October Market",
-        "fullCaption": "Lancaster and Quartz Hill October Market Report: sales and prices are both down. Listen to find out why. 186 homes sold in the 3 months ending October, down 14% from last year.",
+        "caption": "Lancaster Home Prices",
+        "fullCaption": "Lancaster Home Prices Just Fell 6%. Here's Why. 186 homes sold in the 3 months ending October, down 14% from last year.",
         "area": "Lancaster, Quartz Hill (93536)",
         "headerTitle": "October Market Report for:",
         "footnote": "*3 months ending October 2026",
@@ -170,16 +183,20 @@
         "chartRole": "homes_sold",
         "footerCta": "colby test test (916) 212-8640",
         "legendOffsets": [
-          0.00787353515625,
-          0.00787353515625
+          0.0079345703125,
+          0.0079345703125
         ]
       }
     },
     {
       "id": "hook",
       "phase": "closing",
-      "frame": 392,
+      "frame": 297,
       "scene": {
+        "frame": 297,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Homes sold",
         "bigStat": "186",
         "change": "down 14% from last year",
@@ -221,8 +238,8 @@
           "secondary": null
         },
         "contentOverflow": false,
-        "caption": "last year.",
-        "fullCaption": "Lancaster and Quartz Hill October Market Report: sales and prices are both down. Listen to find out why. 186 homes sold in the 3 months ending October, down 14% from last year.",
+        "caption": "14% from last year.",
+        "fullCaption": "Lancaster Home Prices Just Fell 6%. Here's Why. 186 homes sold in the 3 months ending October, down 14% from last year.",
         "area": "Lancaster, Quartz Hill (93536)",
         "headerTitle": "October Market Report for:",
         "footnote": "*3 months ending October 2026",
@@ -245,8 +262,12 @@
     {
       "id": "context",
       "phase": "opening",
-      "frame": 395,
+      "frame": 300,
       "scene": {
+        "frame": 300,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Homes are for sale",
         "bigStat": "492",
         "change": "down 10% from last year",
@@ -312,8 +333,12 @@
     {
       "id": "context",
       "phase": "middle",
-      "frame": 453,
+      "frame": 358,
       "scene": {
+        "frame": 358,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Homes are for sale",
         "bigStat": "492",
         "change": "down 10% from last year",
@@ -379,8 +404,12 @@
     {
       "id": "context",
       "phase": "closing",
-      "frame": 532,
+      "frame": 437,
       "scene": {
+        "frame": 437,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Homes are for sale",
         "bigStat": "492",
         "change": "down 10% from last year",
@@ -446,8 +475,12 @@
     {
       "id": "shift",
       "phase": "opening",
-      "frame": 535,
+      "frame": 440,
       "scene": {
+        "frame": 440,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Median price",
         "bigStat": "$520K",
         "change": "down 6% from last year",
@@ -513,8 +546,12 @@
     {
       "id": "shift",
       "phase": "middle",
-      "frame": 593,
+      "frame": 498,
       "scene": {
+        "frame": 498,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Median price",
         "bigStat": "$520K",
         "change": "down 6% from last year",
@@ -580,8 +617,12 @@
     {
       "id": "shift",
       "phase": "closing",
-      "frame": 685,
+      "frame": 590,
       "scene": {
+        "frame": 590,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Median price",
         "bigStat": "$520K",
         "change": "down 6% from last year",
@@ -647,8 +688,12 @@
     {
       "id": "takeaway",
       "phase": "opening",
-      "frame": 688,
+      "frame": 593,
       "scene": {
+        "frame": 593,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "What it means",
         "bigStat": "",
         "change": "",
@@ -722,8 +767,12 @@
     {
       "id": "takeaway",
       "phase": "middle",
-      "frame": 746,
+      "frame": 651,
       "scene": {
+        "frame": 651,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "What it means",
         "bigStat": "",
         "change": "",
@@ -797,8 +846,12 @@
     {
       "id": "takeaway",
       "phase": "closing",
-      "frame": 959,
+      "frame": 864,
       "scene": {
+        "frame": 864,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "What it means",
         "bigStat": "",
         "change": "",
@@ -872,8 +925,12 @@
     {
       "id": "cta",
       "phase": "opening",
-      "frame": 962,
+      "frame": 867,
       "scene": {
+        "frame": 867,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Buying or selling in Lancaster and Quartz Hill?",
         "bigStat": "",
         "change": "",
@@ -947,8 +1004,12 @@
     {
       "id": "cta",
       "phase": "middle",
-      "frame": 1020,
+      "frame": 925,
       "scene": {
+        "frame": 925,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Buying or selling in Lancaster and Quartz Hill?",
         "bigStat": "",
         "change": "",
@@ -1022,8 +1083,12 @@
     {
       "id": "cta",
       "phase": "closing",
-      "frame": 1275,
+      "frame": 1180,
       "scene": {
+        "frame": 1180,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Buying or selling in Lancaster and Quartz Hill?",
         "bigStat": "",
         "change": "",

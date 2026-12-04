@@ -1,12 +1,32 @@
 {
   "layout": "native-scenes-v1",
   "narrationMode": "locked-template-v2",
+  "hookExperiment": {
+    "experimentId": "short-hook-ab-v1",
+    "shortId": "short-hook-ab-v1:2026-10:93536",
+    "zip": "93536",
+    "month": "2026-10",
+    "eligibleForA": false,
+    "cohortBucket": 1,
+    "assignedVersion": "B",
+    "version": "B",
+    "previewOverride": false,
+    "previewOnly": false,
+    "youtubeTitle": "Lancaster Home Prices Just Fell 6%. Here's Why.",
+    "onScreenHook": "Lancaster Home Prices Just Fell 6%. Here's Why.",
+    "spokenOpening": "Lancaster Home Prices Just Fell 6%. Here's Why.",
+    "hookSeconds": 2,
+    "salesDirection": "down",
+    "priceDirection": "down",
+    "pricePercent": "6%",
+    "sourcePackageVersion": "f567fd0c055542cced7eefcfff3f24aca28993c263ef671a31d406bb2838122d"
+  },
   "segments": [
     {
       "id": "hook",
       "role": "homes_sold",
-      "text": "Lancaster and Quartz Hill October Market Report: sales and prices are both down. Listen to find out why. 186 homes sold in the 3 months ending October, down 14% from last year.",
-      "spokenText": "Lancaster and Quartz Hill October Market Report: sales and prices are both down. Listen to find out why. 186 homes sold in the 3 months ending October, down 14% from last year.",
+      "text": "Lancaster Home Prices Just Fell 6%. Here's Why. 186 homes sold in the 3 months ending October, down 14% from last year.",
+      "spokenText": "Lancaster Home Prices Just Fell 6%. Here's Why. 186 homes sold in the 3 months ending October, down 14% from last year.",
       "visual": {
         "kind": "stat",
         "title": "Homes sold",
@@ -14,7 +34,8 @@
         "change": "down 14% from last year",
         "takeaway": "",
         "body": ""
-      }
+      },
+      "openingHook": "Lancaster Home Prices Just Fell 6%. Here's Why."
     },
     {
       "id": "context",

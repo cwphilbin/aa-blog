@@ -1,13 +1,13 @@
 {
-  "identity": "74708dfd9a4638b80a85a4cb87c544ada005a8fc3587e7a2cf7a8f502e0f0e06",
-  "sha256": "862abd195856d9c1ba374f3112c24e04208f5a3863f0185c6a3f6d9bc5f5c8a0",
+  "identity": "08e2ab8d3ae5aeef0582c07c42ffea877a6fe4c9de7501c879e398f43620faa2",
+  "sha256": "017708757ef55671e8ecaeea8ef36cbc37f4c61762bac94f3bf51be5259eb7c1",
   "composition": "ZipMarketReportShorts",
   "width": 1080,
   "height": 1920,
-  "durationInFrames": 1211,
+  "durationInFrames": 1130,
   "fps": 30,
   "nativeSceneText": [
-    "October Market Report for:\nFort Lauderdale, Riverland (33312)\nHomes sold\n123\ndown 21% from last year\n117\n5,764\n133\n6,219\n150\n6,674\n166\n7,128\n182\n7,583\nMay\nJun\nJul\nAug\nSep\nOct\nFort Lauderdale & Riverland (33312)\nBroward\n*3 months ending October 2026\nAgents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.\nRiverland\nOctober\nMarket\n Fort Lauderdale & Riverland (33312) vs Broward",
+    "October Market Report for:\nFort Lauderdale, Riverland (33312)\nHomes sold\n123\ndown 21% from last year\n117\n5,764\n133\n6,219\n150\n6,674\n166\n7,128\n182\n7,583\nMay\nJun\nJul\nAug\nSep\nOct\nFort Lauderdale & Riverland (33312)\nBroward\n*3 months ending October 2026\nAgents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.\nFort\nLauderdale:\nSales\n Fort Lauderdale & Riverland (33312) vs Broward",
     "October Market Report for:\nFort Lauderdale, Riverland (33312)\nHomes are for sale\n447\ndown 17% from last year\n437\n17,020\n463\n17,692\n490\n18,364\n516\n19,036\n542\n19,707\nMay\nJun\nJul\nAug\nSep\nOct\nFort Lauderdale & Riverland (33312)\nBroward\n*3 months ending October 2026\nAgents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.\nhomes\nare\nfor\n Fort Lauderdale & Riverland (33312) vs Broward",
     "October Market Report for:\nFort Lauderdale, Riverland (33312)\nMedian price\n$549K\nup 8% from last year\n$436K\n$467K\n$499K\n$531K\n$562K\nMay\nJun\nJul\nAug\nSep\nOct\nFort Lauderdale & Riverland (33312)\nBroward\n*3 months ending October 2026\nAgents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.\nmedian\nprice\nat\n Fort Lauderdale & Riverland (33312) vs Broward",
     "October Market Report for:\nFort Lauderdale, Riverland (33312)\nWhat it means\nFewer homes are for sale and fewer are selling, while prices are rising. Sellers have the edge, and buyers should be ready to move fast.\nAgents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.\nfewer\nare\nselling,",
@@ -16,8 +16,8 @@
   "captionSamples": [
     {
       "id": "hook",
-      "text": "Riverland October Market",
-      "narration": "Fort Lauderdale and Riverland October Market Report: sales are down, but prices are up. Listen to find out why. 123 homes sold in the 3 months ending October, down 21% from last year."
+      "text": "Fort Lauderdale: Sales",
+      "narration": "Fort Lauderdale: Sales Down, But Prices Up. Here's Why. 123 homes sold in the 3 months ending October, down 21% from last year."
     },
     {
       "id": "context",
@@ -46,6 +46,15 @@
       "phase": "opening",
       "frame": 2,
       "scene": {
+        "frame": 2,
+        "openingHook": "Fort Lauderdale: Sales Down, But Prices Up. Here's Why.",
+        "hookStyle": {
+          "fontSize": "112px",
+          "fontWeight": "800",
+          "fontFamily": "DeckRoboto",
+          "color": "rgb(0, 31, 63)"
+        },
+        "hookOverflow": false,
         "title": "Homes sold",
         "bigStat": "123",
         "change": "down 21% from last year",
@@ -87,8 +96,8 @@
           "secondary": null
         },
         "contentOverflow": false,
-        "caption": "Fort Lauderdale and",
-        "fullCaption": "Fort Lauderdale and Riverland October Market Report: sales are down, but prices are up. Listen to find out why. 123 homes sold in the 3 months ending October, down 21% from last year.",
+        "caption": "Fort Lauderdale: Sales",
+        "fullCaption": "Fort Lauderdale: Sales Down, But Prices Up. Here's Why. 123 homes sold in the 3 months ending October, down 21% from last year.",
         "area": "Fort Lauderdale, Riverland (33312)",
         "headerTitle": "October Market Report for:",
         "footnote": "*3 months ending October 2026",
@@ -103,8 +112,8 @@
         "chartRole": "homes_sold",
         "footerCta": "Agents: local buyers and sellers are looking for help right now. Sponsor this market report at AgentsAutomated.com.",
         "legendOffsets": [
-          0.00762939453125,
-          0.00762939453125
+          0.007568359375,
+          0.007568359375
         ]
       }
     },
@@ -113,6 +122,10 @@
       "phase": "middle",
       "frame": 60,
       "scene": {
+        "frame": 60,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Homes sold",
         "bigStat": "123",
         "change": "down 21% from last year",
@@ -154,8 +167,8 @@
           "secondary": null
         },
         "contentOverflow": false,
-        "caption": "Riverland October Market",
-        "fullCaption": "Fort Lauderdale and Riverland October Market Report: sales are down, but prices are up. Listen to find out why. 123 homes sold in the 3 months ending October, down 21% from last year.",
+        "caption": "Fort Lauderdale: Sales",
+        "fullCaption": "Fort Lauderdale: Sales Down, But Prices Up. Here's Why. 123 homes sold in the 3 months ending October, down 21% from last year.",
         "area": "Fort Lauderdale, Riverland (33312)",
         "headerTitle": "October Market Report for:",
         "footnote": "*3 months ending October 2026",
@@ -178,8 +191,12 @@
     {
       "id": "hook",
       "phase": "closing",
-      "frame": 412,
+      "frame": 331,
       "scene": {
+        "frame": 331,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Homes sold",
         "bigStat": "123",
         "change": "down 21% from last year",
@@ -221,8 +238,8 @@
           "secondary": null
         },
         "contentOverflow": false,
-        "caption": "from last year.",
-        "fullCaption": "Fort Lauderdale and Riverland October Market Report: sales are down, but prices are up. Listen to find out why. 123 homes sold in the 3 months ending October, down 21% from last year.",
+        "caption": "last year.",
+        "fullCaption": "Fort Lauderdale: Sales Down, But Prices Up. Here's Why. 123 homes sold in the 3 months ending October, down 21% from last year.",
         "area": "Fort Lauderdale, Riverland (33312)",
         "headerTitle": "October Market Report for:",
         "footnote": "*3 months ending October 2026",
@@ -245,8 +262,12 @@
     {
       "id": "context",
       "phase": "opening",
-      "frame": 415,
+      "frame": 334,
       "scene": {
+        "frame": 334,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Homes are for sale",
         "bigStat": "447",
         "change": "down 17% from last year",
@@ -312,8 +333,12 @@
     {
       "id": "context",
       "phase": "middle",
-      "frame": 473,
+      "frame": 392,
       "scene": {
+        "frame": 392,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Homes are for sale",
         "bigStat": "447",
         "change": "down 17% from last year",
@@ -379,8 +404,12 @@
     {
       "id": "context",
       "phase": "closing",
-      "frame": 561,
+      "frame": 480,
       "scene": {
+        "frame": 480,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Homes are for sale",
         "bigStat": "447",
         "change": "down 17% from last year",
@@ -446,8 +475,12 @@
     {
       "id": "shift",
       "phase": "opening",
-      "frame": 564,
+      "frame": 483,
       "scene": {
+        "frame": 483,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Median price",
         "bigStat": "$549K",
         "change": "up 8% from last year",
@@ -513,8 +546,12 @@
     {
       "id": "shift",
       "phase": "middle",
-      "frame": 622,
+      "frame": 541,
       "scene": {
+        "frame": 541,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Median price",
         "bigStat": "$549K",
         "change": "up 8% from last year",
@@ -580,8 +617,12 @@
     {
       "id": "shift",
       "phase": "closing",
-      "frame": 715,
+      "frame": 634,
       "scene": {
+        "frame": 634,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Median price",
         "bigStat": "$549K",
         "change": "up 8% from last year",
@@ -647,8 +688,12 @@
     {
       "id": "takeaway",
       "phase": "opening",
-      "frame": 718,
+      "frame": 637,
       "scene": {
+        "frame": 637,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "What it means",
         "bigStat": "",
         "change": "",
@@ -722,8 +767,12 @@
     {
       "id": "takeaway",
       "phase": "middle",
-      "frame": 776,
+      "frame": 695,
       "scene": {
+        "frame": 695,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "What it means",
         "bigStat": "",
         "change": "",
@@ -797,8 +846,12 @@
     {
       "id": "takeaway",
       "phase": "closing",
-      "frame": 968,
+      "frame": 887,
       "scene": {
+        "frame": 887,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "What it means",
         "bigStat": "",
         "change": "",
@@ -872,8 +925,12 @@
     {
       "id": "cta",
       "phase": "opening",
-      "frame": 971,
+      "frame": 890,
       "scene": {
+        "frame": 890,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Agents: local buyers and sellers are looking for help right now.",
         "bigStat": "",
         "change": "",
@@ -947,8 +1004,12 @@
     {
       "id": "cta",
       "phase": "middle",
-      "frame": 1029,
+      "frame": 948,
       "scene": {
+        "frame": 948,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Agents: local buyers and sellers are looking for help right now.",
         "bigStat": "",
         "change": "",
@@ -1022,8 +1083,12 @@
     {
       "id": "cta",
       "phase": "closing",
-      "frame": 1210,
+      "frame": 1129,
       "scene": {
+        "frame": 1129,
+        "openingHook": "",
+        "hookStyle": null,
+        "hookOverflow": false,
         "title": "Agents: local buyers and sellers are looking for help right now.",
         "bigStat": "",
         "change": "",

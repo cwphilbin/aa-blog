@@ -1,12 +1,32 @@
 {
   "layout": "native-scenes-v1",
   "narrationMode": "locked-template-v2",
+  "hookExperiment": {
+    "experimentId": "short-hook-ab-v1",
+    "shortId": "short-hook-ab-v1:2026-10:33312",
+    "zip": "33312",
+    "month": "2026-10",
+    "eligibleForA": true,
+    "cohortBucket": 0,
+    "assignedVersion": "A",
+    "version": "A",
+    "previewOverride": false,
+    "previewOnly": false,
+    "youtubeTitle": "Fort Lauderdale: Sales Down, But Prices Up. Here's Why.",
+    "onScreenHook": "Fort Lauderdale: Sales Down, But Prices Up. Here's Why.",
+    "spokenOpening": "Fort Lauderdale: Sales Down, But Prices Up. Here's Why.",
+    "hookSeconds": 2,
+    "salesDirection": "down",
+    "priceDirection": "up",
+    "pricePercent": "8%",
+    "sourcePackageVersion": "4935edd6cfa2aafc174eadb9956cc46c000b7f063e5b21a61d62295c62c6ea54"
+  },
   "segments": [
     {
       "id": "hook",
       "role": "homes_sold",
-      "text": "Fort Lauderdale and Riverland October Market Report: sales are down, but prices are up. Listen to find out why. 123 homes sold in the 3 months ending October, down 21% from last year.",
-      "spokenText": "Fort Lauderdale and Riverland October Market Report: sales are down, but prices are up. Listen to find out why. 123 homes sold in the 3 months ending October, down 21% from last year.",
+      "text": "Fort Lauderdale: Sales Down, But Prices Up. Here's Why. 123 homes sold in the 3 months ending October, down 21% from last year.",
+      "spokenText": "Fort Lauderdale: Sales Down, But Prices Up. Here's Why. 123 homes sold in the 3 months ending October, down 21% from last year.",
       "visual": {
         "kind": "stat",
         "title": "Homes sold",
@@ -14,7 +34,8 @@
         "change": "down 21% from last year",
         "takeaway": "",
         "body": ""
-      }
+      },
+      "openingHook": "Fort Lauderdale: Sales Down, But Prices Up. Here's Why."
     },
     {
       "id": "context",

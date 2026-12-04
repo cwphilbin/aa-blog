@@ -1,0 +1,14 @@
+{
+  "scope": "Generated report-image.js bundle source-path comment only. No content-rule relaxation; all non-comment code, text, styles, images and raw approved baseline assets unchanged.",
+  "generatedCommentBefore": "  // public/embed/report-kit/report-image.js",
+  "generatedCommentAfter": "  // ../aa-blog/public/embed/report-kit/report-image.js",
+  "approvedEmbedSha256": "64eb260782a35e8623789464d3b41598c36cf14ec65cca8c3f191d19d3a45d1b",
+  "retainedRenderedEmbedSha256": "20ad6332b85e4fa7560de2f364a865f7d6c22d20b573f20c7f4a91d9622df914",
+  "priorNormalizedFingerprint": "9af817e735665c2206a114f10173cbc91deb35147925f811ac1aa4f194411a41",
+  "canonicalNormalizedFingerprint": "5c5603cf6023a3f8668ca5a3a13f69b2e8c70c8a01961f54e33170926e56da89",
+  "gateSourceBefore": "67f154f8c0bcaa7d52491f94db933c9f1c92c6c96f8d6b4ad5964d0655cc6a81",
+  "gateSourceAfter": "897649554cc008238e506a41d834842b799641c4ee3e6305d071f3c25689ad4a",
+  "targetedPositiveAndNegativeTests": 2,
+  "fullRenderPasses": 1,
+  "allApprovedNonShortOutputBytesPreserved": true
+}

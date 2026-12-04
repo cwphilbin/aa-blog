@@ -115,18 +115,38 @@
     "label": "Homes sold down",
     "context": "Compared with this time last year"
   },
+  "shortsHookExperiment": {
+    "experimentId": "short-hook-ab-v1",
+    "shortId": "short-hook-ab-v1:2026-10:93536",
+    "zip": "93536",
+    "month": "2026-10",
+    "eligibleForA": false,
+    "cohortBucket": 1,
+    "assignedVersion": "B",
+    "version": "B",
+    "previewOverride": false,
+    "previewOnly": false,
+    "youtubeTitle": "Lancaster Home Prices Just Fell 6%. Here's Why.",
+    "onScreenHook": "Lancaster Home Prices Just Fell 6%. Here's Why.",
+    "spokenOpening": "Lancaster Home Prices Just Fell 6%. Here's Why.",
+    "hookSeconds": 2,
+    "salesDirection": "down",
+    "priceDirection": "down",
+    "pricePercent": "6%",
+    "sourcePackageVersion": "f567fd0c055542cced7eefcfff3f24aca28993c263ef671a31d406bb2838122d"
+  },
   "shortsSegments": [
     {
-      "text": "Lancaster and Quartz Hill October Market Report: sales and prices are both down. Listen to find out why. 186 homes sold in the 3 months ending October, down 14% from last year.",
-      "audioUrl": "media://16322486fae0ca8577c207f4d42d4c7f809b4a1398b46216b1a15ac9a7f95732.wav",
-      "durationSeconds": 13.08,
+      "text": "Lancaster Home Prices Just Fell 6%. Here's Why. 186 homes sold in the 3 months ending October, down 14% from last year.",
+      "audioUrl": "media://341982fa6abe39a6b04ed750e5327cef18712d665c9cb542f77ad1205e8739c8.wav",
+      "durationSeconds": 9.91,
       "ttsModel": "inworld-tts-2-flash",
       "ttsVoice": "Ashley",
       "ttsStyle": "shorts",
       "playbackRate": 1,
       "id": "hook",
       "role": "homes_sold",
-      "spokenText": "Lancaster and Quartz Hill October Market Report: sales and prices are both down. Listen to find out why. 186 homes sold in the 3 months ending October, down 14% from last year.",
+      "spokenText": "Lancaster Home Prices Just Fell 6%. Here's Why. 186 homes sold in the 3 months ending October, down 14% from last year.",
       "visual": {
         "kind": "stat",
         "title": "Homes sold",
@@ -134,7 +154,8 @@
         "change": "down 14% from last year",
         "takeaway": "",
         "body": ""
-      }
+      },
+      "openingHook": "Lancaster Home Prices Just Fell 6%. Here's Why."
     },
     {
       "text": "And just 492 homes are for sale, down 10%.",

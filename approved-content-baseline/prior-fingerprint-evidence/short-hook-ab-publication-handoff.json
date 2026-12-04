@@ -1,0 +1,7 @@
+{
+  "scope": "Operational Short assignment handoff only. Full-mode ASL retains shortsScript.hookExperiment but omits the redundant top-level field. Prefer the same canonical nested assignment when absent. No content writer, renderer, prompts, inputs, title, speech or output bytes change.",
+  "beforeSha256": "8792e9468058b926092d772086991a0adf1a04a2e82701eebb2fead523566534",
+  "afterSha256": "e37c9d5053f440968d5b911d0bfa2a24e79a2b16e86bc3726e0e7fc6af0fcee8",
+  "targetedTests": 9,
+  "allBaselineOutputHashesPreserved": true
+}

@@ -1,0 +1,35 @@
+{
+  "text": "Lancaster Home Prices Just Fell 6%. Here's Why. 186 homes sold in the 3 months ending October, down 14% from last year.",
+  "voice": "Ashley",
+  "config": {
+    "model": "inworld-tts-2-flash",
+    "gender_source": "agent.voicePreference",
+    "default_gender": "female",
+    "selected_voices": {
+      "female": "Ashley",
+      "male": "Alex"
+    },
+    "candidate_voices": {
+      "female": [
+        "Ashley"
+      ],
+      "male": [
+        "Alex"
+      ]
+    },
+    "styles": {
+      "shorts": "Normal conversational speed; native Inworld delivery, speakingRate 1.0.",
+      "long_form": "Normal conversational speed; native Inworld delivery, speakingRate 1.0."
+    },
+    "sample": {
+      "zip": "93536",
+      "month": "2026-10",
+      "duration_seconds": 10,
+      "transcript_file": "../../scripts/voice_sample_93536.txt"
+    },
+    "speaking_rate": 1.0
+  },
+  "kind": "shorts",
+  "durationSeconds": 9.91,
+  "sha256": "5ad2c8d8f7231aacf06ccf24310ed5c6c034220c42a39cccf041088e04a29de0"
+}
