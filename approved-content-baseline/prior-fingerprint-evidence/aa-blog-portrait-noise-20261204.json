@@ -1,0 +1,24 @@
+{
+  "explicitUserApproval": "Approved: if the only difference in that Short frame is inside the agent portrait area (pixel noise, no text, layout or other image changes), accept it as portrait rasterization noise, the same as aa-video-pipeline accepted on Nov 30. If anything outside the portrait differs, stop and show me. Then publish to production and verify live: Ashby 01431 card shows the days-on-market chart; signup shows Add another ZIP / Submit. Report the new live deploy ID.",
+  "recordedAt": "2026-12-04T05:08:23.713883+00:00",
+  "scope": "Align only the approved agent portrait rasterization fingerprint; all approved media remain byte-identical",
+  "frame": "3-short-agent.mp4.hook.png",
+  "portraitBoundsExclusive": [
+    56,
+    1753,
+    156,
+    1853
+  ],
+  "changedPixels": 3403,
+  "changedChannels": 5929,
+  "maxChannelDifference": 13,
+  "changedPixelsOutsidePortrait": 0,
+  "outsidePortraitDecodedSha256": "47422481383779c1dbe43ff9bba239c73ba03a48fcd567c29d6472cd2efe8cc1",
+  "priorPngSha256": "348e5468442d20178c1da1af7326fcf63f5e1cca073c835284e91513853f90bd",
+  "acceptedPngSha256": "3fd4a67db6d558b35601e4f0fdfd2ff9a2c2c093f7b32ffff9bdc2ad718e4732",
+  "sameTwoRasterizationsAsNov30": true,
+  "allOtherExactComparisonFacetsIdentical": true,
+  "approvedMediaUnchanged": true,
+  "gateSourceUnchanged": true,
+  "previousManifestSha256": "3cf776425f20f7c54c80f6c7f9856871a558e0be8bc4bd8a710737eba564e2a8"
+}

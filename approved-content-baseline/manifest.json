@@ -4504,7 +4504,7 @@
     "3-short-agent.mp4": {
       "audio": "5845e1550011023320a997b79e61997876ce650892e3401f132bfd3693aaf925",
       "scenePNGs": {
-        "native/3-short-agent.mp4.hook.png": "348e5468442d20178c1da1af7326fcf63f5e1cca073c835284e91513853f90bd",
+        "native/3-short-agent.mp4.hook.png": "3fd4a67db6d558b35601e4f0fdfd2ff9a2c2c093f7b32ffff9bdc2ad718e4732",
         "native/3-short-agent.mp4.context.png": "70d656629255bdae911be38bafc803aab23ebfa7ef89566a454353297c39bbea",
         "native/3-short-agent.mp4.shift.png": "9e05c1b5245bb69f434e63fd6995f2bd5610cccaf5ba9d460aaca40b3f190427",
         "native/3-short-agent.mp4.takeaway.png": "3f8417e45275d23f23ac7bdee7e170ef66b7211e6b864cddcf6a9c03c327709a",
@@ -7030,6 +7030,13 @@
       "previousBaselineManifestSha256": "5a4ccda209dfa31adc738ec4aea5c3174b4ccda39575c07e67d65574d1e1b556",
       "gateRulesUnchanged": true,
       "otherCustomerVisibleChanges": false
+    },
+    "aaBlogPortraitRasterizationNoise": {
+      "auditFile": "prior-fingerprint-evidence/aa-blog-portrait-noise-20261204.json",
+      "auditSha256": "1145d4f401a6a1c2dcff4e0da33029bdbf4d5b4529ae30075df2f0410365d7d7",
+      "explicitUserApproval": true,
+      "changedPixelsOutsidePortrait": 0,
+      "approvedMediaUnchanged": true
     }
   },
   "comparisonPolicy": {
@@ -7244,7 +7251,7 @@
     "3-short-agent.mp4.cta.png": "0a92baaba03a1d5772bb7e064de407019a084e1e6eb1b2618fc27d1469448f78",
     "3-short-agent.mp4.hook.closing.png": "1495ce2a377451f001492162e5c2f444b4ba76257d2d23908a44e21023d7fd42",
     "3-short-agent.mp4.hook.opening.png": "5e082d47bc1d9df491cd5552bee6532395c2fb4da549feb774614c18b5986550",
-    "3-short-agent.mp4.hook.png": "348e5468442d20178c1da1af7326fcf63f5e1cca073c835284e91513853f90bd",
+    "3-short-agent.mp4.hook.png": "3fd4a67db6d558b35601e4f0fdfd2ff9a2c2c093f7b32ffff9bdc2ad718e4732",
     "3-short-agent.mp4.proof.png": "da0a788fd0892f3e23ef7dd74a29fae428f8218a7674428aacf98f1beb671ac3",
     "3-short-agent.mp4.render.json": "709c6f3372ccabf8c01a1628d640a864b2553bf935c41ee66c41d1a4cd51f85d",
     "3-short-agent.mp4.shift.closing.png": "b2e8b737e6b71680c4dc14e1cb764f5387d01ef7c5295a984883d6c30a781076",
