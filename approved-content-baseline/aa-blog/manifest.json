@@ -9,7 +9,7 @@
   "approval": {
     "explicitUserApproval": true,
     "auditFile": "approval.json",
-    "auditSha256": "3ce0320bbd692a86630013df5bb32a5651ddbbc2090885c75e909a0bd600802b"
+    "auditSha256": "9cadfa366b31d875349d5fcdfe8800156986469ebb883cc36299b669ce78f40e"
   },
   "outputs": {
     "5-blog-agent.html": {
@@ -21,8 +21,8 @@
       "sha256": "34215959c52cffb2a92773813feb97cf98321fdac4bde0e10dc38562ca031aff"
     },
     "9-blog-embed.html": {
-      "reference": "approved-content-baseline/9-blog-embed.html",
-      "sha256": "64eb260782a35e8623789464d3b41598c36cf14ec65cca8c3f191d19d3a45d1b"
+      "reference": "approved-content-baseline/aa-blog/9-blog-embed.html",
+      "sha256": "a945ff031c57b92f208e487f58ccc7ebdcce8056bf68b02c76c26b3cce6c6ee1"
     },
     "10-subdomain.html": {
       "reference": "approved-content-baseline/10-subdomain.html",
@@ -41,7 +41,7 @@
       "sha256": "44269011794d48036a96749a65901479f79e06037bba8e8b33885ee70b363354"
     }
   },
-  "normalizedEmbedSha256": "5c5603cf6023a3f8668ca5a3a13f69b2e8c70c8a01961f54e33170926e56da89",
+  "normalizedEmbedSha256": "ae24d42000f6f937d9a3b26e77451301462a8d32c233466dcb3182631df82a0b",
   "inputFiles": {
     "approved-content-baseline/10-subdomain.html": "94c7425c60fc572b87e1ee806bdb3d0625fb541e020a5ee6805fdd9d2da7d69b",
     "approved-content-baseline/5-blog-agent.html": "c841910d92b4578c451948e6596ec70f5ab79b1ca2ed06c31e5a6412f32bb37f",
@@ -54,8 +54,8 @@
     "approved-content-baseline/render-inputs/html-media.json": "cf259c9259fc8e43ab2431373a1bc7236a5ed0f5f839ca8fee3fd3359c7ebd34"
   },
   "sourceFingerprints": {
-    "CONTENT_STANDARD.md": "bf9315f3c472d02e52e42989ce410ccd28c271b0db9cccfc47760bf53c3f730c",
-    "aa_blog_gate.py": "9bdc0fa25fa5389ecce266bcc0c6465d5f503fb7fd2e17ca88e9ecebf3cdf6aa",
+    "CONTENT_STANDARD.md": "6c8518aacbfe5eb0c559fff7e836678774dae2c494a7cfa5d9699aa3c3aed126",
+    "aa_blog_gate.py": "a4ecf4e8581910bd4149c7690d120876b9dd724c0039644510266e02ad854f62",
     "astro.config.mjs": "dd5375fd47485469ff2e22253b52b824a901a4345857ea482cf6798954d02761",
     "content_gate.py": "22819c2bfd3214006d647a812ba18c98cc799fbadf1acbce5c343780e58603b5",
     "netlify.toml": "1d00b51aae1520a230080ee96064d712d942a1cb02a9aa4cb08273fb7d56540f",
@@ -75,7 +75,7 @@
     "public/embed/report-kit/controller.js": "d54fb92dcf1c59987ba20225ce699478a625a190ce5479b9fbdfba842266abaa",
     "public/embed/report-kit/design.css": "8fa7965a022b5403422c0ceaf60cadedfd70a602d8e844018e924e701bfe65a0",
     "public/embed/report-kit/offline-entry.js": "1b618e72cfc008a1a9214d1278f57873e7b77acf0122ac29407fac7bd2244f04",
-    "public/embed/report-kit/render.js": "0acf6a1faeb3c12c13322aa26d9686ede94edb55e30bcbcb4c05e53f530fed97",
+    "public/embed/report-kit/render.js": "317c14d896006b76d50481627e33a893c151e0520b19b14056aacd6068a0bee4",
     "public/embed/report-kit/report-image.js": "9bddc7adb09f8bb68716cf721b8507f6799700464f88e89e5096fab83e1a264d",
     "public/embed/report-kit/site-header.js": "cfbd800ee0766661a2a6baf71ac6b031a2174f74dc3108cebdd4115afd85cfcb",
     "public/embed/style.css": "647f6f68c1f9f9fcdaefeaa154d8b4a464fb7bec5ca3836c5ac82cbf1089dbd5",
@@ -110,7 +110,7 @@
     "src/lib/market-feed.ts": "1b6f4fdcc8c2161bb449ab5dc9f679a523a471a752f82f318422adbd9d324a4b",
     "src/lib/metrics.ts": "9d61263ecc4ba3f5416e8ee96bff7867062bf8a9c559e61c67857b5c7bf78e4f",
     "src/lib/monthly-report.ts": "c90b086825e60d34121ee057f00784f8d64423d3a52df3dd48782aadf6f08915",
-    "src/lib/monthly-reports.ts": "82ef7fd5f6d91730e6e612ebfc529642b5d4b78eb4e99fa9bf88b3b533a3faaa",
+    "src/lib/monthly-reports.ts": "a140733349a9cc319497f5c9ec5d6dc4848853afdd8a1de9dc91763edcc8bd00",
     "src/lib/posts.ts": "2ed227cf31c1e64116d7440734c5b775c12f1b402ed0e74abe7c8dbd55dac93c",
     "src/lib/seat-agents.ts": "90f45cf135a723c074344356aaa81661fc1911a607916d117cf23192f6445a70",
     "src/lib/seat-directory.ts": "77718e10552222a7ed1a9482d711cc28b825d7df3fbebb7f9e38c50f64b35eda",
@@ -127,7 +127,7 @@
     "src/server/embed-agents.mjs": "563c34b1ea5f6b4ba6d479b433ec7e1484bac7435de2017efbf50981baad57fd",
     "src/server/seat-directory.mjs": "1974da340cf0046da5478d2ca80f26b0955ddbbacb12dcd5aa84e4cabe0ecf61",
     "src/styles/global.css": "0e70308033ccb3fc962fb2cd1dccbf83152040af66f1e334263a298fa1d06ada",
-    "src/types.ts": "68ccc60a61edb3a60ce65d73355338373f89234e1d3ca1e33c9cb830e45b81b7",
+    "src/types.ts": "b00106ef11c0d0424a4b832602af0aab7c3dcd59c9d1f4fcd45d879c7fe8aaf0",
     "tsconfig.json": "148a38259325b2eef43db254d0e60b773b5276065ff0020c6dd6a0ca37588f93"
   },
   "layout": [

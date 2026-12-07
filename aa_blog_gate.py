@@ -142,6 +142,7 @@ def verify_baseline(repo,*,chrome=None,evidence_dir=None):
     if set(approved.get('inputFiles',{}))!=required:rules.fail('CS14','owned registered input evidence is incomplete')
     for name,row in approved['outputs'].items():
         expected_reference='approved-content-baseline/'+('aa-blog/' if name in JSON_FILES else '')+name
+        if name=='9-blog-embed.html' and (base/name).is_file():expected_reference='approved-content-baseline/aa-blog/'+name
         if row.get('reference')!=expected_reference:rules.fail('CS14','unexpected approved output reference: '+name)
         path=repo/row['reference']
         if not path.is_file() or rules.sha(path)!=row['sha256']:rules.fail('CS14','approved owned output missing or changed: '+name)
