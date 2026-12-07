@@ -5,7 +5,9 @@ import type { MarketFile } from '../types';
 import { parseMonthlyReport, reportPost, publicUrl } from './monthly-report.ts';
 import { mapWithConcurrency } from './concurrency.ts';
 import { neighborhoodName } from '../../public/embed/neighborhoods.js';
+import { youtubeEmbedUrl } from '../../public/embed/report-kit/render.js';
 const Bucket='aa-zip-metrics-prod';
+const publishedVideoUrl=(value:unknown):string=>publicUrl(value)||(typeof value==='string'&&youtubeEmbedUrl(value)?value:'');
 /** Feed metadata preserves routes only. Article bodies exclusively use PDF narration packages. */
 export async function attachMonthlyReports(markets:MarketFile[],s3:S3Client){
   const previous=new Map(markets.map(m=>[m.zip,m.posts]));
@@ -26,9 +28,10 @@ export async function attachMonthlyReports(markets:MarketFile[],s3:S3Client){
     const report=parseMonthlyReport(raw,zip,key);if(!report){console.warn(`[monthly] Unusable narration package for ZIP ${zip}; no fallback.`);return;}
     let market=markets.find(m=>m.zip===zip);
     if(!market){market={zip,name:`ZIP ${zip}`,url:`https://agentsautomated.com/market/${zip}`,territoryCode:'',updatedAt:report.month+'-01',agent:{} as MarketFile['agent'],posts:[],legacySlugs:[]};markets.push(market);}
-    // Only reuse a published long-form video when its monthly article identifies this PDF package.
+    // Only reuse published videos when their monthly article identifies this PDF package.
     const matching=previous.get(zip)?.find(p=>p.date.startsWith(report.month)&&p.bodyHtml.includes('/reports/')&&report.sections.some(s=>s.imageUrl&&p.bodyHtml.includes(s.imageUrl)));
-    market.posts.push(reportPost(report,publicUrl(matching?.videoUrl)));
+    const shortsVideoUrl=publishedVideoUrl(matching?.shortsVideoUrl);
+    market.posts.push({...reportPost(report,publishedVideoUrl(matching?.videoUrl)),...(shortsVideoUrl?{shortsVideoUrl}:{})});
     if(report.neighborhoodNames){market.neighborhoodNames=report.neighborhoodNames;market.name=neighborhoodName(report.neighborhoodNames);}
   });
   if(process.env.MONTHLY_REVIEW_FILE){

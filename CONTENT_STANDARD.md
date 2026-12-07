@@ -333,7 +333,8 @@ Part 3 — append one space and the exact score-selected sentence:
   attribution, author/schema handling, pagination of nine when enough real
   reports exist, and unavailable states. Do not manufacture historical posts.
 - Title, H1, description, Open Graph/Twitter metadata, and image alt text carry
-  the stored geography. Long-form embeds use the long-form video, not the Short.
+  the stored geography. "Month in focus" shows the ZIP's Short; if none, its
+  long-form; otherwise the existing unpublished message.
 
 ## CS11 — YouTube titles
 

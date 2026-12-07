@@ -73,6 +73,8 @@ export interface Post {
   summary: string;
   /** Video embed URL (YouTube/Vimeo/etc.) or a direct file. May be "". */
   videoUrl: string;
+  /** Published Short for this ZIP/month. Missing or empty uses videoUrl. */
+  shortsVideoUrl?: string;
   /** Image URLs. No alt in the feed — alt is synthesized in templates. */
   slideImages: string[];
   /** Trusted, pipeline-sanitized HTML article body. */
