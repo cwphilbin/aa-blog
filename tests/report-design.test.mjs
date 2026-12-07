@@ -28,3 +28,24 @@ test('new period policy uses both names and source date; retained v3 reports kee
  p.monthlyReport.headline='Lancaster (93536) home sales fell 14.3% vs last year';assert.throws(()=>renderReport({market,post:p}),/CS08/);
  p.monthlyReport.contentStandardVersion='content-standard-2026-11-17-v3';const archived=renderReport({market,post:p});assert.ok(archived.includes('*3-month rolling average'));delete p.monthlyReport.contentStandardVersion;assert.equal(renderReport({market,post:p}),archived);
 });
+
+
+test('unowned reports show the approved ZIP claim box after all stats, inside the existing card',()=>{
+ for(const agent of [undefined,null,{name:'',brokerage:'',photoUrl:''}]){
+  const html=renderReport({market,post,agent});
+  assert.equal((html.match(/class="aa-report-section aa-agent-box"/g)||[]).length,1);
+  assert.match(html,/<a class="aa-agent-cta" href="https:\/\/agentsautomated[.]com">Claim this ZIP's market reports<\/a>/);
+  assert.ok(html.indexOf('The gap was')<html.indexOf('aa-agent-box'));
+  assert.ok(html.indexOf('aa-agent-box')<html.indexOf('aa-report-end'));
+  assert.ok(html.indexOf('aa-agent-box')<html.lastIndexOf('</main>'));
+  assert.equal((html.match(/data-content-card/g)||[]).length,1);
+  assert.doesNotMatch(html,/Claim this county|Sponsor this|Own a home, or thinking of buying or selling/);
+ }
+});
+test('owned and unavailable reports do not acquire a recruiting box',()=>{
+ const agent={name:'Saved Agent',cta_type:'Call',cta_label:'Call Saved Agent',cta_value:'9162128640'};
+ const html=renderReport({market,post,agent});
+ assert.doesNotMatch(html,/aa-agent-box|Claim this ZIP/);
+ assert.match(html,/href="tel:9162128640">Call Saved Agent/);
+ assert.doesNotMatch(renderReport({market,post:null}),/aa-agent-box|Claim this ZIP/);
+});

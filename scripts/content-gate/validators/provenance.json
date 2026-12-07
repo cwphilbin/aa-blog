@@ -78,7 +78,8 @@
         "html_sections",
         "html_body"
       ],
-      "retainedCodeChanged": false
+      "retainedCodeChanged": true,
+      "approvedChange": "Explicit ZIP-wording approval: blog CTA label is Claim this ZIP's market reports; every other validation and email CTA is unchanged."
     },
     "pdf_report.py": {
       "upstreamSha256": "14d3943604fcca40ed52f7e83543033224936f65d5348609c17ef32dae4787a9",

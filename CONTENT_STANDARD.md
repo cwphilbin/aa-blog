@@ -304,6 +304,10 @@ Part 3 — append one space and the exact score-selected sentence:
   button in blogs, subdomains, embeds, or emails. Reject either the block or
   its `Get this report every month` / `Get next month’s report` button.
 - Preserve separate agent contact and county recruiting CTAs.
+  Unowned report pages show a bottom `For real estate agents` section inside
+  the existing content card, using the page's heading/button styles. Its button
+  is exactly `Claim this ZIP's market reports`, linking to the existing homepage
+  `https://agentsautomated.com`. Reports with an agent keep their existing contact CTA.
   Shorts use the single narration/end-card CTA in CS05; other channels keep
   their existing contact and county recruiting CTAs.
   Agent contact uses the actual current seat, saved contact method, name,

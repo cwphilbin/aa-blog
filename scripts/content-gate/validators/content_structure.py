@@ -139,7 +139,7 @@ def html_body(html, report, kind):
     allowed_headings = set(HEADINGS.values()) | {'For real estate agents'} | ({agent['name']} if agent else set())
     if any(h.text() not in allowed_headings for h in scope.nodes('h2')):
         raise ValueError('CS07: unapproved report section')
-    expected_label = 'Talk to '+agent['name'] if agent else 'Claim this county’s market reports'
+    expected_label = 'Talk to '+agent['name'] if agent else ("Claim this ZIP's market reports" if kind=='blog' else 'Claim this county’s market reports')
     expected_href = 'mailto:'+agent['email'] if agent else 'https://agentsautomated.com'
     # Identity/contact, navigation, news-source and unsubscribe links remain as
     # approved. Report-body action buttons must be the saved contact/recruit CTA.

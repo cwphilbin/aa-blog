@@ -9,7 +9,7 @@
   "approval": {
     "explicitUserApproval": true,
     "auditFile": "approval.json",
-    "auditSha256": "9cadfa366b31d875349d5fcdfe8800156986469ebb883cc36299b669ce78f40e"
+    "auditSha256": "880aea68c8b16ab27ef275f5a8c1b199876fe791e6e40e9e288637a878e8c56a"
   },
   "outputs": {
     "5-blog-agent.html": {
@@ -18,11 +18,11 @@
     },
     "6-blog-no-agent.html": {
       "reference": "approved-content-baseline/6-blog-no-agent.html",
-      "sha256": "34215959c52cffb2a92773813feb97cf98321fdac4bde0e10dc38562ca031aff"
+      "sha256": "d6654bbb5694dfb4e9c4758cb327fca2897170fcb525a3d3ffd807c8cd4ff57d"
     },
     "9-blog-embed.html": {
       "reference": "approved-content-baseline/aa-blog/9-blog-embed.html",
-      "sha256": "a945ff031c57b92f208e487f58ccc7ebdcce8056bf68b02c76c26b3cce6c6ee1"
+      "sha256": "19dc8a24b11b3292f46026e3dfb5087e839c70aba3875090d96efa722017affb"
     },
     "10-subdomain.html": {
       "reference": "approved-content-baseline/10-subdomain.html",
@@ -34,18 +34,18 @@
     },
     "report-adapter.json": {
       "reference": "approved-content-baseline/aa-blog/report-adapter.json",
-      "sha256": "83d16279fd9038b322ffafa6f0c0d005afcca8ddf4fe21651ac3db54dd2d56b0"
+      "sha256": "4e39520e5767cd6136aadeb58fca8e1c79d13a67cfc06f57d30ac44ba1c76bf8"
     },
     "functions.json": {
       "reference": "approved-content-baseline/aa-blog/functions.json",
       "sha256": "44269011794d48036a96749a65901479f79e06037bba8e8b33885ee70b363354"
     }
   },
-  "normalizedEmbedSha256": "ae24d42000f6f937d9a3b26e77451301462a8d32c233466dcb3182631df82a0b",
+  "normalizedEmbedSha256": "ea16a4f292ca4d30e38d556cab21ddc4353efb93eee72c7a2339c18e2746781b",
   "inputFiles": {
     "approved-content-baseline/10-subdomain.html": "94c7425c60fc572b87e1ee806bdb3d0625fb541e020a5ee6805fdd9d2da7d69b",
     "approved-content-baseline/5-blog-agent.html": "c841910d92b4578c451948e6596ec70f5ab79b1ca2ed06c31e5a6412f32bb37f",
-    "approved-content-baseline/6-blog-no-agent.html": "34215959c52cffb2a92773813feb97cf98321fdac4bde0e10dc38562ca031aff",
+    "approved-content-baseline/6-blog-no-agent.html": "d6654bbb5694dfb4e9c4758cb327fca2897170fcb525a3d3ffd807c8cd4ff57d",
     "approved-content-baseline/9-blog-embed.html": "ee8444c5bfed4be0cf3790eeb8bd6cbf7fedb1e929fe0776fa7f57bce9f37e93",
     "approved-content-baseline/aa-blog/provider-chrome.json": "1e05308a15c63791995fbab995c6ed9c24160cb2531021c4746b5d6e78146863",
     "approved-content-baseline/render-inputs/90004-report.json": "11e6d7d75ac574ce01846ccd0b04367f3db67ba7dbacb8f12d51d09d65a83dd1",
@@ -54,7 +54,7 @@
     "approved-content-baseline/render-inputs/html-media.json": "cf259c9259fc8e43ab2431373a1bc7236a5ed0f5f839ca8fee3fd3359c7ebd34"
   },
   "sourceFingerprints": {
-    "CONTENT_STANDARD.md": "6c8518aacbfe5eb0c559fff7e836678774dae2c494a7cfa5d9699aa3c3aed126",
+    "CONTENT_STANDARD.md": "23ca07b08bed3a46b5487ea63e75e4d33ce70a2a0a8839a286d5c3e68cb392d9",
     "aa_blog_gate.py": "a4ecf4e8581910bd4149c7690d120876b9dd724c0039644510266e02ad854f62",
     "astro.config.mjs": "dd5375fd47485469ff2e22253b52b824a901a4345857ea482cf6798954d02761",
     "content_gate.py": "22819c2bfd3214006d647a812ba18c98cc799fbadf1acbce5c343780e58603b5",
@@ -75,7 +75,7 @@
     "public/embed/report-kit/controller.js": "d54fb92dcf1c59987ba20225ce699478a625a190ce5479b9fbdfba842266abaa",
     "public/embed/report-kit/design.css": "8fa7965a022b5403422c0ceaf60cadedfd70a602d8e844018e924e701bfe65a0",
     "public/embed/report-kit/offline-entry.js": "1b618e72cfc008a1a9214d1278f57873e7b77acf0122ac29407fac7bd2244f04",
-    "public/embed/report-kit/render.js": "317c14d896006b76d50481627e33a893c151e0520b19b14056aacd6068a0bee4",
+    "public/embed/report-kit/render.js": "68d759fe4f6c413edaca42e9a3f678db9cca5e95de554763ba16b826c185a41e",
     "public/embed/report-kit/report-image.js": "9bddc7adb09f8bb68716cf721b8507f6799700464f88e89e5096fab83e1a264d",
     "public/embed/report-kit/site-header.js": "cfbd800ee0766661a2a6baf71ac6b031a2174f74dc3108cebdd4115afd85cfcb",
     "public/embed/style.css": "647f6f68c1f9f9fcdaefeaa154d8b4a464fb7bec5ca3836c5ac82cbf1089dbd5",
@@ -88,13 +88,13 @@
     "scripts/content-gate/package.json": "46531f1c0fdcb07b2cb1fd0248e1e8f51adca9b0deef46db597a0a587a66e575",
     "scripts/content-gate/render.mjs": "ad5bbcba1981dad61699f668e25dec44bab852817f2acc3c899021f465cfeaaf",
     "scripts/content-gate/snapshots.mjs": "0d9f17ec488b69001ec487758c24e3b6cfab0a6ce0eaf3a12cac84d2ccba519c",
-    "scripts/content-gate/validators/content_structure.py": "a27fcb291e799cfa266a0a66fe41e846b1bd18d748fdeee34956d55fac220d82",
+    "scripts/content-gate/validators/content_structure.py": "690ef1b60c12c40337a4afc5237ae4e511ad8d187607429237f83fd5252a005b",
     "scripts/content-gate/validators/market_context.py": "598ae0b236c8e232fae564876527c8a356306b3290b8317fc376c0b9a3e9d1a7",
     "scripts/content-gate/validators/natural_narration.py": "4c62000fbbcf9ce68dd6c37f55baab23f7c76ac7c8d41826a6a883c3d54ac1e9",
     "scripts/content-gate/validators/neighborhood_names.py": "ca83f6cc28b9e7414b770d0637bd9f3dd051b0574739b0f6cb3709282534fc29",
     "scripts/content-gate/validators/pdf_report.py": "4226e632c336dff1386a6db4f828fbad083165b8c572d93bbda3aab4822d6d46",
     "scripts/content-gate/validators/phone_display.py": "25af0bd32e408f1daaff0e95d6ffa5d0d7cb1b25c76ede1a2c0ad7d02b4a08ca",
-    "scripts/content-gate/validators/provenance.json": "b380bf9ec620cd0497e42442a38bc200f15e94eac71cb685d8f63b3a34e3c07f",
+    "scripts/content-gate/validators/provenance.json": "9b2fc6ac376532731db998e893fb0e4f90eff7dd4a5513c4e660a05b7d8827fc",
     "scripts/content-gate/validators/redfin_facts.py": "2c487651702d06173a002ddf350de367143b8448372cacfe7154d6760d4b6feb",
     "src/components/AgentBlock.astro": "906abcc2508def740a76544fe5ece7f11d2cf8b45c88f7309df1fb41cd4b9c2e",
     "src/components/Metrics.astro": "37ed68ffaef9778bc717885d044d495db34307f15368f5d97551102ff6624604",
@@ -169,7 +169,7 @@
       "viewport": 1440,
       "title": "Hancock Park & Larchmont (90004) home sales fell 26.5% vs last year",
       "heading": "Hancock Park & Larchmont (90004) home sales fell 26.5% vs last year",
-      "customerText": "Agents Automated\nFor Home Buyers & Sellers\nFor Agents\nAgent Login\nJoin 11,000+ who get your free local monthly market report\nHome prices, sales and trends for your zip code, every month. Free, no spam.\nEmail address\nZIP codes\nSubscribe\n\nI agree to monthly emails from Agents Automated and the local report agent. Unsubscribe anytime.\n\nWebsite\nHancock Park & Larchmont (90004) home sales fell 26.5% vs last year\n\nHancock Park & Larchmont (90004) \u00b7 October 2026\n\nIn Hancock Park and Larchmont, 90004, homes sold are down 26.5% from last year, so buyers should compare budgets carefully with recent completed sale prices.\n\nMedian sale prices\n\nMedian sale prices are now $1.28M, down 26.3% from a year ago and down 10% from five years ago. Buyers comparing budgets should use the latest completed sales as their reference point.\n\nPrice per square foot\n\nPrice per square foot is $759, down 7.3% from a year ago. Buyers comparing homes of similar size and condition should look closely at what those homes actually sold for.\n\nAvailable homes\n\nThere are 165 homes available, up 1.9% from a year ago and up 12.2% from five years ago. Buyers have a slightly wider selection to choose from.\n\nMedian days on market\n\nThe median days on market is 60, down 11.8% from a year ago. Sellers can plan a marketing timeline around that figure, though it is not a promised sale date.\n\nHomes sold\n\nHomes sold total 36 in the 3 months ending October, down 26.5% from a year ago. Sellers should weigh these completed transactions when reviewing their asking price.\n\nSales above, at and below asking\n\nMost homes sold below asking, more common than last year.\n\nLocal happenings\nCharles White Park Reimagined in Altadena\n\nLos Angeles County broke ground October 3 on a reimagined Charles White Park in Altadena. Plans bring together an inclusive playground designed by Disney Imagineers, a splash pad, lighted pickleball courts, and a new recreation center. Native shade trees, accessible walkways, a demonstration garden, and public art will give visitors more ways to play, gather, and explore the five-acre park. If you live in 90004, this gives you a future county outing to look forward to, with play areas, gardens, and recreation in Altadena.\n\nSale-to-list percentage\n\nHomes are selling for about 3% under their final asking price. Sellers can review completed comparable sales before choosing an asking price.\n\nFor real estate agents\n\nAre you a real estate agent in Los Angeles County? Claim this county's market reports at agentsautomated.com.\n\nClaim this county\u2019s market reports\n\n*3 months ending October 2026\n\nAgents Automated\nHancock Park & Larchmont (90004) home sales fell 26.5% vs last year\nIn Hancock Park and Larchmont, 90004, homes sold are down 26.5% from last year, so buyers should compare budgets carefully with recent completed sale prices.\n Primary\n Monthly market emails\n Offered ZIP codes\nMedian sale prices \nPrice per square foot \nAvailable homes \nMedian days on market \nHomes sold \nSales above, at and below asking \nSale-to-list percentage ",
+      "customerText": "Agents Automated\nFor Home Buyers & Sellers\nFor Agents\nAgent Login\nJoin 11,000+ who get your free local monthly market report\nHome prices, sales and trends for your zip code, every month. Free, no spam.\nEmail address\nZIP codes\nSubscribe\n\nI agree to monthly emails from Agents Automated and the local report agent. Unsubscribe anytime.\n\nWebsite\nHancock Park & Larchmont (90004) home sales fell 26.5% vs last year\n\nHancock Park & Larchmont (90004) \u00b7 October 2026\n\nIn Hancock Park and Larchmont, 90004, homes sold are down 26.5% from last year, so buyers should compare budgets carefully with recent completed sale prices.\n\nMedian sale prices\n\nMedian sale prices are now $1.28M, down 26.3% from a year ago and down 10% from five years ago. Buyers comparing budgets should use the latest completed sales as their reference point.\n\nPrice per square foot\n\nPrice per square foot is $759, down 7.3% from a year ago. Buyers comparing homes of similar size and condition should look closely at what those homes actually sold for.\n\nAvailable homes\n\nThere are 165 homes available, up 1.9% from a year ago and up 12.2% from five years ago. Buyers have a slightly wider selection to choose from.\n\nMedian days on market\n\nThe median days on market is 60, down 11.8% from a year ago. Sellers can plan a marketing timeline around that figure, though it is not a promised sale date.\n\nHomes sold\n\nHomes sold total 36 in the 3 months ending October, down 26.5% from a year ago. Sellers should weigh these completed transactions when reviewing their asking price.\n\nSales above, at and below asking\n\nMost homes sold below asking, more common than last year.\n\nLocal happenings\nCharles White Park Reimagined in Altadena\n\nLos Angeles County broke ground October 3 on a reimagined Charles White Park in Altadena. Plans bring together an inclusive playground designed by Disney Imagineers, a splash pad, lighted pickleball courts, and a new recreation center. Native shade trees, accessible walkways, a demonstration garden, and public art will give visitors more ways to play, gather, and explore the five-acre park. If you live in 90004, this gives you a future county outing to look forward to, with play areas, gardens, and recreation in Altadena.\n\nSale-to-list percentage\n\nHomes are selling for about 3% under their final asking price. Sellers can review completed comparable sales before choosing an asking price.\n\nFor real estate agents\n\nAre you a real estate agent in Los Angeles County? Claim this county's market reports at agentsautomated.com.\n\nClaim this ZIP's market reports\n\n*3 months ending October 2026\n\nAgents Automated\nHancock Park & Larchmont (90004) home sales fell 26.5% vs last year\nIn Hancock Park and Larchmont, 90004, homes sold are down 26.5% from last year, so buyers should compare budgets carefully with recent completed sale prices.\n Primary\n Monthly market emails\n Offered ZIP codes\nMedian sale prices \nPrice per square foot \nAvailable homes \nMedian days on market \nHomes sold \nSales above, at and below asking \nSale-to-list percentage ",
       "headlines": [
         "Hancock Park & Larchmont (90004) home sales fell 26.5% vs last year",
         "Hancock Park & Larchmont (90004) home sales fell 26.5% vs last year"
@@ -312,7 +312,7 @@
       "viewport": 390,
       "title": "Hancock Park & Larchmont (90004) home sales fell 26.5% vs last year",
       "heading": "Hancock Park & Larchmont (90004) home sales fell 26.5% vs last year",
-      "customerText": "Agents Automated\nFor Home Buyers & Sellers\nFor Agents\nAgent Login\nJoin 11,000+ who get your free local monthly market report\nHome prices, sales and trends for your zip code, every month. Free, no spam.\nEmail address\nZIP codes\nSubscribe\n\nI agree to monthly emails from Agents Automated and the local report agent. Unsubscribe anytime.\n\nWebsite\nHancock Park & Larchmont (90004) home sales fell 26.5% vs last year\n\nHancock Park & Larchmont (90004) \u00b7 October 2026\n\nIn Hancock Park and Larchmont, 90004, homes sold are down 26.5% from last year, so buyers should compare budgets carefully with recent completed sale prices.\n\nMedian sale prices\n\nMedian sale prices are now $1.28M, down 26.3% from a year ago and down 10% from five years ago. Buyers comparing budgets should use the latest completed sales as their reference point.\n\nPrice per square foot\n\nPrice per square foot is $759, down 7.3% from a year ago. Buyers comparing homes of similar size and condition should look closely at what those homes actually sold for.\n\nAvailable homes\n\nThere are 165 homes available, up 1.9% from a year ago and up 12.2% from five years ago. Buyers have a slightly wider selection to choose from.\n\nMedian days on market\n\nThe median days on market is 60, down 11.8% from a year ago. Sellers can plan a marketing timeline around that figure, though it is not a promised sale date.\n\nHomes sold\n\nHomes sold total 36 in the 3 months ending October, down 26.5% from a year ago. Sellers should weigh these completed transactions when reviewing their asking price.\n\nSales above, at and below asking\n\nMost homes sold below asking, more common than last year.\n\nLocal happenings\nCharles White Park Reimagined in Altadena\n\nLos Angeles County broke ground October 3 on a reimagined Charles White Park in Altadena. Plans bring together an inclusive playground designed by Disney Imagineers, a splash pad, lighted pickleball courts, and a new recreation center. Native shade trees, accessible walkways, a demonstration garden, and public art will give visitors more ways to play, gather, and explore the five-acre park. If you live in 90004, this gives you a future county outing to look forward to, with play areas, gardens, and recreation in Altadena.\n\nSale-to-list percentage\n\nHomes are selling for about 3% under their final asking price. Sellers can review completed comparable sales before choosing an asking price.\n\nFor real estate agents\n\nAre you a real estate agent in Los Angeles County? Claim this county's market reports at agentsautomated.com.\n\nClaim this county\u2019s market reports\n\n*3 months ending October 2026\n\nAgents Automated\nHancock Park & Larchmont (90004) home sales fell 26.5% vs last year\nIn Hancock Park and Larchmont, 90004, homes sold are down 26.5% from last year, so buyers should compare budgets carefully with recent completed sale prices.\n Primary\n Monthly market emails\n Offered ZIP codes\nMedian sale prices \nPrice per square foot \nAvailable homes \nMedian days on market \nHomes sold \nSales above, at and below asking \nSale-to-list percentage ",
+      "customerText": "Agents Automated\nFor Home Buyers & Sellers\nFor Agents\nAgent Login\nJoin 11,000+ who get your free local monthly market report\nHome prices, sales and trends for your zip code, every month. Free, no spam.\nEmail address\nZIP codes\nSubscribe\n\nI agree to monthly emails from Agents Automated and the local report agent. Unsubscribe anytime.\n\nWebsite\nHancock Park & Larchmont (90004) home sales fell 26.5% vs last year\n\nHancock Park & Larchmont (90004) \u00b7 October 2026\n\nIn Hancock Park and Larchmont, 90004, homes sold are down 26.5% from last year, so buyers should compare budgets carefully with recent completed sale prices.\n\nMedian sale prices\n\nMedian sale prices are now $1.28M, down 26.3% from a year ago and down 10% from five years ago. Buyers comparing budgets should use the latest completed sales as their reference point.\n\nPrice per square foot\n\nPrice per square foot is $759, down 7.3% from a year ago. Buyers comparing homes of similar size and condition should look closely at what those homes actually sold for.\n\nAvailable homes\n\nThere are 165 homes available, up 1.9% from a year ago and up 12.2% from five years ago. Buyers have a slightly wider selection to choose from.\n\nMedian days on market\n\nThe median days on market is 60, down 11.8% from a year ago. Sellers can plan a marketing timeline around that figure, though it is not a promised sale date.\n\nHomes sold\n\nHomes sold total 36 in the 3 months ending October, down 26.5% from a year ago. Sellers should weigh these completed transactions when reviewing their asking price.\n\nSales above, at and below asking\n\nMost homes sold below asking, more common than last year.\n\nLocal happenings\nCharles White Park Reimagined in Altadena\n\nLos Angeles County broke ground October 3 on a reimagined Charles White Park in Altadena. Plans bring together an inclusive playground designed by Disney Imagineers, a splash pad, lighted pickleball courts, and a new recreation center. Native shade trees, accessible walkways, a demonstration garden, and public art will give visitors more ways to play, gather, and explore the five-acre park. If you live in 90004, this gives you a future county outing to look forward to, with play areas, gardens, and recreation in Altadena.\n\nSale-to-list percentage\n\nHomes are selling for about 3% under their final asking price. Sellers can review completed comparable sales before choosing an asking price.\n\nFor real estate agents\n\nAre you a real estate agent in Los Angeles County? Claim this county's market reports at agentsautomated.com.\n\nClaim this ZIP's market reports\n\n*3 months ending October 2026\n\nAgents Automated\nHancock Park & Larchmont (90004) home sales fell 26.5% vs last year\nIn Hancock Park and Larchmont, 90004, homes sold are down 26.5% from last year, so buyers should compare budgets carefully with recent completed sale prices.\n Primary\n Monthly market emails\n Offered ZIP codes\nMedian sale prices \nPrice per square foot \nAvailable homes \nMedian days on market \nHomes sold \nSales above, at and below asking \nSale-to-list percentage ",
       "headlines": [
         "Hancock Park & Larchmont (90004) home sales fell 26.5% vs last year",
         "Hancock Park & Larchmont (90004) home sales fell 26.5% vs last year"
