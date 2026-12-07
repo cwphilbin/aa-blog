@@ -1,0 +1,91 @@
+{
+  "scope": "Only pure registered-fact, geography, phone and HTML validators; no rendering or writer functions",
+  "files": {
+    "natural_narration.py": {
+      "upstreamSha256": "b43edcc8a9f12863181a3f39138684dbd8c7b95e09bde4b4378822cd02473fa5",
+      "retainedFunctions": [
+        "headline_limit",
+        "safety",
+        "figures",
+        "facts",
+        "selected",
+        "magnitude",
+        "spoken_direction",
+        "change",
+        "headline_for_fact",
+        "title",
+        "geography",
+        "five_year",
+        "constraints",
+        "validate_chart",
+        "opening_repair_details",
+        "validate_opening",
+        "assert_report"
+      ],
+      "retainedCodeChanged": false
+    },
+    "market_context.py": {
+      "upstreamSha256": "a6092ed422910826f005d326ce2f4bcd9e0d04be3a99b51a9015b8858791e388",
+      "retainedFunctions": [
+        "period_month",
+        "period_footnote",
+        "period_phrase",
+        "period_pattern",
+        "without_period",
+        "validate_period_text",
+        "active",
+        "decimal",
+        "number",
+        "display",
+        "fact",
+        "clause",
+        "sentence",
+        "headline",
+        "exempt",
+        "issues",
+        "context"
+      ],
+      "retainedCodeChanged": false
+    },
+    "neighborhood_names.py": {
+      "upstreamSha256": "1291775bc8348925fc90a0aabb22586b7624066e77970a2eb032f8dcc1c37d26",
+      "retainedFunctions": [
+        "names",
+        "label",
+        "spoken"
+      ],
+      "retainedCodeChanged": false
+    },
+    "redfin_facts.py": {
+      "upstreamSha256": "b686782e8064df3c21345d1c25a4658c437e2cb929fc6d67be55727fde52f963",
+      "retainedFunctions": [],
+      "retainedCodeChanged": false
+    },
+    "phone_display.py": {
+      "upstreamSha256": "aba0212934fbc93cb19e010266db2f9a71ef7165603fb5f3dbe0629ec392f99f",
+      "retainedFunctions": [
+        "format_phone"
+      ],
+      "retainedCodeChanged": false
+    },
+    "content_structure.py": {
+      "upstreamSha256": "db172dec7b7830158cc1a3571b9eaf9065161126988afc2e1c67b881d00c6d19",
+      "retainedFunctions": [
+        "no_greeting",
+        "takeaway",
+        "stat",
+        "content_scope",
+        "html_sections",
+        "html_body"
+      ],
+      "retainedCodeChanged": false
+    },
+    "pdf_report.py": {
+      "upstreamSha256": "14d3943604fcca40ed52f7e83543033224936f65d5348609c17ef32dae4787a9",
+      "retainedFunctions": [
+        "money_figures"
+      ],
+      "retainedCodeChanged": false
+    }
+  }
+}

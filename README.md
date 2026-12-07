@@ -204,14 +204,19 @@ the coming-soon state. `embed-test.html` is a dev-only harness and is
 
 ## Deployment (path-based on the apex)
 
-Production releases use the **local gate and manual publish** path. Netlify Git
-builds are disabled because its isolated checkout cannot see the four sibling
-repositories required by CS13. Pushing `main` saves source; it does not publish.
+Production releases use the **local aa-blog gate and manual publish** path.
+Netlify Git builds remain disabled. Pushing `main` saves source; it does not publish.
 
-1. Start with all four sibling repositories present, clean and pushed. Run
-   `npm run build` locally. Its existing `prebuild` runs the unchanged full
-   `content_gate.py`; any failure blocks publication. Do not skip the gate or
-   change the approved baseline to make it pass.
+1. Install the pinned gate tools with
+   `npm ci --prefix scripts/content-gate --ignore-scripts`. Chrome must be
+   installed; set `CHROME_PATH` when it is not at the usual macOS location.
+   Start with aa-blog clean and pushed, then run `npm run build` locally. Its
+   existing `prebuild` runs `content_gate.py`: registered facts, exact approved
+   page/embed/feed/function output, identity/privacy, images/links and actual
+   desktop/mobile scrolling/layout checks. No sibling checkout, video render,
+   video decode, or video-frame/audio comparison is involved. Those belong to
+   aa-video-pipeline's gate. Any own-output failure still blocks publication;
+   never skip a check or auto-update the approved baseline to make it pass.
 2. Publish only that verified build using the approved Nov 25 Netlify release
    method. Preserve cached function digests, function metadata (including
    `build_data` and `priority`), edge-function bundles, and existing configuration.
@@ -222,6 +227,13 @@ repositories required by CS13. Pushing `main` saves source; it does not publish.
    change at `https://reports.agentsautomated.com`. A ready draft or an old locked
    deploy is not a completed release. Report FAIL if either hosting status or the
    live change does not match the verified build.
+
+For local review while working, run
+`python3 content_gate.py --verify --evidence-dir /tmp/aa-blog-gate-review`.
+This runs the same owned-output checks without the clean/pushed release guard
+and cannot approve or update a baseline. The aa-blog-only approval and source
+bindings are in `approved-content-baseline/aa-blog/`; the prior multi-channel
+baseline remains intact for the producing repositories.
 
 `agentsautomated.com` already serves the main app, so this static site is
 published separately and mounted at `/market/*` by the apex's edge. Options,

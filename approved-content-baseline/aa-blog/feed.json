@@ -1,0 +1,264 @@
+{
+  "catalog": {
+    "status": 200,
+    "headers": {
+      "access-control-allow-origin": "*",
+      "content-type": "application/json"
+    },
+    "body": {
+      "reportingMonth": "2026-10",
+      "markets": [
+        {
+          "zip": "93536",
+          "name": "Lancaster & Quartz Hill",
+          "url": "https://agentsautomated.com/market/93536",
+          "posts": [
+            {
+              "slug": "october-2026-market-update",
+              "id": "2026-10-market-update",
+              "title": "Lancaster & Quartz Hill (93536) home sales fell 14.3% vs last year",
+              "date": "2026-10-01",
+              "month": "2026-10",
+              "summary": "In Lancaster and Quartz Hill, 93536, home sales fell 14.3% from a year ago, so buyers may find room to negotiate.",
+              "label": "October 2026",
+              "preview": true,
+              "source": "GenerateZipScript",
+              "videoUrl": "https://example.invalid/long-form/93536.mp4",
+              "slideImages": [
+                "https://review.invalid/media/93536-page-07-chart.png"
+              ]
+            }
+          ]
+        },
+        {
+          "zip": "90004",
+          "name": "Hancock Park & Larchmont",
+          "url": "https://agentsautomated.com/market/90004",
+          "posts": [
+            {
+              "slug": "october-2026-market-update",
+              "id": "2026-10-market-update",
+              "title": "Hancock Park & Larchmont (90004) home sales fell 26.5% vs last year",
+              "date": "2026-10-01",
+              "month": "2026-10",
+              "summary": "In Hancock Park and Larchmont, 90004, homes sold are down 26.5% from last year, so buyers should compare budgets carefully with recent completed sale prices.",
+              "label": "October 2026",
+              "preview": true,
+              "source": "GenerateZipScript",
+              "videoUrl": "https://example.invalid/long-form/90004.mp4",
+              "slideImages": [
+                "https://review.invalid/media/90004-page-07-chart.png"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "report": [
+    {
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "content-type": "application/json"
+      },
+      "body": {
+        "zip": "93536",
+        "name": "Lancaster & Quartz Hill",
+        "url": "https://agentsautomated.com/market/93536",
+        "posts": [
+          {
+            "id": "2026-10-market-update",
+            "slug": "october-2026-market-update",
+            "title": "Lancaster & Quartz Hill (93536) home sales fell 14.3% vs last year",
+            "date": "2026-10-01",
+            "month": "2026-10",
+            "summary": "In Lancaster and Quartz Hill, 93536, home sales fell 14.3% from a year ago, so buyers may find room to negotiate.",
+            "videoUrl": "https://example.invalid/long-form/93536.mp4",
+            "slideImages": [
+              "https://review.invalid/media/93536-page-07-chart.png"
+            ],
+            "bodyHtml": "",
+            "metrics": {
+              "medianPrice": null,
+              "yoyChange": null,
+              "inventory": null,
+              "daysOnMarket": null,
+              "newListings": null,
+              "pricePerSqft": null
+            },
+            "monthlyReport": {
+              "contentStandardVersion": "content-standard-2026-11-24-periods-v4",
+              "source": "GenerateZipScript",
+              "sourceKey": "private/reviews/content-standard/93536/narration.json",
+              "packageVersion": "f567fd0c055542cced7eefcfff3f24aca28993c263ef671a31d406bb2838122d",
+              "month": "2026-10",
+              "label": "October 2026",
+              "headline": "Lancaster & Quartz Hill (93536) home sales fell 14.3% vs last year",
+              "tldr": "In Lancaster and Quartz Hill, 93536, home sales fell 14.3% from a year ago, so buyers may find room to negotiate.",
+              "neighborhoodNames": {
+                "name_1": "Lancaster",
+                "name_2": "Quartz Hill",
+                "full": "Lancaster, Quartz Hill, West Lancaster"
+              },
+              "so_what": "Buyers and sellers in Lancaster and Quartz Hill can use recent completed sales to set realistic budgets, offers, and listing prices.",
+              "sections": [
+                {
+                  "title": "Sales above, at and below asking",
+                  "imageUrl": "https://review.invalid/media/93536-page-08-chart.png",
+                  "alt": "Sales above, at and below asking",
+                  "text": "Above asking was the largest sales group, more common than last year."
+                },
+                {
+                  "title": "Sale-to-list percentage",
+                  "imageUrl": "https://review.invalid/media/93536-page-10-chart.png",
+                  "alt": "Sale-to-list percentage",
+                  "text": "Homes are selling for about 0.8% under their final asking price. Sellers should expect some room for negotiation, and buyers may find an opening to offer slightly below asking."
+                },
+                {
+                  "title": "Median sale prices",
+                  "imageUrl": "https://review.invalid/media/93536-page-03-chart.png",
+                  "alt": "Median sale prices",
+                  "text": "The median sale price is now $520K, down 6% from a year ago and up 3.9% from five years ago. For buyers, that makes budgets easier to test against recently completed sales."
+                },
+                {
+                  "title": "Price per square foot",
+                  "imageUrl": "https://review.invalid/media/93536-page-04-chart.png",
+                  "alt": "Price per square foot",
+                  "text": "Price per square foot is now $257, down 2.1% from a year ago. Buyers comparing homes of similar size and condition can use this to judge whether a price is reasonable."
+                },
+                {
+                  "title": "Available homes",
+                  "imageUrl": "https://review.invalid/media/93536-page-05-chart.png",
+                  "alt": "Available homes",
+                  "text": "There are 492 homes available now, down 9.9% from a year ago and down 25.1% from five years ago. Buyers have a smaller selection to choose from, so comparing options quickly matters."
+                },
+                {
+                  "title": "Median days on market",
+                  "imageUrl": "https://review.invalid/media/93536-page-06-chart.png",
+                  "alt": "Median days on market",
+                  "text": "The median days on market is 54, down 5.3% from a year ago. Sellers can use that figure to plan a marketing timeline, though it is not a promised sale date."
+                },
+                {
+                  "title": "Homes sold",
+                  "imageUrl": "https://review.invalid/media/93536-page-07-chart.png",
+                  "alt": "Homes sold",
+                  "text": "A total of 186 homes sold in the 3 months ending October, down 14.3% from a year ago. Sellers can use these completed sales as evidence when reviewing their asking price."
+                },
+                {
+                  "title": "Local happenings",
+                  "headline": "Charles White Park Reimagined in Altadena",
+                  "text": "Los Angeles County broke ground October 3 on a reimagined Charles White Park in Altadena. Plans bring together an inclusive playground designed by Disney Imagineers, a splash pad, lighted pickleball courts, and a new recreation center. Native shade trees, accessible walkways, a demonstration garden, and public art will give visitors more ways to play, gather, and explore the five-acre park. If you live in 93536, this gives you a future county outing to look forward to, with play areas, gardens, and recreation in Altadena.",
+                  "sourceUrl": ""
+                }
+              ],
+              "preview": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "content-type": "application/json"
+      },
+      "body": {
+        "zip": "90004",
+        "name": "Hancock Park & Larchmont",
+        "url": "https://agentsautomated.com/market/90004",
+        "posts": [
+          {
+            "id": "2026-10-market-update",
+            "slug": "october-2026-market-update",
+            "title": "Hancock Park & Larchmont (90004) home sales fell 26.5% vs last year",
+            "date": "2026-10-01",
+            "month": "2026-10",
+            "summary": "In Hancock Park and Larchmont, 90004, homes sold are down 26.5% from last year, so buyers should compare budgets carefully with recent completed sale prices.",
+            "videoUrl": "https://example.invalid/long-form/90004.mp4",
+            "slideImages": [
+              "https://review.invalid/media/90004-page-07-chart.png"
+            ],
+            "bodyHtml": "",
+            "metrics": {
+              "medianPrice": null,
+              "yoyChange": null,
+              "inventory": null,
+              "daysOnMarket": null,
+              "newListings": null,
+              "pricePerSqft": null
+            },
+            "monthlyReport": {
+              "contentStandardVersion": "content-standard-2026-11-24-periods-v4",
+              "source": "GenerateZipScript",
+              "sourceKey": "private/reviews/content-standard/90004/narration.json",
+              "packageVersion": "1ce26c08d414472c02bb251dd1bf5b4c8fa232be1da522f591f75c4688ae94fe",
+              "month": "2026-10",
+              "label": "October 2026",
+              "headline": "Hancock Park & Larchmont (90004) home sales fell 26.5% vs last year",
+              "tldr": "In Hancock Park and Larchmont, 90004, homes sold are down 26.5% from last year, so buyers should compare budgets carefully with recent completed sale prices.",
+              "neighborhoodNames": {
+                "name_1": "Hancock Park",
+                "name_2": "Larchmont",
+                "full": "Hancock Park, Larchmont, Windsor Square"
+              },
+              "so_what": "Buyers can use recent completed sales to set realistic budgets, while sellers should price against final sale evidence rather than optimistic asking prices.",
+              "sections": [
+                {
+                  "title": "Sales above, at and below asking",
+                  "imageUrl": "https://review.invalid/media/90004-page-08-chart.png",
+                  "alt": "Sales above, at and below asking",
+                  "text": "Most homes sold below asking, more common than last year."
+                },
+                {
+                  "title": "Sale-to-list percentage",
+                  "imageUrl": "https://review.invalid/media/90004-page-10-chart.png",
+                  "alt": "Sale-to-list percentage",
+                  "text": "Homes are selling for about 3% under their final asking price. Sellers can review completed comparable sales before choosing an asking price."
+                },
+                {
+                  "title": "Median sale prices",
+                  "imageUrl": "https://review.invalid/media/90004-page-03-chart.png",
+                  "alt": "Median sale prices",
+                  "text": "Median sale prices are now $1.28M, down 26.3% from a year ago and down 10% from five years ago. Buyers comparing budgets should use the latest completed sales as their reference point."
+                },
+                {
+                  "title": "Price per square foot",
+                  "imageUrl": "https://review.invalid/media/90004-page-04-chart.png",
+                  "alt": "Price per square foot",
+                  "text": "Price per square foot is $759, down 7.3% from a year ago. Buyers comparing homes of similar size and condition should look closely at what those homes actually sold for."
+                },
+                {
+                  "title": "Available homes",
+                  "imageUrl": "https://review.invalid/media/90004-page-05-chart.png",
+                  "alt": "Available homes",
+                  "text": "There are 165 homes available, up 1.9% from a year ago and up 12.2% from five years ago. Buyers have a slightly wider selection to choose from."
+                },
+                {
+                  "title": "Median days on market",
+                  "imageUrl": "https://review.invalid/media/90004-page-06-chart.png",
+                  "alt": "Median days on market",
+                  "text": "The median days on market is 60, down 11.8% from a year ago. Sellers can plan a marketing timeline around that figure, though it is not a promised sale date."
+                },
+                {
+                  "title": "Homes sold",
+                  "imageUrl": "https://review.invalid/media/90004-page-07-chart.png",
+                  "alt": "Homes sold",
+                  "text": "Homes sold total 36 in the 3 months ending October, down 26.5% from a year ago. Sellers should weigh these completed transactions when reviewing their asking price."
+                },
+                {
+                  "title": "Local happenings",
+                  "headline": "Charles White Park Reimagined in Altadena",
+                  "text": "Los Angeles County broke ground October 3 on a reimagined Charles White Park in Altadena. Plans bring together an inclusive playground designed by Disney Imagineers, a splash pad, lighted pickleball courts, and a new recreation center. Native shade trees, accessible walkways, a demonstration garden, and public art will give visitors more ways to play, gather, and explore the five-acre park. If you live in 90004, this gives you a future county outing to look forward to, with play areas, gardens, and recreation in Altadena.",
+                  "sourceUrl": ""
+                }
+              ],
+              "preview": true
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

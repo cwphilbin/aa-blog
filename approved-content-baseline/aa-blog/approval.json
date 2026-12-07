@@ -1,0 +1,19 @@
+{
+  "explicitUserApproval": true,
+  "instruction": "Publish this aa-blog change under the same aa-blog-only exception and verify live (deploy ID). Then fix the gate permanently: aa-blog releases check only aa-blog outputs (pages, feed, functions), not Short or long-form video renders, which belong to aa-video-pipeline\u2019s gate. Don\u2019t loosen any check on aa-blog\u2019s own outputs. Commit, push, and report PASS/FAIL.",
+  "migration": "Ownership scope only. Retain the four approved web artifacts and all eight desktop/mobile measurements exactly. Bind actual feed/report adapter/public function fixture outputs from the already-published aa-blog source; no new visible content approved or generated. No approval of video differences.",
+  "publishedDeployId": "6b15dec2528cb869d061883b",
+  "publishedSourceCommit": "0f14240470b4a655cd4de523a76f6d34a72ecfa2",
+  "previousSharedBaselineId": "approved-shorts-hook-ab-v1-20261204",
+  "previousSharedManifestSha256": "488e770877aa7997e240eb85dc6af20247434a08899fd9cc35c3638914f7c1a7",
+  "webArtifactsByteIdentical": {
+    "5-blog-agent.html": true,
+    "6-blog-no-agent.html": true,
+    "9-blog-embed.html": true,
+    "10-subdomain.html": true
+  },
+  "browserMeasurementsIdentical": true,
+  "transport": "Only offline review transport is adapted; numerical facts, stored chart bytes, text, images, markup, styles, browser behavior and production logic are unchanged. No real subscriptions or writes.",
+  "validators": "Pure factual/HTML validators retained unchanged; provenance is scripts/content-gate/validators/provenance.json. No writer, TTS or video renderer.",
+  "openSeparateIssue": "Locally rendered Short mismatch is outside aa-blog. Live Shorts verified fine by user; aa-video-pipeline owns its render investigation and video gate."
+}

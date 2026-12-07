@@ -1,0 +1,200 @@
+{
+  "none": {
+    "status": 200,
+    "headers": {
+      "access-control-allow-origin": "*",
+      "cache-control": "no-store",
+      "content-type": "application/json"
+    },
+    "body": {
+      "agents": [],
+      "zips": {}
+    }
+  },
+  "county": {
+    "status": 200,
+    "headers": {
+      "access-control-allow-origin": "*",
+      "cache-control": "no-store",
+      "content-type": "application/json"
+    },
+    "body": {
+      "agents": [
+        {
+          "id": "6557d302-1d4c-46c7-a871-6743aa3b6ea4",
+          "slug": "colby-test-test-6557d302",
+          "name": "colby test test",
+          "tier": "standard",
+          "brokerage": "Test Realtor Group",
+          "cta_type": "Call",
+          "cta_label": "Call colby test test",
+          "cta_value": "9162128640",
+          "logoUrl": "",
+          "photoUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=512&h=512&fit=crop&crop=faces",
+          "siteUrl": "",
+          "phone": "9162128640",
+          "city": "",
+          "state": "",
+          "ctaUrl": "",
+          "license": "",
+          "email": "",
+          "counties": [
+            {
+              "slug": "los-angeles-ca",
+              "name": "Los Angeles",
+              "state": "CA",
+              "zips": [
+                "90004",
+                "93536"
+              ]
+            }
+          ]
+        }
+      ],
+      "zips": {
+        "90004": "colby-test-test-6557d302",
+        "93536": "colby-test-test-6557d302"
+      }
+    }
+  },
+  "zip": {
+    "status": 200,
+    "headers": {
+      "access-control-allow-origin": "*",
+      "cache-control": "no-store",
+      "content-type": "application/json"
+    },
+    "body": {
+      "agents": [
+        {
+          "id": "6557d302-1d4c-46c7-a871-6743aa3b6ea4",
+          "slug": "colby-test-test-6557d302",
+          "name": "colby test test",
+          "tier": "standard",
+          "brokerage": "Test Realtor Group",
+          "cta_type": "Call",
+          "cta_label": "Call colby test test",
+          "cta_value": "9162128640",
+          "logoUrl": "",
+          "photoUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=512&h=512&fit=crop&crop=faces",
+          "siteUrl": "",
+          "phone": "9162128640",
+          "city": "",
+          "state": "",
+          "ctaUrl": "",
+          "license": "",
+          "email": "",
+          "counties": [
+            {
+              "slug": "los-angeles-ca",
+              "name": "Los Angeles",
+              "state": "CA",
+              "zips": [
+                "93536"
+              ]
+            }
+          ]
+        }
+      ],
+      "zips": {
+        "93536": "colby-test-test-6557d302"
+      }
+    }
+  },
+  "priority": {
+    "status": 200,
+    "headers": {
+      "access-control-allow-origin": "*",
+      "cache-control": "no-store",
+      "content-type": "application/json"
+    },
+    "body": {
+      "agents": [
+        {
+          "id": "county-fixture-agent",
+          "slug": "county-fallback-fixture-county-f",
+          "name": "County fallback fixture",
+          "tier": "standard",
+          "brokerage": "Test Realtor Group",
+          "cta_type": "Call",
+          "cta_label": "Call colby test test",
+          "cta_value": "9162128640",
+          "logoUrl": "",
+          "photoUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=512&h=512&fit=crop&crop=faces",
+          "siteUrl": "",
+          "phone": "9162128640",
+          "city": "",
+          "state": "",
+          "ctaUrl": "",
+          "license": "",
+          "email": "",
+          "counties": [
+            {
+              "slug": "los-angeles-ca",
+              "name": "Los Angeles",
+              "state": "CA",
+              "zips": [
+                "90004"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "6557d302-1d4c-46c7-a871-6743aa3b6ea4",
+          "slug": "colby-test-test-6557d302",
+          "name": "colby test test",
+          "tier": "standard",
+          "brokerage": "Test Realtor Group",
+          "cta_type": "Call",
+          "cta_label": "Call colby test test",
+          "cta_value": "9162128640",
+          "logoUrl": "",
+          "photoUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=512&h=512&fit=crop&crop=faces",
+          "siteUrl": "",
+          "phone": "9162128640",
+          "city": "",
+          "state": "",
+          "ctaUrl": "",
+          "license": "",
+          "email": "",
+          "counties": [
+            {
+              "slug": "los-angeles-ca",
+              "name": "Los Angeles",
+              "state": "CA",
+              "zips": [
+                "93536"
+              ]
+            }
+          ]
+        }
+      ],
+      "zips": {
+        "90004": "county-fallback-fixture-county-f",
+        "93536": "colby-test-test-6557d302"
+      }
+    }
+  },
+  "method": {
+    "status": 405,
+    "headers": {
+      "access-control-allow-origin": "*",
+      "cache-control": "no-store",
+      "content-type": "application/json"
+    },
+    "body": {
+      "error": "Method not allowed"
+    }
+  },
+  "unavailable": {
+    "status": 503,
+    "headers": {
+      "access-control-allow-origin": "*",
+      "cache-control": "no-store",
+      "content-type": "application/json"
+    },
+    "body": {
+      "error": "Current agent information is temporarily unavailable."
+    }
+  }
+}

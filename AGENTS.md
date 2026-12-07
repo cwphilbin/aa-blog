@@ -7,13 +7,13 @@ Standing user exception: for admin-only or tracking-only changes, run targeted c
 ## Content work and deployment
 
 - Read CONTENT_STANDARD.md before content work. If a prompt conflicts with it, stop and report the conflict instead of following the prompt.
-- Run targeted tests while working. Run the full baseline gate only for changes to what content shows, once immediately before an authorized deploy.
+- Run targeted tests while working. For public output changes, run aa-blog's local baseline gate once immediately before an authorized deploy. It checks aa-blog pages, feed and public functions; Short and long-form video production belongs to aa-video-pipeline's gate.
 - Fix your own check and tooling failures and keep going. Stop for unapproved content changes, deletions, sends, or decisions that require the user.
 - Commit and push before every deploy. Deploy only with explicit user authorization.
 - Change only what the prompt asks.
 
 ## Production release and verification
 
-- Production uses a local content gate followed by a manual Netlify publish. Run `npm run build` locally with all four sibling repositories present, clean and pushed; its existing `prebuild` runs `content_gate.py`. Netlify Git builds cannot run this gate without the sibling checkouts and are disabled. A push alone is not a production release.
+- Production uses a local content gate followed by a manual Netlify publish. Install the pinned gate tools with `npm ci --prefix scripts/content-gate --ignore-scripts`, then run `npm run build` with aa-blog clean and pushed; its existing `prebuild` runs `content_gate.py`. The gate validates registered facts, exact approved page/feed/function outputs, responsive browser layout, scrolling, images, links, attribution and privacy. It does not render or validate video frames/audio, inspect sibling working trees, or require sibling checkouts. Netlify Git builds remain disabled. A push alone is not a production release.
 - Publish only the exact build that passed the unchanged gate. A gate failure blocks publication; never skip it, weaken it, or update the approved baseline to force a pass. Preserve the existing Netlify function and edge-function metadata when publishing, as in the approved Nov 25 release.
 - A deploy is not done until the live site shows the requested change. Always check the actual live URL and the host's deploy status, including the published deploy ID and the candidate artifact/source match. Report **FAIL** if either the live site or the host's deploy status does not match. A successful push, build, upload, or ready-but-unpublished deploy is not completion.

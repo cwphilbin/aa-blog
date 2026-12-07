@@ -378,6 +378,17 @@ Part 3 — append one space and the exact score-selected sentence:
 
 ## CS13 — Mandatory deploy gate
 
+- **aa-blog ownership boundary:** aa-blog releases use its repository-local
+  `content_gate.py` for aa-blog pages, feed and public functions only. Preserve
+  the factual, numerical, geography, date, headline, CTA, image, URL, exact
+  approved-output, privacy and actual desktop/mobile browser checks on those
+  outputs. Its registered report inputs and approved web references remain
+  mandatory. Do not render/decode Shorts or long-form videos, compare video
+  frames/audio/durations, inspect sibling working trees, or require sibling
+  checkouts for an aa-blog release. Validate the embedded long-form link as
+  part of the web page; video production checks remain in aa-video-pipeline's
+  gate. The full multi-channel requirements below continue to apply to the
+  repositories that produce those outputs.
 - Use targeted tests while working. For changes to what content shows, run the
   full baseline gate once immediately before an authorized deploy, before any
   upload or publish. Other changes use targeted checks. Fail closed on missing
@@ -415,6 +426,15 @@ Part 3 — append one space and the exact score-selected sentence:
 
 ## CS14 — Review delivery and approval baseline
 
+- **aa-blog-only releases:** retain the existing approved blog, actual drop-in
+  embed and subdomain web references. The separate
+  `approved-content-baseline/aa-blog/manifest.json` binds those exact references,
+  registered report inputs, aa-blog source, feed/adapter/function snapshots,
+  approval evidence and the existing desktop/mobile browser measurements.
+  Missing or unapproved own-output changes block release. It has no automatic
+  approve/update mode. Video, email and YouTube artifacts belong to their
+  producing repositories and are not aa-blog release prerequisites. The
+  eleven-file delivery below remains the multi-channel review workflow.
 - Refresh only ~/Desktop/AA-review/FINAL-redfin/ with exactly:
   1-long-form-agent.mp4, 2-long-form-no-agent.mp4, 3-short-agent.mp4,
   4-short-no-agent.mp4, 5-blog-agent.html, 6-blog-no-agent.html,
