@@ -46,7 +46,7 @@ export function youtubeEmbedUrl(value){
 }
 function focusVideo(post,label){
  const short=safeUrl(post.shortsVideoUrl),url=short||safeUrl(post.videoUrl);
- if(!url)return '<p class="aa-muted">The matching long-form video has not been published yet.</p>';
+ if(!url)return `<p class="aa-muted">This ZIP's Short hasn't been published yet.</p>`;
  const embed=youtubeEmbedUrl(url),title=esc(label);
  if(embed)return `<iframe src="${esc(embed)}" title="${title}" style="display:block;width:100%;${short?'max-width:360px;':''}height:auto;aspect-ratio:${short?'9/16':'16/9'};border:0;border-radius:9px;background:#f5f5f7" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
  return `<video controls playsinline preload="metadata" aria-label="${title}" src="${esc(url)}" ${short?'style="max-width:360px;aspect-ratio:9/16" ':''}${!short&&safeUrl(post.posterUrl)?`poster="${esc(safeUrl(post.posterUrl))}"`:''}></video>`;

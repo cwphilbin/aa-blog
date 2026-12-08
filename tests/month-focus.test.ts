@@ -40,8 +40,8 @@ test('missing Short retains published long-form, including its actual YouTube UR
   const film=section(html(market));assert.doesNotMatch(film,/9\/16|not been published/);assert.match(film,videoUrl.endsWith('.mp4')?/long\.mp4/:/embed\/MHBsg4q_Ops/);
  }
 });
-test('no published video retains the exact existing unpublished message',async()=>{
- const market=await load();assert.match(section(html(market)),/<p class="aa-muted">The matching long-form video has not been published yet\.<\/p>/);assert.doesNotMatch(section(html(market)),/<iframe|<video/);
+test('no published video shows the exact ZIP Short message without long-form wording',async()=>{
+ const market=await load();assert.match(section(html(market)),/<p class="aa-muted">This ZIP's Short hasn't been published yet\.<\/p>/);assert.doesNotMatch(section(html(market)),/<iframe|<video|long[ -]form/i);
 });
 test('unrelated package or month cannot supply either video',async()=>{
  for(const [patch,matching] of [[{shortsVideoUrl:'https://example.invalid/short.mp4',videoUrl:'https://example.invalid/long.mp4'},false],[{shortsVideoUrl:'https://example.invalid/short.mp4',date:'2026-09-15'},true]] as const){
