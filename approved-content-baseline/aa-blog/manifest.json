@@ -9,7 +9,7 @@
   "approval": {
     "explicitUserApproval": true,
     "auditFile": "approval.json",
-    "auditSha256": "880aea68c8b16ab27ef275f5a8c1b199876fe791e6e40e9e288637a878e8c56a"
+    "auditSha256": "02ddac46866cd603804c9ca88d3d8c471783cb219700ac86779aad1420b73e72"
   },
   "outputs": {
     "5-blog-agent.html": {
@@ -22,7 +22,7 @@
     },
     "9-blog-embed.html": {
       "reference": "approved-content-baseline/aa-blog/9-blog-embed.html",
-      "sha256": "19dc8a24b11b3292f46026e3dfb5087e839c70aba3875090d96efa722017affb"
+      "sha256": "0ad903d76600cd4acce53a7b518835d3399e8b5fcfb952cae0eee49339a11b47"
     },
     "10-subdomain.html": {
       "reference": "approved-content-baseline/10-subdomain.html",
@@ -41,7 +41,7 @@
       "sha256": "44269011794d48036a96749a65901479f79e06037bba8e8b33885ee70b363354"
     }
   },
-  "normalizedEmbedSha256": "ea16a4f292ca4d30e38d556cab21ddc4353efb93eee72c7a2339c18e2746781b",
+  "normalizedEmbedSha256": "867bc49e4ecaa685d56ff229dfadbbaa67dcde9782d16d66fa9e478e8d1fe530",
   "inputFiles": {
     "approved-content-baseline/10-subdomain.html": "94c7425c60fc572b87e1ee806bdb3d0625fb541e020a5ee6805fdd9d2da7d69b",
     "approved-content-baseline/5-blog-agent.html": "c841910d92b4578c451948e6596ec70f5ab79b1ca2ed06c31e5a6412f32bb37f",
@@ -75,7 +75,7 @@
     "public/embed/report-kit/controller.js": "d54fb92dcf1c59987ba20225ce699478a625a190ce5479b9fbdfba842266abaa",
     "public/embed/report-kit/design.css": "8fa7965a022b5403422c0ceaf60cadedfd70a602d8e844018e924e701bfe65a0",
     "public/embed/report-kit/offline-entry.js": "1b618e72cfc008a1a9214d1278f57873e7b77acf0122ac29407fac7bd2244f04",
-    "public/embed/report-kit/render.js": "68d759fe4f6c413edaca42e9a3f678db9cca5e95de554763ba16b826c185a41e",
+    "public/embed/report-kit/render.js": "fdc17844e607b83e7bf78e041260c5ea13f5269731f815f6bea557c7bc4bb558",
     "public/embed/report-kit/report-image.js": "9bddc7adb09f8bb68716cf721b8507f6799700464f88e89e5096fab83e1a264d",
     "public/embed/report-kit/site-header.js": "cfbd800ee0766661a2a6baf71ac6b031a2174f74dc3108cebdd4115afd85cfcb",
     "public/embed/style.css": "647f6f68c1f9f9fcdaefeaa154d8b4a464fb7bec5ca3836c5ac82cbf1089dbd5",

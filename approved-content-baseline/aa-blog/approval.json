@@ -1,187 +1,352 @@
 {
   "explicitUserApproval": true,
-  "instruction": "Approved: add the aa-blog change so report pages show the agent box (\"Claim this ZIP's market reports\") at the bottom, same styling as the rest of the page. Run the aa-blog gate, publish, verify live on 33312, report the deploy ID.",
-  "priorWordingApproval": "APPROVE BASELINE: ZIP wording",
-  "scope": "Unowned reports only: bottom For real estate agents heading and exact ZIP-claim button, using existing heading/button styles and homepage. Agent-owned output, facts, charts, signup, metadata, videos, feed and functions remain unchanged.",
-  "priorManifestSha256": "3181982f2fa3de78ddc41c0689f16ae7a5a75247d33fd08d4bbdaeaeb8c8552c",
+  "instruction": "APPROVE BASELINE: ZIP Short fallback wording. Update the baseline, run the gate, publish, verify live on 01431, and report the deploy ID.",
+  "scope": "Only the unpublished video message changes from The matching long-form video has not been published yet. to This ZIP's Short hasn't been published yet. The already-approved ZIP agent box, data, charts, identity, metadata, signup, styling, and video selection are unchanged.",
+  "featureCommit": "22cacf0",
+  "priorManifestSha256": "81a704af07146fdab7e8dfb606952f1e6614894bd370c5130b9c8927cbbcab1f",
   "priorApproval": {
     "explicitUserApproval": true,
-    "instruction": "APPROVE BASELINE: Month in focus Short-first. Update the scoped baseline, rerun the gate, publish, verify live on 90004, and report the deploy ID.",
-    "scope": "CS10 Month in focus only: published Short first in a vertical player; matching long-form fallback; existing unpublished message otherwise. No article, chart, identity, signup, header, layout or other text changes.",
-    "featureCommit": "6673c43",
-    "priorManifestSha256": "f698aa81d39af5a23361bafc16dd76e47c2669bd5f714077be7ea03d9622f04a",
+    "instruction": "Approved: add the aa-blog change so report pages show the agent box (\"Claim this ZIP's market reports\") at the bottom, same styling as the rest of the page. Run the aa-blog gate, publish, verify live on 33312, report the deploy ID.",
+    "priorWordingApproval": "APPROVE BASELINE: ZIP wording",
+    "scope": "Unowned reports only: bottom For real estate agents heading and exact ZIP-claim button, using existing heading/button styles and homepage. Agent-owned output, facts, charts, signup, metadata, videos, feed and functions remain unchanged.",
+    "priorManifestSha256": "3181982f2fa3de78ddc41c0689f16ae7a5a75247d33fd08d4bbdaeaeb8c8552c",
     "priorApproval": {
       "explicitUserApproval": true,
-      "instruction": "Publish this aa-blog change under the same aa-blog-only exception and verify live (deploy ID). Then fix the gate permanently: aa-blog releases check only aa-blog outputs (pages, feed, functions), not Short or long-form video renders, which belong to aa-video-pipeline\u2019s gate. Don\u2019t loosen any check on aa-blog\u2019s own outputs. Commit, push, and report PASS/FAIL.",
-      "migration": "Ownership scope only. Retain the four approved web artifacts and all eight desktop/mobile measurements exactly. Bind actual feed/report adapter/public function fixture outputs from the already-published aa-blog source; no new visible content approved or generated. No approval of video differences.",
-      "publishedDeployId": "6b15dec2528cb869d061883b",
-      "publishedSourceCommit": "0f14240470b4a655cd4de523a76f6d34a72ecfa2",
-      "previousSharedBaselineId": "approved-shorts-hook-ab-v1-20261204",
-      "previousSharedManifestSha256": "488e770877aa7997e240eb85dc6af20247434a08899fd9cc35c3638914f7c1a7",
-      "webArtifactsByteIdentical": {
-        "5-blog-agent.html": true,
-        "6-blog-no-agent.html": true,
-        "9-blog-embed.html": true,
-        "10-subdomain.html": true
+      "instruction": "APPROVE BASELINE: Month in focus Short-first. Update the scoped baseline, rerun the gate, publish, verify live on 90004, and report the deploy ID.",
+      "scope": "CS10 Month in focus only: published Short first in a vertical player; matching long-form fallback; existing unpublished message otherwise. No article, chart, identity, signup, header, layout or other text changes.",
+      "featureCommit": "6673c43",
+      "priorManifestSha256": "f698aa81d39af5a23361bafc16dd76e47c2669bd5f714077be7ea03d9622f04a",
+      "priorApproval": {
+        "explicitUserApproval": true,
+        "instruction": "Publish this aa-blog change under the same aa-blog-only exception and verify live (deploy ID). Then fix the gate permanently: aa-blog releases check only aa-blog outputs (pages, feed, functions), not Short or long-form video renders, which belong to aa-video-pipeline\u2019s gate. Don\u2019t loosen any check on aa-blog\u2019s own outputs. Commit, push, and report PASS/FAIL.",
+        "migration": "Ownership scope only. Retain the four approved web artifacts and all eight desktop/mobile measurements exactly. Bind actual feed/report adapter/public function fixture outputs from the already-published aa-blog source; no new visible content approved or generated. No approval of video differences.",
+        "publishedDeployId": "6b15dec2528cb869d061883b",
+        "publishedSourceCommit": "0f14240470b4a655cd4de523a76f6d34a72ecfa2",
+        "previousSharedBaselineId": "approved-shorts-hook-ab-v1-20261204",
+        "previousSharedManifestSha256": "488e770877aa7997e240eb85dc6af20247434a08899fd9cc35c3638914f7c1a7",
+        "webArtifactsByteIdentical": {
+          "5-blog-agent.html": true,
+          "6-blog-no-agent.html": true,
+          "9-blog-embed.html": true,
+          "10-subdomain.html": true
+        },
+        "browserMeasurementsIdentical": true,
+        "transport": "Only offline review transport is adapted; numerical facts, stored chart bytes, text, images, markup, styles, browser behavior and production logic are unchanged. No real subscriptions or writes.",
+        "validators": "Pure factual/HTML validators retained unchanged; provenance is scripts/content-gate/validators/provenance.json. No writer, TTS or video renderer.",
+        "openSeparateIssue": "Locally rendered Short mismatch is outside aa-blog. Live Shorts verified fine by user; aa-video-pipeline owns its render investigation and video gate."
       },
-      "browserMeasurementsIdentical": true,
-      "transport": "Only offline review transport is adapted; numerical facts, stored chart bytes, text, images, markup, styles, browser behavior and production logic are unchanged. No real subscriptions or writes.",
-      "validators": "Pure factual/HTML validators retained unchanged; provenance is scripts/content-gate/validators/provenance.json. No writer, TTS or video renderer.",
-      "openSeparateIssue": "Locally rendered Short mismatch is outside aa-blog. Live Shorts verified fine by user; aa-video-pipeline owns its render investigation and video gate."
+      "approvedReview": [
+        {
+          "zip": "90004",
+          "changedPostFields": [
+            "shortsVideoUrl"
+          ],
+          "allMarkupOutsideFilmUnchanged": true,
+          "short": "https://www.youtube.com/watch?v=sPh7Ri3R5Xo",
+          "long": ""
+        },
+        {
+          "zip": "93536",
+          "changedPostFields": [
+            "videoUrl"
+          ],
+          "allMarkupOutsideFilmUnchanged": true,
+          "short": "",
+          "long": "https://www.youtube.com/watch?v=MHBsg4q_Ops"
+        },
+        {
+          "zip": "01431",
+          "changedPostFields": [],
+          "allMarkupOutsideFilmUnchanged": true,
+          "short": "",
+          "long": ""
+        }
+      ],
+      "browserReview": {
+        "status": "PASS",
+        "checks": [
+          {
+            "zip": "90004",
+            "width": 360,
+            "src": "https://www.youtube-nocookie.com/embed/sPh7Ri3R5Xo",
+            "height": 640,
+            "text": "THE MONTH IN FOCUS\nFull market report",
+            "overflow": false,
+            "pageErrors": []
+          },
+          {
+            "zip": "93536",
+            "width": 976,
+            "src": "https://www.youtube-nocookie.com/embed/MHBsg4q_Ops",
+            "height": 549,
+            "text": "THE MONTH IN FOCUS\nFull market report",
+            "overflow": false,
+            "pageErrors": []
+          },
+          {
+            "zip": "01431",
+            "width": 0,
+            "src": "",
+            "height": 0,
+            "text": "THE MONTH IN FOCUS\nFull market report\n\nThe matching long-form video has not been published yet.",
+            "overflow": false,
+            "pageErrors": []
+          },
+          {
+            "zip": "90004",
+            "width": 326,
+            "src": "https://www.youtube-nocookie.com/embed/sPh7Ri3R5Xo",
+            "height": 579.546875,
+            "text": "THE MONTH IN FOCUS\nFull market report",
+            "overflow": false,
+            "pageErrors": []
+          },
+          {
+            "zip": "93536",
+            "width": 326,
+            "src": "https://www.youtube-nocookie.com/embed/MHBsg4q_Ops",
+            "height": 183.375,
+            "text": "THE MONTH IN FOCUS\nFull market report",
+            "overflow": false,
+            "pageErrors": []
+          },
+          {
+            "zip": "01431",
+            "width": 0,
+            "src": "",
+            "height": 0,
+            "text": "THE MONTH IN FOCUS\nFull market report\n\nThe matching long-form video has not been published yet.",
+            "overflow": false,
+            "pageErrors": []
+          }
+        ]
+      },
+      "unchangedRegisteredBrowserMeasurements": true,
+      "registeredOutputs": {
+        "5-blog-agent.html": {
+          "approvedSha256": "c841910d92b4578c451948e6596ec70f5ab79b1ca2ed06c31e5a6412f32bb37f",
+          "candidateSha256": "c841910d92b4578c451948e6596ec70f5ab79b1ca2ed06c31e5a6412f32bb37f",
+          "byteIdentical": true
+        },
+        "6-blog-no-agent.html": {
+          "approvedSha256": "34215959c52cffb2a92773813feb97cf98321fdac4bde0e10dc38562ca031aff",
+          "candidateSha256": "34215959c52cffb2a92773813feb97cf98321fdac4bde0e10dc38562ca031aff",
+          "byteIdentical": true
+        },
+        "9-blog-embed.html": {
+          "approvedSha256": "64eb260782a35e8623789464d3b41598c36cf14ec65cca8c3f191d19d3a45d1b",
+          "candidateSha256": "a945ff031c57b92f208e487f58ccc7ebdcce8056bf68b02c76c26b3cce6c6ee1",
+          "byteIdentical": false
+        },
+        "10-subdomain.html": {
+          "approvedSha256": "94c7425c60fc572b87e1ee806bdb3d0625fb541e020a5ee6805fdd9d2da7d69b",
+          "candidateSha256": "94c7425c60fc572b87e1ee806bdb3d0625fb541e020a5ee6805fdd9d2da7d69b",
+          "byteIdentical": true
+        },
+        "feed.json": {
+          "approvedSha256": "9a0522c3f94e7f95518b9c791f8514da21ac5eafa3e603df066797e399b09fc5",
+          "candidateSha256": "9a0522c3f94e7f95518b9c791f8514da21ac5eafa3e603df066797e399b09fc5",
+          "byteIdentical": true
+        },
+        "functions.json": {
+          "approvedSha256": "44269011794d48036a96749a65901479f79e06037bba8e8b33885ee70b363354",
+          "candidateSha256": "44269011794d48036a96749a65901479f79e06037bba8e8b33885ee70b363354",
+          "byteIdentical": true
+        },
+        "report-adapter.json": {
+          "approvedSha256": "83d16279fd9038b322ffafa6f0c0d005afcca8ddf4fe21651ac3db54dd2d56b0",
+          "candidateSha256": "83d16279fd9038b322ffafa6f0c0d005afcca8ddf4fe21651ac3db54dd2d56b0",
+          "byteIdentical": true
+        }
+      },
+      "reviewScreenshotSha256": {
+        "preview/01431-1440.png": "69a6b3ffea144a5138c322ab686d9f7188a480163ee5ef8956cd18c80a0abc44",
+        "preview/01431-390.png": "b6ce89f4a4ef49fb5c7c0f456db437ba292ae7e026361dd12ff2eb1964c7c263",
+        "preview/90004-1440.png": "fa59f89ab214bd86903d9644656148747584d5064e7e2dfc6cb5047731187851",
+        "preview/90004-390.png": "6aa990953cd9dd07ea2c2a9e108e0fbfe75f402d0b8434e2956aa9d2edeabaee",
+        "preview/93536-1440.png": "ee0cf884cbd74b54dc2f74c80e1c41538efb3502babc79413ac67c425e156706",
+        "preview/93536-390.png": "d3054ff93e3c943a3dfca57b5e5712c8f3e81f538e3a7ef79ad01d56244c4988"
+      },
+      "unchangedSharedBaselineSha256": "488e770877aa7997e240eb85dc6af20247434a08899fd9cc35c3638914f7c1a7",
+      "referenceMigration": "Only the updated owned embed reference moves into aa-blog/. Original shared multi-channel references are unchanged. Reference path remains fixed and hash-exact; all checks are retained."
     },
-    "approvedReview": [
+    "approvedBoxMarkup": "<section class=\"aa-report-section aa-agent-box\" aria-label=\"For real estate agents\"><div class=\"aa-section-heading\"><h2>For real estate agents</h2></div><a class=\"aa-agent-cta\" href=\"https://agentsautomated.com\">Claim this ZIP's market reports</a></section>",
+    "reportAdapterOnlyUnownedBoxAdded": true,
+    "compiledEmbedOnlyBoxFunctionAndCallChanged": true,
+    "unchangedOutputs": [
+      "5-blog-agent.html",
+      "10-subdomain.html",
+      "feed.json",
+      "functions.json"
+    ],
+    "unchangedSourceGateSha256": {
+      "content_gate.py": "22819c2bfd3214006d647a812ba18c98cc799fbadf1acbce5c343780e58603b5",
+      "aa_blog_gate.py": "a4ecf4e8581910bd4149c7690d120876b9dd724c0039644510266e02ad854f62"
+    },
+    "sourceChanges": [
+      "CONTENT_STANDARD.md",
+      "public/embed/report-kit/render.js",
+      "scripts/content-gate/validators/content_structure.py",
+      "scripts/content-gate/validators/provenance.json"
+    ],
+    "layoutChange": "Only the previously approved unowned blog button label changes from county to ZIP in retained provider HTML; all measured layout values and agent embed/subdomain text remain exact."
+  },
+  "sourceChanges": {
+    "public/embed/report-kit/render.js": {
+      "before": "68d759fe4f6c413edaca42e9a3f678db9cca5e95de554763ba16b826c185a41e",
+      "after": "fdc17844e607b83e7bf78e041260c5ea13f5269731f815f6bea557c7bc4bb558"
+    }
+  },
+  "onlyUpdatedOwnedOutput": "9-blog-embed.html",
+  "unchangedOutputs": [
+    "5-blog-agent.html",
+    "6-blog-no-agent.html",
+    "10-subdomain.html",
+    "feed.json",
+    "report-adapter.json",
+    "functions.json"
+  ],
+  "reviewComparison": {
+    "5-blog-agent.html": true,
+    "6-blog-no-agent.html": true,
+    "9-blog-embed.html": false,
+    "10-subdomain.html": true,
+    "feed.json": true,
+    "report-adapter.json": true,
+    "functions.json": true
+  },
+  "browserReview": {
+    "status": "PASS",
+    "checks": [
       {
-        "zip": "90004",
-        "changedPostFields": [
-          "shortsVideoUrl"
-        ],
-        "allMarkupOutsideFilmUnchanged": true,
-        "short": "https://www.youtube.com/watch?v=sPh7Ri3R5Xo",
-        "long": ""
-      },
-      {
-        "zip": "93536",
-        "changedPostFields": [
-          "videoUrl"
-        ],
-        "allMarkupOutsideFilmUnchanged": true,
-        "short": "",
-        "long": "https://www.youtube.com/watch?v=MHBsg4q_Ops"
+        "zip": "33312",
+        "width": 1440,
+        "message": "This ZIP's Short hasn't been published yet.",
+        "claimURL": "https://agentsautomated.com",
+        "styles": {
+          "background": "rgba(0, 0, 0, 0)",
+          "headingSize": "30px",
+          "headingFont": "-apple-system, \"system-ui\", \"SF Pro Display\", \"SF Pro Text\", \"Helvetica Neue\", Arial, sans-serif",
+          "insideWhiteCard": "rgb(255, 255, 255)",
+          "overflow": false
+        },
+        "pageErrors": []
       },
       {
         "zip": "01431",
-        "changedPostFields": [],
-        "allMarkupOutsideFilmUnchanged": true,
-        "short": "",
-        "long": ""
+        "width": 1440,
+        "message": "This ZIP's Short hasn't been published yet.",
+        "claimURL": "https://agentsautomated.com",
+        "styles": {
+          "background": "rgba(0, 0, 0, 0)",
+          "headingSize": "30px",
+          "headingFont": "-apple-system, \"system-ui\", \"SF Pro Display\", \"SF Pro Text\", \"Helvetica Neue\", Arial, sans-serif",
+          "insideWhiteCard": "rgb(255, 255, 255)",
+          "overflow": false
+        },
+        "pageErrors": []
+      },
+      {
+        "zip": "33312",
+        "width": 390,
+        "message": "This ZIP's Short hasn't been published yet.",
+        "claimURL": "https://agentsautomated.com",
+        "styles": {
+          "background": "rgba(0, 0, 0, 0)",
+          "headingSize": "26px",
+          "headingFont": "-apple-system, \"system-ui\", \"SF Pro Display\", \"SF Pro Text\", \"Helvetica Neue\", Arial, sans-serif",
+          "insideWhiteCard": "rgb(255, 255, 255)",
+          "overflow": false
+        },
+        "pageErrors": []
+      },
+      {
+        "zip": "01431",
+        "width": 390,
+        "message": "This ZIP's Short hasn't been published yet.",
+        "claimURL": "https://agentsautomated.com",
+        "styles": {
+          "background": "rgba(0, 0, 0, 0)",
+          "headingSize": "26px",
+          "headingFont": "-apple-system, \"system-ui\", \"SF Pro Display\", \"SF Pro Text\", \"Helvetica Neue\", Arial, sans-serif",
+          "insideWhiteCard": "rgb(255, 255, 255)",
+          "overflow": false
+        },
+        "pageErrors": []
       }
-    ],
-    "browserReview": {
-      "status": "PASS",
-      "checks": [
-        {
-          "zip": "90004",
-          "width": 360,
-          "src": "https://www.youtube-nocookie.com/embed/sPh7Ri3R5Xo",
-          "height": 640,
-          "text": "THE MONTH IN FOCUS\nFull market report",
-          "overflow": false,
-          "pageErrors": []
-        },
-        {
-          "zip": "93536",
-          "width": 976,
-          "src": "https://www.youtube-nocookie.com/embed/MHBsg4q_Ops",
-          "height": 549,
-          "text": "THE MONTH IN FOCUS\nFull market report",
-          "overflow": false,
-          "pageErrors": []
-        },
-        {
-          "zip": "01431",
-          "width": 0,
-          "src": "",
-          "height": 0,
-          "text": "THE MONTH IN FOCUS\nFull market report\n\nThe matching long-form video has not been published yet.",
-          "overflow": false,
-          "pageErrors": []
-        },
-        {
-          "zip": "90004",
-          "width": 326,
-          "src": "https://www.youtube-nocookie.com/embed/sPh7Ri3R5Xo",
-          "height": 579.546875,
-          "text": "THE MONTH IN FOCUS\nFull market report",
-          "overflow": false,
-          "pageErrors": []
-        },
-        {
-          "zip": "93536",
-          "width": 326,
-          "src": "https://www.youtube-nocookie.com/embed/MHBsg4q_Ops",
-          "height": 183.375,
-          "text": "THE MONTH IN FOCUS\nFull market report",
-          "overflow": false,
-          "pageErrors": []
-        },
-        {
-          "zip": "01431",
-          "width": 0,
-          "src": "",
-          "height": 0,
-          "text": "THE MONTH IN FOCUS\nFull market report\n\nThe matching long-form video has not been published yet.",
-          "overflow": false,
-          "pageErrors": []
-        }
-      ]
-    },
-    "unchangedRegisteredBrowserMeasurements": true,
-    "registeredOutputs": {
-      "5-blog-agent.html": {
-        "approvedSha256": "c841910d92b4578c451948e6596ec70f5ab79b1ca2ed06c31e5a6412f32bb37f",
-        "candidateSha256": "c841910d92b4578c451948e6596ec70f5ab79b1ca2ed06c31e5a6412f32bb37f",
-        "byteIdentical": true
+    ]
+  },
+  "artifactReview": {
+    "status": "PASS",
+    "checks": [
+      {
+        "zip": "33312",
+        "width": 1440,
+        "page": "market",
+        "onlyFallbackChanged": true,
+        "agentBoxAndStyleUnchanged": true
       },
-      "6-blog-no-agent.html": {
-        "approvedSha256": "34215959c52cffb2a92773813feb97cf98321fdac4bde0e10dc38562ca031aff",
-        "candidateSha256": "34215959c52cffb2a92773813feb97cf98321fdac4bde0e10dc38562ca031aff",
-        "byteIdentical": true
+      {
+        "zip": "33312",
+        "width": 1440,
+        "page": "report",
+        "onlyFallbackChanged": true,
+        "agentBoxAndStyleUnchanged": true
       },
-      "9-blog-embed.html": {
-        "approvedSha256": "64eb260782a35e8623789464d3b41598c36cf14ec65cca8c3f191d19d3a45d1b",
-        "candidateSha256": "a945ff031c57b92f208e487f58ccc7ebdcce8056bf68b02c76c26b3cce6c6ee1",
-        "byteIdentical": false
+      {
+        "zip": "01431",
+        "width": 1440,
+        "page": "market",
+        "onlyFallbackChanged": true,
+        "agentBoxAndStyleUnchanged": true
       },
-      "10-subdomain.html": {
-        "approvedSha256": "94c7425c60fc572b87e1ee806bdb3d0625fb541e020a5ee6805fdd9d2da7d69b",
-        "candidateSha256": "94c7425c60fc572b87e1ee806bdb3d0625fb541e020a5ee6805fdd9d2da7d69b",
-        "byteIdentical": true
+      {
+        "zip": "01431",
+        "width": 1440,
+        "page": "report",
+        "onlyFallbackChanged": true,
+        "agentBoxAndStyleUnchanged": true
       },
-      "feed.json": {
-        "approvedSha256": "9a0522c3f94e7f95518b9c791f8514da21ac5eafa3e603df066797e399b09fc5",
-        "candidateSha256": "9a0522c3f94e7f95518b9c791f8514da21ac5eafa3e603df066797e399b09fc5",
-        "byteIdentical": true
+      {
+        "zip": "33312",
+        "width": 390,
+        "page": "market",
+        "onlyFallbackChanged": true,
+        "agentBoxAndStyleUnchanged": true
       },
-      "functions.json": {
-        "approvedSha256": "44269011794d48036a96749a65901479f79e06037bba8e8b33885ee70b363354",
-        "candidateSha256": "44269011794d48036a96749a65901479f79e06037bba8e8b33885ee70b363354",
-        "byteIdentical": true
+      {
+        "zip": "33312",
+        "width": 390,
+        "page": "report",
+        "onlyFallbackChanged": true,
+        "agentBoxAndStyleUnchanged": true
       },
-      "report-adapter.json": {
-        "approvedSha256": "83d16279fd9038b322ffafa6f0c0d005afcca8ddf4fe21651ac3db54dd2d56b0",
-        "candidateSha256": "83d16279fd9038b322ffafa6f0c0d005afcca8ddf4fe21651ac3db54dd2d56b0",
-        "byteIdentical": true
+      {
+        "zip": "01431",
+        "width": 390,
+        "page": "market",
+        "onlyFallbackChanged": true,
+        "agentBoxAndStyleUnchanged": true
+      },
+      {
+        "zip": "01431",
+        "width": 390,
+        "page": "report",
+        "onlyFallbackChanged": true,
+        "agentBoxAndStyleUnchanged": true
       }
-    },
-    "reviewScreenshotSha256": {
-      "preview/01431-1440.png": "69a6b3ffea144a5138c322ab686d9f7188a480163ee5ef8956cd18c80a0abc44",
-      "preview/01431-390.png": "b6ce89f4a4ef49fb5c7c0f456db437ba292ae7e026361dd12ff2eb1964c7c263",
-      "preview/90004-1440.png": "fa59f89ab214bd86903d9644656148747584d5064e7e2dfc6cb5047731187851",
-      "preview/90004-390.png": "6aa990953cd9dd07ea2c2a9e108e0fbfe75f402d0b8434e2956aa9d2edeabaee",
-      "preview/93536-1440.png": "ee0cf884cbd74b54dc2f74c80e1c41538efb3502babc79413ac67c425e156706",
-      "preview/93536-390.png": "d3054ff93e3c943a3dfca57b5e5712c8f3e81f538e3a7ef79ad01d56244c4988"
-    },
-    "unchangedSharedBaselineSha256": "488e770877aa7997e240eb85dc6af20247434a08899fd9cc35c3638914f7c1a7",
-    "referenceMigration": "Only the updated owned embed reference moves into aa-blog/. Original shared multi-channel references are unchanged. Reference path remains fixed and hash-exact; all checks are retained."
+    ]
   },
-  "approvedBoxMarkup": "<section class=\"aa-report-section aa-agent-box\" aria-label=\"For real estate agents\"><div class=\"aa-section-heading\"><h2>For real estate agents</h2></div><a class=\"aa-agent-cta\" href=\"https://agentsautomated.com\">Claim this ZIP's market reports</a></section>",
-  "reportAdapterOnlyUnownedBoxAdded": true,
-  "compiledEmbedOnlyBoxFunctionAndCallChanged": true,
-  "unchangedOutputs": [
-    "5-blog-agent.html",
-    "10-subdomain.html",
-    "feed.json",
-    "functions.json"
-  ],
-  "unchangedSourceGateSha256": {
-    "content_gate.py": "22819c2bfd3214006d647a812ba18c98cc799fbadf1acbce5c343780e58603b5",
-    "aa_blog_gate.py": "a4ecf4e8581910bd4149c7690d120876b9dd724c0039644510266e02ad854f62"
+  "screenshots": {
+    "preview/01431-1440-box.png": "da47c41b4b0b99590e4258c3b9d6c1539939126145a99243474dea267ebafb45",
+    "preview/01431-1440-message.png": "1803a678eb142f473c6862d00c3133f7ed909fa0adf9eddb84779e0708e579c9",
+    "preview/01431-390-box.png": "52312801cb3d162ee8430d86c92654ea8f006f8757d0c0a154f8c31ed4a8e9af",
+    "preview/01431-390-message.png": "6f7b31a2192a022ba1635f577ab5fb70daacac178ac291294876939780eebeab",
+    "preview/33312-1440-box.png": "52e2ae20b9c0a04b4a470593f79f322769b2dbb8a9e44e56c1283d547cd574ae",
+    "preview/33312-1440-message.png": "2f7f44670a59415cc64516147a007c4884dbdd792008e0ef1045606d86512611",
+    "preview/33312-390-box.png": "b0930c21bfd3ceb4cfb591e8ead5872b903aa7e7d18a68f0ee19c18f005cfbed",
+    "preview/33312-390-message.png": "256bd153796dcb8d68cc089e7da26c50160e9a2f1604e2e63764cae9187da680"
   },
-  "sourceChanges": [
-    "CONTENT_STANDARD.md",
-    "public/embed/report-kit/render.js",
-    "scripts/content-gate/validators/content_structure.py",
-    "scripts/content-gate/validators/provenance.json"
-  ],
-  "layoutChange": "Only the previously approved unowned blog button label changes from county to ZIP in retained provider HTML; all measured layout values and agent embed/subdomain text remain exact."
+  "globalManifestSha256Unchanged": "7a6134354bb4f2d99f7448cbc313685ae5ba2e48d2a3b2f9f4e83175c3ff1707",
+  "gateRulesUnchanged": true
 }
